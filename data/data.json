@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-15T10:00:36-03:00",
+ "generated_at": "2026-11-16T08:55:42-03:00",
  "generated_tz": "America/Sao_Paulo",
- "build_date": "2026-11-15",
+ "build_date": "2026-11-16",
  "store": {
   "path": "/workspace/nutritrend"
  },
@@ -15,9 +15,9 @@
    "HIT": 24,
    "PARTIAL": 45,
    "MISS": 5,
-   "ANALYZING": 17
+   "ANALYZING": 24
   },
-  "total": 91,
+  "total": 98,
   "hit_rate": 0.8276,
   "hit_rate_hits": 24,
   "hit_rate_denominator": 29
@@ -422,6 +422,45 @@
     "NT-2026-11-09-05",
     "NT-2026-11-09-06",
     "NT-2026-11-09-07"
+   ],
+   "final": false
+  },
+  {
+   "cohort_id": "cohort_010",
+   "cohort_date": "2026-11-16",
+   "Radar_version": "Radar v0.1",
+   "Score_version": "NutriTrend Score v0.1",
+   "review_cadence_days": [
+    7,
+    14,
+    30
+   ],
+   "_source_file": "reviews/schedule_cohort_010.json",
+   "frozen_date": "2026-11-16",
+   "next_review_date": "2026-11-23",
+   "overdue": 0,
+   "reviews_count": 0,
+   "summary": {
+    "counts": {
+     "HIT": 0,
+     "PARTIAL": 0,
+     "MISS": 0,
+     "ANALYZING": 7
+    },
+    "total": 7,
+    "hit_rate": null,
+    "hit_rate_hits": 0,
+    "hit_rate_denominator": 0
+   },
+   "latest_checkpoint": null,
+   "trend_ids": [
+    "NT-2026-11-16-01",
+    "NT-2026-11-16-02",
+    "NT-2026-11-16-03",
+    "NT-2026-11-16-04",
+    "NT-2026-11-16-05",
+    "NT-2026-11-16-06",
+    "NT-2026-11-16-07"
    ],
    "final": false
   }
@@ -34917,6 +34956,1242 @@
     }
    ],
    "next_checkpoint": "2026-11-23"
+  },
+  {
+   "id": "NT-2026-11-16-01",
+   "frozen": {
+    "trend_id": "NT-2026-11-16-01",
+    "topic": "Clandestine 'Paraguay pens' are now an official contamination story — PF/Receita at Galeão: 3,850 slimming-pen ampoules seized through Oct-2026 (+384% vs 2025), arrests 6→60, forensic tests found fungi/bacteria and no active ingredient in part of the stock (especially 'retatrutide', also tirzepatide); route shifted to domestic flights from Foz do Iguaçu (Ciudad del Este); PF/MPF/Anvisa discussing 'princípio da insignificância' for small quantities (O Globo 15/11, G1 16/11)",
+    "canonical_topic_name": "Patient-safety FAQ on gray-market pens: why Paraguayan/clandestine tirzepatide and 'retatrutide' can be contaminated or empty, what nutritionists should ask in anamnesis, and how to refer without endorsing",
+    "source_market": "BR (Native)",
+    "origin_community": "Polícia Federal / Receita Federal (Galeão) via O Globo, G1/Bom Dia Rio, Revista Oeste, DCM, ClickRio; PRF seizures in RS/PR; gray-market seller posts on X",
+    "origin_type": "Law-enforcement statistics + forensic findings",
+    "source_layer": "Discovery + Propagation (radar sweeps 11-11, 11-12, 11-16)",
+    "stage": "Brazil Growing",
+    "velocity": "PT X (caneta OR canetas OR tirzepatida OR mounjaro OR retatrutida) × (Paraguai OR paraguaia(s) OR contrabando OR Galeão OR clandestina(s)), no RTs, UTC days 09/11*–16/11*: 2;12;4;6;7;4;25;10 (70/7d; live read 2026-11-16 ~08:48 SP) — news pulse on 15/11 after O Globo; sweep query pens×apreensão/Galeão 0,0,0,0,1,1,8,4",
+    "reach": "Medium-High in news (O Globo, G1, Revista Oeste post 7.4k imp); low-moderate social; recurring regional seizure items (PRF Seberi/RS 120 ampoules 10/11, Lajeado/RS 16 ampoules, Santa Tereza do Oeste/PR ~560 boxes of pens 07/11)",
+    "novelty": "Medium — NT-2026-09-28-08 covered retatrutide 'not approved anywhere' amid Galeão seizures and NT-2026-10-19-01 pens co-trafficked with anabolics; official forensic evidence of contamination/no API and the +384% statistic are new",
+    "persistence_estimate": "High — seizures recur weekly and demand for cheaper tirzepatide persists",
+    "brazil_presence": "Present/Native — PF/Receita data, national and regional press",
+    "brazil_momentum": "Accelerating in news (15–16/11), social pulse moderate",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "sports/hypertrophy (gym culture, anabolics)",
+     "patient safety / gray market"
+    ],
+    "evidence_temperature": "Medium-Strong — official PF/Receita statistics and delegate statements; forensic details (which lots, what organisms) not published (Unknown)",
+    "misinformation_risk": "High — 'tirzepatida do Paraguai é a mesma coisa e mais barata', 'comprando pessoalmente numa farmácia confiável do Paraguai é seguro' (@RafaM_Pacheco 1.1k), 'retatrutida já vende'",
+    "audience_question_signal": "Yes — gray-market how-to replies and seller posts (11-11, 11-13, 11-16 sweeps): A tirzepatida do Paraguai é segura? · Posso trazer para uso próprio? · Retatrutida funciona?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2026-12-16): (a) ≥3 new police/Receita/PRF/Anvisa seizure or enforcement reports involving GLP-1/GIP pens or ampoules of Paraguayan or clandestine origin, dated 2026-11-17 or later, appear in Brazilian media; (b) no formal adoption of the 'princípio da insignificância' for small quantities of pens (published PF/MPF orientation, Anvisa rule or binding court thesis) by 2026-12-16; (c) PT X clandestine-pen count (query above) stays below 60 posts/day on every day of the 7-day window at each checkpoint. All three = HIT; two = PARTIAL; (b) failing or only one clause = MISS.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "65%",
+    "key_sources": [
+     "https://oglobo.globo.com/rio/noticia/2026/11/15/canetas-emagrecedoras-do-paraguai-tem-fungos-e-bacterias-apreensoes-no-galeao-disparam-384percent.ghtml",
+     "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/16/apreensao-de-medicamentos-clandestinos-no-galeao.ghtml",
+     "https://revistaoeste.com/brasil/apreensoes-de-canetas-emagrecedoras-no-galeao-aumentam-384/",
+     "https://www.diariodocentrodomundo.com.br/pf-apreende-3850-ampolas-emagrecedores-galeao-fungos-bacterias/"
+    ],
+    "key_accounts": [
+     "@revistaoeste",
+     "@JornalOGlobo",
+     "@g1",
+     "@RafaM_Pacheco"
+    ],
+    "why_flagged": "Strongest new Brazil item of the weekend: an official, quotable safety fact (contamination and empty vials) on a product patients are actually buying. Carried by the 11-16 sweep; links the PR/RS seizure wave and the RE 4.422 retatrutide theme.",
+    "ProfileA_relevance": 60,
+    "ProfileB_relevance": 45,
+    "merged_from": [
+     "Radar sweep 11-16 item 1 (Galeão +384%)",
+     "Sweeps 11-11/11-12 (PRF Seberi/RS, Santa Tereza do Oeste/PR seizures)",
+     "Sweep 11-16 item 5 (gray-market how-to post)"
+    ],
+    "scan_notes": "Nutritionists do not prescribe or source pens; role = ask about origin in anamnesis, explain risks, refer to the prescriber, never endorse gray products. G1 also reports all clandestine-drug ampoules at Galeão at 5,460 in 2026 (644 anabolics). Forensic lab details Unknown. Related, not rewritten: NT-2026-09-28-08, NT-2026-10-19-01.",
+    "first_detected_date": "2026-11-15",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-16-01",
+    "topic": "As “canetas do Paraguai” clandestinas viraram caso oficial de contaminação — PF/Receita no Galeão: 3.850 ampolas de canetas emagrecedoras apreendidas até outubro de 2026 (+384% vs 2025), presos passaram de 6 para 60, perícias encontraram fungos/bactérias e ausência de princípio ativo em parte do material (sobretudo “retatrutida”, também tirzepatida); a rota migrou para voos domésticos a partir de Foz do Iguaçu (Ciudad del Este); PF/MPF/Anvisa discutem o “princípio da insignificância” para pequenas quantidades (O Globo 15/11, G1 16/11)",
+    "canonical_topic_name": "FAQ de segurança do paciente sobre canetas do mercado paralelo: por que tirzepatida paraguaia/clandestina e “retatrutida” podem estar contaminadas ou vazias, o que o nutricionista deve perguntar na anamnese e como encaminhar sem endossar",
+    "source_market": "BR (nativo)",
+    "origin_community": "Polícia Federal / Receita Federal (Galeão) via O Globo, G1/Bom Dia Rio, Revista Oeste, DCM, ClickRio; apreensões da PRF no RS/PR; posts de vendedores do mercado paralelo no X",
+    "origin_type": "Estatística policial + achados periciais",
+    "source_layer": "Descoberta + Propagação (varreduras de 11-11, 11-12, 11-16)",
+    "stage": "Brazil Growing",
+    "velocity": "X PT (caneta OR canetas OR tirzepatida OR mounjaro OR retatrutida) × (Paraguai OR paraguaia(s) OR contrabando OR Galeão OR clandestina(s)), sem RTs, dias UTC 09/11*–16/11*: 2;12;4;6;7;4;25;10 (70/7d; leitura ao vivo em 2026-11-16 ~08:48 SP) — pulso de notícia em 15/11 após O Globo; consulta da varredura canetas×apreensão/Galeão 0,0,0,0,1,1,8,4",
+    "reach": "Médio-alto nas notícias (O Globo, G1, post da Revista Oeste com 7,4 mil impressões); baixo a moderado nas redes; apreensões regionais recorrentes (PRF Seberi/RS 120 ampolas em 10/11, Lajeado/RS 16 ampolas, Santa Tereza do Oeste/PR ~560 caixas de canetas em 07/11)",
+    "novelty": "Média — a NT-2026-09-28-08 tratou da retatrutida “não aprovada em lugar nenhum” em meio às apreensões no Galeão e a NT-2026-10-19-01 das canetas traficadas junto com anabolizantes; a evidência pericial oficial de contaminação/ausência de princípio ativo e a estatística de +384% são novas",
+    "persistence_estimate": "Alta — as apreensões se repetem toda semana e a procura por tirzepatida mais barata continua",
+    "brazil_presence": "Presente/nativo — dados da PF/Receita, imprensa nacional e regional",
+    "brazil_momentum": "Acelerando nas notícias (15–16/11), pulso moderado nas redes",
+    "primary_niches": [
+     "GLP-1 / clínica de obesidade",
+     "esporte/hipertrofia (cultura de academia, anabolizantes)",
+     "segurança do paciente / mercado paralelo"
+    ],
+    "evidence_temperature": "Média-forte — estatísticas oficiais da PF/Receita e declarações do delegado; detalhes periciais (quais lotes, quais microrganismos) não divulgados (desconhecido)",
+    "misinformation_risk": "Alto — “tirzepatida do Paraguai é a mesma coisa e mais barata”, “comprando pessoalmente numa farmácia confiável do Paraguai é seguro” (@RafaM_Pacheco, 1,1 mil), “retatrutida já vende”",
+    "audience_question_signal": "Sim — respostas com passo a passo do mercado paralelo e posts de vendedores (varreduras de 11-11, 11-13, 11-16): A tirzepatida do Paraguai é segura? · Posso trazer para uso próprio? · Retatrutida funciona?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2026-12-16): (a) ≥3 novos relatos de apreensão ou fiscalização da polícia/Receita/PRF/Anvisa envolvendo canetas ou ampolas de GLP-1/GIP de origem paraguaia ou clandestina, com data a partir de 2026-11-17, aparecem na mídia brasileira; (b) não há adoção formal do “princípio da insignificância” para pequenas quantidades de canetas (orientação publicada da PF/MPF, norma da Anvisa ou tese judicial vinculante) até 2026-12-16; (c) a contagem no X PT de canetas clandestinas (consulta acima) fica abaixo de 60 posts/dia em todos os dias da janela de 7 dias em cada checkpoint. As três = HIT; duas = PARTIAL; falha em (b) ou só uma cláusula = MISS.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "65%",
+    "key_sources": [
+     "https://oglobo.globo.com/rio/noticia/2026/11/15/canetas-emagrecedoras-do-paraguai-tem-fungos-e-bacterias-apreensoes-no-galeao-disparam-384percent.ghtml",
+     "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/16/apreensao-de-medicamentos-clandestinos-no-galeao.ghtml",
+     "https://revistaoeste.com/brasil/apreensoes-de-canetas-emagrecedoras-no-galeao-aumentam-384/",
+     "https://www.diariodocentrodomundo.com.br/pf-apreende-3850-ampolas-emagrecedores-galeao-fungos-bacterias/"
+    ],
+    "key_accounts": [
+     "@revistaoeste",
+     "@JornalOGlobo",
+     "@g1",
+     "@RafaM_Pacheco"
+    ],
+    "why_flagged": "Item novo mais forte do fim de semana no Brasil: um fato de segurança oficial e citável (contaminação e frascos vazios) sobre um produto que os pacientes estão de fato comprando. Levado pela varredura de 11-16; conecta a onda de apreensões no PR/RS e o tema da retatrutida na RE 4.422.",
+    "ProfileA_relevance": 60,
+    "ProfileB_relevance": 45,
+    "merged_from": [
+     "Varredura 11-16, item 1 (Galeão +384%)",
+     "Varreduras 11-11/11-12 (apreensões PRF Seberi/RS e Santa Tereza do Oeste/PR)",
+     "Varredura 11-16, item 5 (post com passo a passo do mercado paralelo)"
+    ],
+    "scan_notes": "Nutricionista não prescreve nem fornece canetas; o papel é perguntar a procedência na anamnese, explicar os riscos, encaminhar a quem prescreve e nunca endossar produto do mercado paralelo. O G1 também informa 5.460 ampolas de medicamentos clandestinos no Galeão em 2026 (644 de anabolizantes). Detalhes do laudo pericial: desconhecidos. Relacionadas, não reescritas: NT-2026-09-28-08, NT-2026-10-19-01.",
+    "first_detected_date": "2026-11-15",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "translation": {
+    "translated_at": "2026-11-16T09:10:00-03:00",
+    "source_file": "trends/NT-2026-11-16-01.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-16-01",
+    "topic": "Clandestine 'Paraguay pens' are now an official contamination story — PF/Receita at Galeão: 3,850 slimming-pen ampoules seized through Oct-2026 (+384% vs 2025), arrests 6→60, forensic tests found fungi/bacteria and no active ingredient in part of the stock (especially 'retatrutide', also tirzepatide); route shifted to domestic flights from Foz do Iguaçu (Ciudad del Este); PF/MPF/Anvisa discussing 'princípio da insignificância' for small quantities (O Globo 15/11, G1 16/11)",
+    "stage_at_freeze": "Brazil Growing",
+    "prediction_freeze_date": "2026-11-16",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "next_review_date": "2026-11-23",
+    "prediction_status": "frozen",
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_010"
+   },
+   "cohort_id": "cohort_010",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-11-23",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-11-30",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-16",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-11-23"
+  },
+  {
+   "id": "NT-2026-11-16-02",
+   "frozen": {
+    "trend_id": "NT-2026-11-16-02",
+    "topic": "T-REx RCT (Nature Medicine, 09–10/11, UWA): in 120 adults aged 50–70 without type 2 diabetes on tirzepatide for 40 weeks, supervised resistance training 3×/week cut lean-tissue loss by ~25% (3.57 vs 4.67 kg) and raised strength ~10% while the untrained group lost ~10%, with the same weight loss (~22 kg) — first RCT pairing a GLP-1/GIP drug with resistance training",
+    "canonical_topic_name": "Evidence update for 'pen + gym' counselling: what T-REx shows (less lean loss, more strength, same weight loss) and what it does not (lean loss still happens; older non-diabetic adults; general protein advice only)",
+    "source_market": "INTL (AU) → BR migration",
+    "origin_community": "Nature Medicine + UWA press release; RACGP, diabetes.co.uk; BR relays via @endocrino_andre thread and Metabolyka; EN X (@atranscendedman, @BradSchoenfeld)",
+    "origin_type": "Randomized controlled trial",
+    "source_layer": "Discovery (research) + Propagation",
+    "stage": "Migration Candidate",
+    "velocity": "PT X pens × massa magra/flacidez (11-16 sweep query), UTC days 09/11–16/11*: 1;12;16;5;1;3;3;0 (41/7d) — peak 10–11/11 driven by a viral thread, then cooling; narrow PT query (pens) × (musculação OR 'treino de força' OR 'massa magra') × (estudo OR pesquisa OR 'Nature Medicine' OR T-REx): 0;1;2;1;0;1;0;0 (5/7d; live read 2026-11-16 ~08:48 SP)",
+    "reach": "Medium in EN research/clinician circles; low in BR so far (one professional thread, one specialist site)",
+    "novelty": "Medium-High — first RCT data on resistance training during tirzepatide; theme (lean mass on pens) is saturated but this evidence is new",
+    "persistence_estimate": "High — becomes the default citation for 'pen + training' content",
+    "brazil_presence": "Early — PT professional relays only (no tier-1 BR outlet found as of 16/11)",
+    "brazil_momentum": "Cooling on social after 10–11/11 peak; press migration pending",
+    "primary_niches": [
+     "sports/hypertrophy",
+     "GLP-1 / obesity clinic",
+     "older adults / sarcopenia"
+    ],
+    "evidence_temperature": "Strong (RCT, n=120, 40 weeks, Nature Medicine); limits: investigator-initiated with drug supplied by the manufacturer, ages 50–70 without T2D, general protein advice not controlled",
+    "misinformation_risk": "Medium — 'com musculação você não perde massa magra no Mounjaro' (it reduced, not eliminated, the loss), 'quem só usa caneta perde tudo', 'massa magra = músculo'",
+    "audience_question_signal": "Yes — PT replies 10–13/11: Se eu treinar não perco músculo? · Quantas vezes por semana? · Preciso de mais proteína? · Preciso de DEXA antes?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2026-12-16): (a) ≥2 Brazilian tier-1 or major health outlets (g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja Saúde, Exame, Metrópoles, Boa Forma) publish Portuguese pieces citing T-REx or the Nature Medicine tirzepatide + resistance-training RCT, dated 2026-11-17 or later; (b) PT X pens × massa magra/flacidez (11-16 sweep query) stays below 34 posts/day (the 11-10 peak) on every day of the 7-day window at each checkpoint. Both = HIT; one = PARTIAL.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://www.nature.com/articles/s41591-026-04752-5",
+     "https://www.uwa.edu.au/news/article/2026/november/resistance-training-key-to-maintaining-muscle-function-during-glp1-weight-loss",
+     "https://www1.racgp.org.au/newsgp/clinical/resistance-training-slashes-muscle-loss-for-glp-1",
+     "https://metabolyka.com.br/artigo/com-musculacao-quem-emagreceu-com-tirzepatida-ficou-mais"
+    ],
+    "key_accounts": [
+     "@endocrino_andre",
+     "@atranscendedman",
+     "@BradSchoenfeld",
+     "@DrJesseMorse"
+    ],
+    "why_flagged": "Top Profile A evidence item of the week, carried by the 11-10, 11-12, 11-13 and 11-16 sweeps; it gives nutritionists a concrete, citable number for training + protein counselling during pens.",
+    "ProfileA_relevance": 85,
+    "ProfileB_relevance": 30,
+    "merged_from": [
+     "Sweep 11-10 (Nature Med RCT via @atranscendedman)",
+     "Sweep 11-12 (T-REx thread @endocrino_andre, EMBRAZE)",
+     "Sweep 11-13 (Phase 2 add-ons, 'flacidez' framing)",
+     "Sweep 11-16 (DEXA-before-starting EN post)"
+    ],
+    "scan_notes": "Lean mass ≠ muscle (UWA release defines it). Nutritionists advise intake and refer training to exercise professionals. Related, not rewritten: NT-2026-11-02-05 (lean mass ≠ muscle), NT-2026-10-05-07 (lean-mass toolkit), NT-2026-10-12-07 (protein denominators).",
+    "first_detected_date": "2026-11-10",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-16-02",
+    "topic": "Ensaio T-REx (Nature Medicine, 09–10/11, UWA): em 120 adultos de 50 a 70 anos sem diabetes tipo 2 usando tirzepatida por 40 semanas, musculação supervisionada 3×/semana reduziu em ~25% a perda de tecido magro (3,57 vs 4,67 kg) e aumentou a força em ~10%, enquanto o grupo sem treino perdeu ~10%, com a mesma perda de peso (~22 kg) — primeiro ensaio randomizado que combina um fármaco GLP-1/GIP com treino de força",
+    "canonical_topic_name": "Atualização de evidência para a orientação “caneta + academia”: o que o T-REx mostra (menos perda de massa magra, mais força, mesma perda de peso) e o que não mostra (a perda de massa magra continua; adultos mais velhos sem diabetes; só orientação geral de proteína)",
+    "source_market": "INTL (AU) → migração para o BR",
+    "origin_community": "Nature Medicine + release da UWA; RACGP, diabetes.co.uk; repercussão no BR via fio de @endocrino_andre e Metabolyka; X em inglês (@atranscendedman, @BradSchoenfeld)",
+    "origin_type": "Ensaio clínico randomizado",
+    "source_layer": "Descoberta (pesquisa) + Propagação",
+    "stage": "Migration Candidate",
+    "velocity": "X PT canetas × massa magra/flacidez (consulta da varredura de 11-16), dias UTC 09/11–16/11*: 1;12;16;5;1;3;3;0 (41/7d) — pico em 10–11/11 puxado por um fio viral, depois esfriando; consulta PT estreita (canetas) × (musculação OR “treino de força” OR “massa magra”) × (estudo OR pesquisa OR “Nature Medicine” OR T-REx): 0;1;2;1;0;1;0;0 (5/7d; leitura ao vivo em 2026-11-16 ~08:48 SP)",
+    "reach": "Médio entre pesquisadores e clínicos em inglês; baixo no BR até agora (um fio de profissional, um site especializado)",
+    "novelty": "Média-alta — primeiros dados de ensaio randomizado sobre musculação durante tirzepatida; o tema (massa magra nas canetas) está saturado, mas a evidência é nova",
+    "persistence_estimate": "Alta — vira a citação padrão para conteúdos de “caneta + treino”",
+    "brazil_presence": "Inicial — só repercussão de profissionais em PT (nenhum veículo nacional de grande porte encontrado até 16/11)",
+    "brazil_momentum": "Esfriando nas redes depois do pico de 10–11/11; migração para a imprensa pendente",
+    "primary_niches": [
+     "esporte/hipertrofia",
+     "GLP-1 / clínica de obesidade",
+     "idosos / sarcopenia"
+    ],
+    "evidence_temperature": "Forte (ensaio randomizado, n=120, 40 semanas, Nature Medicine); limites: estudo de iniciativa dos pesquisadores com medicamento fornecido pelo fabricante, 50–70 anos sem DM2, orientação geral de proteína sem controle",
+    "misinformation_risk": "Média — “com musculação você não perde massa magra no Mounjaro” (a perda diminuiu, não sumiu), “quem só usa caneta perde tudo”, “massa magra = músculo”",
+    "audience_question_signal": "Sim — respostas em PT em 10–13/11: Se eu treinar não perco músculo? · Quantas vezes por semana? · Preciso de mais proteína? · Preciso de DEXA antes?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2026-12-16): (a) ≥2 veículos brasileiros de grande porte ou de saúde (g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja Saúde, Exame, Metrópoles, Boa Forma) publicam matérias em português citando o T-REx ou o ensaio da Nature Medicine sobre tirzepatida + musculação, com data a partir de 2026-11-17; (b) a contagem no X PT canetas × massa magra/flacidez (consulta da varredura de 11-16) fica abaixo de 34 posts/dia (o pico de 11-10) em todos os dias da janela de 7 dias em cada checkpoint. As duas = HIT; uma = PARTIAL.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://www.nature.com/articles/s41591-026-04752-5",
+     "https://www.uwa.edu.au/news/article/2026/november/resistance-training-key-to-maintaining-muscle-function-during-glp1-weight-loss",
+     "https://www1.racgp.org.au/newsgp/clinical/resistance-training-slashes-muscle-loss-for-glp-1",
+     "https://metabolyka.com.br/artigo/com-musculacao-quem-emagreceu-com-tirzepatida-ficou-mais"
+    ],
+    "key_accounts": [
+     "@endocrino_andre",
+     "@atranscendedman",
+     "@BradSchoenfeld",
+     "@DrJesseMorse"
+    ],
+    "why_flagged": "Principal item de evidência do Perfil A na semana, levado pelas varreduras de 11-10, 11-12, 11-13 e 11-16; dá ao nutricionista um número concreto e citável para orientar treino + proteína durante o uso de canetas.",
+    "ProfileA_relevance": 85,
+    "ProfileB_relevance": 30,
+    "merged_from": [
+     "Varredura 11-10 (ensaio da Nature Med via @atranscendedman)",
+     "Varredura 11-12 (fio sobre o T-REx de @endocrino_andre, EMBRAZE)",
+     "Varredura 11-13 (fármacos adjuvantes de fase 2, enquadramento “flacidez”)",
+     "Varredura 11-16 (post em inglês “faça DEXA antes de começar”)"
+    ],
+    "scan_notes": "Massa magra ≠ músculo (o release da UWA define isso). O nutricionista orienta a alimentação e encaminha o treino ao profissional de educação física. Relacionadas, não reescritas: NT-2026-11-02-05 (massa magra ≠ músculo), NT-2026-10-05-07 (kit de preservação de massa magra), NT-2026-10-12-07 (denominadores de proteína).",
+    "first_detected_date": "2026-11-10",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "translation": {
+    "translated_at": "2026-11-16T09:10:00-03:00",
+    "source_file": "trends/NT-2026-11-16-02.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-16-02",
+    "topic": "T-REx RCT (Nature Medicine, 09–10/11, UWA): in 120 adults aged 50–70 without type 2 diabetes on tirzepatide for 40 weeks, supervised resistance training 3×/week cut lean-tissue loss by ~25% (3.57 vs 4.67 kg) and raised strength ~10% while the untrained group lost ~10%, with the same weight loss (~22 kg) — first RCT pairing a GLP-1/GIP drug with resistance training",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-11-16",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "next_review_date": "2026-11-23",
+    "prediction_status": "frozen",
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_010"
+   },
+   "cohort_id": "cohort_010",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-11-23",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-11-30",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-16",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-11-23"
+  },
+  {
+   "id": "NT-2026-11-16-03",
+   "frozen": {
+    "trend_id": "NT-2026-11-16-03",
+    "topic": "PL 5.229/2025 — the supplement legal framework (production, registration, labelling, advertising, sale, inspection, recall) back in the spotlight: CFN (12/11) ties the week's Anvisa seizures to the bill and says all its contributions were accepted in the rapporteur's preliminary opinion (nutritionist eligible as technical lead/RT; mandatory nutritionist on company technical staff; label and ad warning to seek a nutritionist or health professional); bill 'Pronta para Pauta' in the Câmara plenary since July, last listed 13/08 and not voted",
+    "canonical_topic_name": "What PL 5.229 would change for nutritionists and patients (RT role, mandatory warnings, QR code to Anvisa, lab reports, fines R$500k–R$10M) and why it is still only a bill",
+    "source_market": "BR (Native)",
+    "origin_community": "CFN + Câmara dos Deputados (author Pedro Paulo PSD-RJ; co-authors Tabata Amaral, Mário Heringer; rapporteur Felipe Carreras) + BR supplement enforcement news",
+    "origin_type": "Legislative bill + professional-body advocacy",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X ('PL 5229' OR 'PL 5.229' OR '5229/2025' OR '5.229/2025' OR 'marco legal dos/para suplementos'), no RTs, UTC days 09/11*–16/11*: 0;0;0;0;0;0;0;0 (0/7d; live read 2026-11-16 ~08:48 SP) — no social signal",
+    "reach": "Low (professional channels: CFN site; Câmara news); high practice relevance",
+    "novelty": "Medium-High — no earlier cohort covered the bill; CFN's renewed push came on 12/11 alongside four-brand seizures",
+    "persistence_estimate": "Medium-High — returns whenever the plenary agenda lists it or a new seizure wave hits",
+    "brazil_presence": "Present/Native — Câmara bill, CFN statements",
+    "brazil_momentum": "Stalled in plenary since 13/08; advocacy renewed 12/11",
+    "primary_niches": [
+     "supplements & claims",
+     "professional practice / regulation",
+     "sports supplements market"
+    ],
+    "evidence_temperature": "Strong for the bill text, CFN statement and tramitação (Câmara open data: last event 13/08/2026 'Matéria não apreciada')",
+    "misinformation_risk": "Medium — 'já é lei', 'só nutricionista vai poder vender suplemento', 'suplemento vai precisar de receita'",
+    "audience_question_signal": "Low on social; professional questions expected (Vou poder ser RT de empresa de suplementos? · Muda alguma coisa já?)",
+    "content_opportunity": "Medium-High",
+    "predicted_trajectory": "By +30 (2026-12-16): (a) PL 5.229/2025 is NOT approved by the Câmara dos Deputados plenary (no plenary vote approving the text by 2026-12-16); (b) ≥1 new public communication by CFN, a CRN or a supplement-industry association (e.g., ABIAD, Brasnutri) that cites PL 5.229, dated 2026-11-17 or later; (c) PT X mentions (query above) stay below 20 posts/7d at each checkpoint. All three = HIT; two = PARTIAL; plenary approval = MISS.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "60%",
+    "key_sources": [
+     "https://cfn.org.br/anvisa-determina-apreensao-de-suplementos-alimentares-de-diferentes-marcas-no-brasil/",
+     "https://cfn.org.br/projeto-que-regulamenta-suplementos-alimentares-deve-ser-votado-na-proxima-semana-e-incorpora-contribuicoes-do-cfn/",
+     "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao/fichadetramitacao/?idProposicao=2572690",
+     "https://www.camara.leg.br/noticias/1294401-projeto-cria-regras-para-producao-e-venda-de-suplementos-alimentares"
+    ],
+    "key_accounts": [
+     "@CFN_Nutricao",
+     "@camaradeputados"
+    ],
+    "why_flagged": "Carried from the 11-13 sweep. It is the one regulatory item this week that directly changes the nutritionist's professional role (RT, mandatory staff, label warning) and it answers the 'why so many seizures?' question.",
+    "ProfileA_relevance": 40,
+    "ProfileB_relevance": 88,
+    "merged_from": [
+     "Sweep 11-13 item 3 (CFN on PL 5.229)",
+     "Anvisa RE 4.406/4.407 seizure context (10/11)"
+    ],
+    "scan_notes": "Status from Câmara open data (dadosabertos API, read 16/11): situação 'Pronta para Pauta', PRLP n. 2 by Felipe Carreras on 04/08/2026, last plenary listing 13/08/2026 not voted. Apensado PL 5.319/2025 (fraud). Senate step and sanction still ahead. CFN account handle on X not verified (Unknown). Related, not rewritten: NT-2026-10-19-04 (how to check regularization), NT-2026-11-09-03 (falsified lots).",
+    "first_detected_date": "2026-11-12",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-16-03",
+    "topic": "PL 5.229/2025 — o marco legal dos suplementos (produção, regularização, rotulagem, publicidade, venda, fiscalização e recolhimento) volta aos holofotes: o CFN (12/11) liga as apreensões da semana na Anvisa ao projeto e diz que todas as suas contribuições foram acolhidas no parecer preliminar do relator (nutricionista habilitado como responsável técnico/RT; nutricionista obrigatório no quadro técnico das empresas; advertência no rótulo e na publicidade para buscar orientação de nutricionista ou profissional de saúde); o projeto está “Pronto para Pauta” no Plenário da Câmara desde julho, foi pautado pela última vez em 13/08 e não foi votado",
+    "canonical_topic_name": "O que o PL 5.229 mudaria para nutricionistas e pacientes (papel de RT, advertências obrigatórias, QR Code para a Anvisa, laudos de laboratório, multas de R$500 mil a R$10 milhões) e por que ainda é só um projeto",
+    "source_market": "BR (nativo)",
+    "origin_community": "CFN + Câmara dos Deputados (autor Pedro Paulo PSD-RJ; coautores Tabata Amaral, Mário Heringer; relator Felipe Carreras) + notícias de fiscalização de suplementos no BR",
+    "origin_type": "Projeto de lei + atuação de conselho profissional",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (“PL 5229” OR “PL 5.229” OR “5229/2025” OR “5.229/2025” OR “marco legal dos/para suplementos”), sem RTs, dias UTC 09/11*–16/11*: 0;0;0;0;0;0;0;0 (0/7d; leitura ao vivo em 2026-11-16 ~08:48 SP) — sem sinal nas redes",
+    "reach": "Baixo (canais profissionais: site do CFN; notícias da Câmara); alta relevância para a prática",
+    "novelty": "Média-alta — nenhuma coorte anterior tratou do projeto; o CFN renovou a defesa em 12/11, junto com as apreensões de quatro marcas",
+    "persistence_estimate": "Média-alta — volta sempre que o Plenário pautar o projeto ou surgir nova onda de apreensões",
+    "brazil_presence": "Presente/nativo — projeto na Câmara, manifestações do CFN",
+    "brazil_momentum": "Parado no Plenário desde 13/08; defesa renovada em 12/11",
+    "primary_niches": [
+     "suplementos e alegações",
+     "prática profissional / regulação",
+     "mercado de suplementos esportivos"
+    ],
+    "evidence_temperature": "Forte para o texto do projeto, a nota do CFN e a tramitação (dados abertos da Câmara: último evento em 13/08/2026, “Matéria não apreciada”)",
+    "misinformation_risk": "Média — “já é lei”, “só nutricionista vai poder vender suplemento”, “suplemento vai precisar de receita”",
+    "audience_question_signal": "Baixo nas redes; dúvidas profissionais esperadas (Vou poder ser RT de empresa de suplementos? · Muda alguma coisa já?)",
+    "content_opportunity": "Média-alta",
+    "predicted_trajectory": "Até +30 (2026-12-16): (a) o PL 5.229/2025 NÃO é aprovado pelo Plenário da Câmara dos Deputados (nenhuma votação em Plenário aprovando o texto até 2026-12-16); (b) ≥1 nova comunicação pública do CFN, de um CRN ou de uma associação da indústria de suplementos (ex.: ABIAD, Brasnutri) citando o PL 5.229, com data a partir de 2026-11-17; (c) as menções no X PT (consulta acima) ficam abaixo de 20 posts/7d em cada checkpoint. As três = HIT; duas = PARTIAL; aprovação em Plenário = MISS.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "60%",
+    "key_sources": [
+     "https://cfn.org.br/anvisa-determina-apreensao-de-suplementos-alimentares-de-diferentes-marcas-no-brasil/",
+     "https://cfn.org.br/projeto-que-regulamenta-suplementos-alimentares-deve-ser-votado-na-proxima-semana-e-incorpora-contribuicoes-do-cfn/",
+     "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao/fichadetramitacao/?idProposicao=2572690",
+     "https://www.camara.leg.br/noticias/1294401-projeto-cria-regras-para-producao-e-venda-de-suplementos-alimentares"
+    ],
+    "key_accounts": [
+     "@CFN_Nutricao",
+     "@camaradeputados"
+    ],
+    "why_flagged": "Levado da varredura de 11-13. É o único item regulatório da semana que muda diretamente o papel profissional do nutricionista (RT, presença obrigatória nas empresas, advertência no rótulo) e responde à pergunta “por que tantas apreensões?”.",
+    "ProfileA_relevance": 40,
+    "ProfileB_relevance": 88,
+    "merged_from": [
+     "Varredura 11-13, item 3 (CFN sobre o PL 5.229)",
+     "Contexto das apreensões da Anvisa RE 4.406/4.407 (10/11)"
+    ],
+    "scan_notes": "Situação pelos dados abertos da Câmara (API dadosabertos, lida em 16/11): “Pronta para Pauta”, PRLP n. 2 de Felipe Carreras em 04/08/2026, última vez na pauta do Plenário em 13/08/2026, sem votação. Apensado: PL 5.319/2025 (fraudes). Ainda faltam Senado e sanção. Perfil do CFN no X não verificado (desconhecido). Relacionadas, não reescritas: NT-2026-10-19-04 (como checar regularização), NT-2026-11-09-03 (lotes falsificados).",
+    "first_detected_date": "2026-11-12",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "translation": {
+    "translated_at": "2026-11-16T09:10:00-03:00",
+    "source_file": "trends/NT-2026-11-16-03.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-16-03",
+    "topic": "PL 5.229/2025 — the supplement legal framework (production, registration, labelling, advertising, sale, inspection, recall) back in the spotlight: CFN (12/11) ties the week's Anvisa seizures to the bill and says all its contributions were accepted in the rapporteur's preliminary opinion (nutritionist eligible as technical lead/RT; mandatory nutritionist on company technical staff; label and ad warning to seek a nutritionist or health professional); bill 'Pronta para Pauta' in the Câmara plenary since July, last listed 13/08 and not voted",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-11-16",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "next_review_date": "2026-11-23",
+    "prediction_status": "frozen",
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_010"
+   },
+   "cohort_id": "cohort_010",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-11-23",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-11-30",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-16",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-11-23"
+  },
+  {
+   "id": "NT-2026-11-16-04",
+   "frozen": {
+    "trend_id": "NT-2026-11-16-04",
+    "topic": "Compounded tirzepatide on trial — TJSP (agravo 4165197-31.2026.8.26.0000, reported 10–11/11) lets Urupês (SP) resume its municipal 'Mounjaro manipulado' obesity programme (200 target patients, 280 already treated) after Eli Lilly had obtained an injunction (Valor 05/11); the judge cites Anvisa notes allowing exceptional compounding with individual prescription (NT 200/2025) and finding no sanitary infraction in the tender (NT 391/2026); same week Anvisa RE 4.422 (DOU 12/11) recalls Condor-stored IFA tirzepatide lot 20241030 and all IFA retatrutide for compounding",
+    "canonical_topic_name": "Registered vs compounded vs clandestine tirzepatide: what is legal, what the Urupês case and RE 4.422 mean, and how nutritionists should talk to patients using 'manipulada'",
+    "source_market": "BR (Native)",
+    "origin_community": "TJSP / ConJur, CNN Brasil, UOL, Valor, Portal Tela; Anvisa/DOU (RE 4.422); compounding-pharmacy and patient discourse",
+    "origin_type": "Court decision + regulatory recall",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (manipulada OR manipulado OR manipulação OR manipulados) × (tirzepatida OR mounjaro OR monjauro OR retatrutida), no RTs, UTC days 09/11*–16/11*: 0;7;3;3;1;1;0;0 (15/7d; live read 2026-11-16 ~08:48 SP); RE 4.422 sweep query retatrutida/insumos 6 (11-11) → 21 (11-12) → 0 (11-13)",
+    "reach": "Medium in news (CNN Brasil, UOL, Valor, ConJur; CNN post on RE 4.422 3.4k imp), low social",
+    "novelty": "High — compounded tirzepatide in a public (SUS municipal) programme and the Lilly litigation were not covered by earlier cohorts",
+    "persistence_estimate": "Medium-High — merits judgment pending; other municipalities and pharmacies may copy; Anvisa keeps acting on GLP-1 APIs",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "News-driven, episodic (05/11 injunction → 10–11/11 reversal → 12/11 RE 4.422)",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "public health / SUS",
+     "compounding & product safety"
+    ],
+    "evidence_temperature": "Strong for the legal/regulatory facts (court decision text via ConJur, DOU); clinical equivalence of compounded tirzepatide Unknown",
+    "misinformation_risk": "High — 'manipulada é igual ao Mounjaro e mais barata', 'Anvisa proibiu a tirzepatida manipulada' (it recalled one API lot), 'retatrutida manipulada é legal'",
+    "audience_question_signal": "Yes (news replies) — Minha tirzepatida manipulada é segura? · Posso pegar pelo SUS da minha cidade? · Retatrutida existe à venda?",
+    "content_opportunity": "Medium-High",
+    "predicted_trajectory": "By +30 (2026-12-16): (a) ≥1 further public development on compounded GLP-1/GIP drugs in Brazil dated 2026-11-17 or later — a new court decision (Urupês merits or another case), an Anvisa act/alert on tirzepatide or retatrutide APIs or compounding, or another municipality announcing a compounded-tirzepatide programme; (b) Anvisa does NOT issue a general ban on compounding tirzepatide by 2026-12-16; (c) PT X compounded-tirzepatide count (query above) stays below 100 posts/7d at each checkpoint. All three = HIT; two = PARTIAL; a general ban = MISS.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "60%",
+    "key_sources": [
+     "https://conjur.com.br/2026-nov-11/municipio-e-autorizado-a-fornecer-caneta-emagrecedora-manipulada-na-rede-publica/",
+     "https://www.cnnbrasil.com.br/saude/tj-libera-distribuicao-de-mounjaro-manipulado-a-moradores-em-cidade-de-sp/",
+     "https://valor.globo.com/empresas/noticia/2026/11/05/eli-lilly-consegue-barrar-programa-com-mounjaro-manipulado-em-urupes-no-interior-de-sao-paulo.ghtml",
+     "http://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-insumos-tirzepatida-e-retatrutida-por-armazenamento-irregular"
+    ],
+    "key_accounts": [
+     "@CNNBrasil",
+     "@anvisa_oficial",
+     "@itatiaia",
+     "@cartacapital"
+    ],
+    "why_flagged": "RE 4.422 was carried from the 11-13 sweep; the Urupês court reversal surfaced in today's cohort discovery. Together they make 'manipulada' a distinct legal/safety question from clandestine Paraguay pens (NT-2026-11-16-01).",
+    "ProfileA_relevance": 35,
+    "ProfileB_relevance": 65,
+    "merged_from": [
+     "Sweep 11-13 item 1 (RE 4.422 Condor IFA recall)",
+     "Cohort discovery 11-16 (TJSP Urupês 'Mounjaro manipulado')",
+     "Sweep 11-06/11-09 notes (Bolsa Mounjaro)"
+    ],
+    "scan_notes": "Prescription and compounding are medical/pharmacy acts; nutritionists orient intake and refer. Merits of the Urupês case pending (Unknown date). Anvisa NT numbers as cited by the court via ConJur. Related, not rewritten: NT-2026-09-28-08 (retatrutide), NT-2026-10-12-03 (research peptides).",
+    "first_detected_date": "2026-11-05",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-16-04",
+    "topic": "Tirzepatida manipulada nos tribunais — o TJSP (agravo 4165197-31.2026.8.26.0000, noticiado em 10–11/11) permite que Urupês (SP) retome seu programa municipal de obesidade com “Mounjaro manipulado” (meta de 200 pacientes, 280 já em tratamento) depois que a Eli Lilly obteve liminar (Valor 05/11); a desembargadora cita notas da Anvisa que admitem a manipulação em caráter excepcional com prescrição individualizada (NT 200/2025) e que não viram infração sanitária no credenciamento (NT 391/2026); na mesma semana a Anvisa (RE 4.422, DOU 12/11) recolheu o lote 20241030 de IFA tirzepatida armazenado na Condor e todos os lotes de IFA retatrutida destinados à manipulação",
+    "canonical_topic_name": "Tirzepatida registrada vs manipulada vs clandestina: o que é legal, o que o caso Urupês e a RE 4.422 significam e como o nutricionista deve conversar com pacientes que usam “manipulada”",
+    "source_market": "BR (nativo)",
+    "origin_community": "TJSP / ConJur, CNN Brasil, UOL, Valor, Portal Tela; Anvisa/DOU (RE 4.422); discurso de farmácias de manipulação e pacientes",
+    "origin_type": "Decisão judicial + recolhimento regulatório",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (manipulada OR manipulado OR manipulação OR manipulados) × (tirzepatida OR mounjaro OR monjauro OR retatrutida), sem RTs, dias UTC 09/11*–16/11*: 0;7;3;3;1;1;0;0 (15/7d; leitura ao vivo em 2026-11-16 ~08:48 SP); consulta da varredura retatrutida/insumos da RE 4.422: 6 (11-11) → 21 (11-12) → 0 (11-13)",
+    "reach": "Médio nas notícias (CNN Brasil, UOL, Valor, ConJur; post da CNN sobre a RE 4.422 com 3,4 mil impressões), baixo nas redes",
+    "novelty": "Alta — tirzepatida manipulada num programa público (SUS municipal) e a disputa judicial com a Lilly não foram tratadas em coortes anteriores",
+    "persistence_estimate": "Média-alta — o mérito ainda será julgado; outros municípios e farmácias podem copiar; a Anvisa segue agindo sobre insumos de GLP-1",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Puxado por notícias, episódico (liminar em 05/11 → reversão em 10–11/11 → RE 4.422 em 12/11)",
+    "primary_niches": [
+     "GLP-1 / clínica de obesidade",
+     "saúde pública / SUS",
+     "manipulação e segurança de produtos"
+    ],
+    "evidence_temperature": "Forte para os fatos jurídicos/regulatórios (texto da decisão via ConJur, DOU); equivalência clínica da tirzepatida manipulada: desconhecida",
+    "misinformation_risk": "Alto — “manipulada é igual ao Mounjaro e mais barata”, “a Anvisa proibiu a tirzepatida manipulada” (recolheu um lote de insumo), “retatrutida manipulada é legal”",
+    "audience_question_signal": "Sim (respostas às notícias) — Minha tirzepatida manipulada é segura? · Posso pegar pelo SUS da minha cidade? · Retatrutida existe à venda?",
+    "content_opportunity": "Média-alta",
+    "predicted_trajectory": "Até +30 (2026-12-16): (a) ≥1 novo desdobramento público sobre fármacos GLP-1/GIP manipulados no Brasil, com data a partir de 2026-11-17 — nova decisão judicial (mérito de Urupês ou outro caso), ato/alerta da Anvisa sobre insumos de tirzepatida ou retatrutida ou sobre manipulação, ou outro município anunciando programa com tirzepatida manipulada; (b) a Anvisa NÃO publica proibição geral da manipulação de tirzepatida até 2026-12-16; (c) a contagem no X PT de tirzepatida manipulada (consulta acima) fica abaixo de 100 posts/7d em cada checkpoint. As três = HIT; duas = PARTIAL; proibição geral = MISS.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "60%",
+    "key_sources": [
+     "https://conjur.com.br/2026-nov-11/municipio-e-autorizado-a-fornecer-caneta-emagrecedora-manipulada-na-rede-publica/",
+     "https://www.cnnbrasil.com.br/saude/tj-libera-distribuicao-de-mounjaro-manipulado-a-moradores-em-cidade-de-sp/",
+     "https://valor.globo.com/empresas/noticia/2026/11/05/eli-lilly-consegue-barrar-programa-com-mounjaro-manipulado-em-urupes-no-interior-de-sao-paulo.ghtml",
+     "http://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-insumos-tirzepatida-e-retatrutida-por-armazenamento-irregular"
+    ],
+    "key_accounts": [
+     "@CNNBrasil",
+     "@anvisa_oficial",
+     "@itatiaia",
+     "@cartacapital"
+    ],
+    "why_flagged": "A RE 4.422 foi levada da varredura de 11-13; a reversão judicial de Urupês apareceu na descoberta da coorte de hoje. Juntas, fazem da “manipulada” uma questão jurídica e de segurança diferente das canetas clandestinas do Paraguai (NT-2026-11-16-01).",
+    "ProfileA_relevance": 35,
+    "ProfileB_relevance": 65,
+    "merged_from": [
+     "Varredura 11-13, item 1 (recolhimento de IFA na Condor, RE 4.422)",
+     "Descoberta da coorte 11-16 (TJSP Urupês, “Mounjaro manipulado”)",
+     "Notas das varreduras 11-06/11-09 (Bolsa Mounjaro)"
+    ],
+    "scan_notes": "Prescrição e manipulação são atos médicos/farmacêuticos; o nutricionista orienta a alimentação e encaminha. Mérito do caso Urupês pendente (data desconhecida). Números das notas técnicas da Anvisa conforme citados na decisão via ConJur. Relacionadas, não reescritas: NT-2026-09-28-08 (retatrutida), NT-2026-10-12-03 (peptídeos de pesquisa).",
+    "first_detected_date": "2026-11-05",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "translation": {
+    "translated_at": "2026-11-16T09:10:00-03:00",
+    "source_file": "trends/NT-2026-11-16-04.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-16-04",
+    "topic": "Compounded tirzepatide on trial — TJSP (agravo 4165197-31.2026.8.26.0000, reported 10–11/11) lets Urupês (SP) resume its municipal 'Mounjaro manipulado' obesity programme (200 target patients, 280 already treated) after Eli Lilly had obtained an injunction (Valor 05/11); the judge cites Anvisa notes allowing exceptional compounding with individual prescription (NT 200/2025) and finding no sanitary infraction in the tender (NT 391/2026); same week Anvisa RE 4.422 (DOU 12/11) recalls Condor-stored IFA tirzepatide lot 20241030 and all IFA retatrutide for compounding",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-11-16",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "next_review_date": "2026-11-23",
+    "prediction_status": "frozen",
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_010"
+   },
+   "cohort_id": "cohort_010",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-11-23",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-11-30",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-16",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-11-23"
+  },
+  {
+   "id": "NT-2026-11-16-05",
+   "frozen": {
+    "trend_id": "NT-2026-11-16-05",
+    "topic": "'Caneta para o verão' — pre-summer aesthetic use of GLP-1 pens to lose 2–5 kg; ABRAN president Durval Ribas Filho (Correio, 14/11, XXX Congresso Brasileiro de Nutrologia): 'A pílula mágica não existe… a injeção mágica também não existe', warns of banalisation, self-medication, regain after stopping and irregular/compounded products",
+    "canonical_topic_name": "Seasonal counselling for the 'lose weight for summer with a pen' wave: indication vs aesthetics, regain after stopping, lean-mass and food-intake risks of short courses",
+    "source_market": "BR (Native)",
+    "origin_community": "ABRAN / Correio 24 Horas (syndicated by regional sites); seasonal BR health press",
+    "origin_type": "Professional-society warning (seasonal)",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (caneta OR canetas OR mounjaro OR ozempic OR tirzepatida OR semaglutida) × verão, no RTs, UTC days 09/11*–16/11*: 1;2;0;0;1;1;0;0 (5/7d; live read 2026-11-16 ~08:48 SP) — pre-seasonal baseline; Correio post 662 imp",
+    "reach": "Low-Medium now (one long interview + syndication); expected to rise toward December",
+    "novelty": "Medium — pens are saturated, but the summer framing is new for this radar (first summer since BR pen prices fell below R$400)",
+    "persistence_estimate": "Medium — seasonal (Nov–Feb), likely to recur at Carnival",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Pre-seasonal, flat",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "aesthetics / body image",
+     "sports/hypertrophy (summer cut)"
+    ],
+    "evidence_temperature": "Expert opinion (society president); regain-after-stopping evidence is established in trials but not newly cited here",
+    "misinformation_risk": "High — 'uso só até o verão e paro', 'pra 3 quilos não tem problema', 'caneta substitui dieta'",
+    "audience_question_signal": "Expected (seasonal) — Posso usar só para o verão? · Engordo tudo de volta se parar? · Quanto perco em um mês?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2026-12-16): (a) ≥3 Brazilian outlets publish pieces framing GLP-1 pens around summer / 'emagrecer para o verão' / end-of-year weight loss, dated 2026-11-17 or later; (b) PT X pens × verão (query above) reaches ≥20 posts/7d in the 7-day window ending at the +30 checkpoint (vs 5 in 09–16/11). Both = HIT; one = PARTIAL.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://www.correio24horas.com.br/saude/canetas-emagrecedoras-para-o-verao-medico-alerta-a-pilula-magica-nao-existe-1126",
+     "http://www.jaguarariacontece.com.br/2026/11/canetas-emagrecedoras-para-o-verao.html"
+    ],
+    "key_accounts": [
+     "@correio24horas"
+    ],
+    "why_flagged": "Carried from the 11-16 sweep as a content angle; seasonal demand shift that falls squarely on nutritionists (short-course requests, regain, lean mass).",
+    "ProfileA_relevance": 50,
+    "ProfileB_relevance": 35,
+    "merged_from": [
+     "Sweep 11-16 item 3 (Correio/ABRAN summer warning)"
+    ],
+    "scan_notes": "Prescribing is medical; nutritionists address expectations, intake and regain prevention. The '13 deaths in the UK' mention in the interview is reported speech, not verified here. Related, not rewritten: NT-2026-09-28-06 (discontinuation/regain).",
+    "first_detected_date": "2026-11-14",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-16-05",
+    "topic": "“Caneta para o verão” — uso estético de canetas GLP-1 antes do verão para perder 2–5 kg; o presidente da ABRAN, Durval Ribas Filho (Correio, 14/11, XXX Congresso Brasileiro de Nutrologia): “A pílula mágica não existe… a injeção mágica também não existe”; alerta para banalização, automedicação, reganho de peso ao parar e produtos irregulares/manipulados",
+    "canonical_topic_name": "Orientação sazonal para a onda “emagrecer para o verão com caneta”: indicação vs estética, reganho ao parar, riscos de massa magra e de ingestão em tratamentos curtos",
+    "source_market": "BR (nativo)",
+    "origin_community": "ABRAN / Correio 24 Horas (republicado por sites regionais); imprensa de saúde sazonal no BR",
+    "origin_type": "Alerta de sociedade profissional (sazonal)",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (caneta OR canetas OR mounjaro OR ozempic OR tirzepatida OR semaglutida) × verão, sem RTs, dias UTC 09/11*–16/11*: 1;2;0;0;1;1;0;0 (5/7d; leitura ao vivo em 2026-11-16 ~08:48 SP) — linha de base pré-sazonal; post do Correio com 662 impressões",
+    "reach": "Baixo a médio agora (uma entrevista longa + republicações); tende a subir até dezembro",
+    "novelty": "Média — canetas são tema saturado, mas o enquadramento do verão é novo neste radar (primeiro verão com canetas abaixo de R$400 no BR)",
+    "persistence_estimate": "Média — sazonal (nov–fev), deve voltar no Carnaval",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Pré-sazonal, estável",
+    "primary_niches": [
+     "GLP-1 / clínica de obesidade",
+     "estética / imagem corporal",
+     "esporte/hipertrofia (cutting de verão)"
+    ],
+    "evidence_temperature": "Opinião de especialista (presidente de sociedade); a evidência de reganho após a suspensão é consolidada em ensaios, mas não foi citada de novo aqui",
+    "misinformation_risk": "Alto — “uso só até o verão e paro”, “pra 3 quilos não tem problema”, “caneta substitui dieta”",
+    "audience_question_signal": "Esperado (sazonal) — Posso usar só para o verão? · Engordo tudo de volta se parar? · Quanto perco em um mês?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2026-12-16): (a) ≥3 veículos brasileiros publicam matérias que associam canetas GLP-1 ao verão / “emagrecer para o verão” / emagrecimento de fim de ano, com data a partir de 2026-11-17; (b) a contagem no X PT canetas × verão (consulta acima) chega a ≥20 posts/7d na janela de 7 dias que termina no checkpoint de +30 (vs 5 em 09–16/11). As duas = HIT; uma = PARTIAL.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://www.correio24horas.com.br/saude/canetas-emagrecedoras-para-o-verao-medico-alerta-a-pilula-magica-nao-existe-1126",
+     "http://www.jaguarariacontece.com.br/2026/11/canetas-emagrecedoras-para-o-verao.html"
+    ],
+    "key_accounts": [
+     "@correio24horas"
+    ],
+    "why_flagged": "Levado da varredura de 11-16 como ângulo de conteúdo; mudança sazonal de demanda que cai em cheio no consultório do nutricionista (pedidos de tratamento curto, reganho, massa magra).",
+    "ProfileA_relevance": 50,
+    "ProfileB_relevance": 35,
+    "merged_from": [
+     "Varredura 11-16, item 3 (alerta de verão Correio/ABRAN)"
+    ],
+    "scan_notes": "A prescrição é médica; o nutricionista trabalha expectativas, alimentação e prevenção do reganho. A menção a “13 mortes no Reino Unido” na entrevista é fala reproduzida, não verificada aqui. Relacionada, não reescrita: NT-2026-09-28-06 (descontinuação/reganho).",
+    "first_detected_date": "2026-11-14",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "translation": {
+    "translated_at": "2026-11-16T09:10:00-03:00",
+    "source_file": "trends/NT-2026-11-16-05.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-16-05",
+    "topic": "'Caneta para o verão' — pre-summer aesthetic use of GLP-1 pens to lose 2–5 kg; ABRAN president Durval Ribas Filho (Correio, 14/11, XXX Congresso Brasileiro de Nutrologia): 'A pílula mágica não existe… a injeção mágica também não existe', warns of banalisation, self-medication, regain after stopping and irregular/compounded products",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-11-16",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "next_review_date": "2026-11-23",
+    "prediction_status": "frozen",
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_010"
+   },
+   "cohort_id": "cohort_010",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-11-23",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-11-30",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-16",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-11-23"
+  },
+  {
+   "id": "NT-2026-11-16-06",
+   "frozen": {
+    "trend_id": "NT-2026-11-16-06",
+    "topic": "'Caneta para obesidade no SUS' meets the label gap — the cheaper post-patent semaglutides are registered only for type 2 diabetes (SBT: 23 Ozempic similars approved in 2026, 18 DM2-only); only Novo Nordisk holds an obesity indication; Anvisa is reviewing 2 new obesity registrations under priority (26/10, no deadline) and no DM2 maker has asked to add obesity (EMS evaluating Ozivy); Conitec meets 23/11 with the topic not confirmed on the agenda; minister Padilha expects a first analysis in December and pens in the SUS in 2027",
+    "canonical_topic_name": "Patient FAQ on SUS access to pens: why 'generic' semaglutide is DM2-only, what Conitec, consulta pública and a clinical protocol still require, and the pilot (250 patients) that exists today",
+    "source_market": "BR (Native)",
+    "origin_community": "g1 (13/11) via Saúde na Lei; SBT News; Estadão (Padilha); Ministério da Saúde; X political posts (@5elemento, @costanortenews myth)",
+    "origin_type": "Health-policy process + regulatory labelling",
+    "source_layer": "Discovery + Propagation",
+    "stage": "Brazil Growing",
+    "velocity": "PT X (caneta OR canetas OR semaglutida OR ozempic) × SUS, no RTs, UTC days 09/11*–16/11*: 14;19;24;12;10;8;7;4 (98/7d; live read 2026-11-16 ~08:48 SP) — declining from the October electoral peak; Conitec × pens: 0;1;0;0;0;0;1;0 (2/7d)",
+    "reach": "Medium in news (g1, SBT, Estadão), moderate social",
+    "novelty": "Medium — NT-2026-10-19-06 and NT-2026-11-02-04 covered SUS expectations and pen literacy; the DM2-only label gap as a barrier to public purchase and the 23/11–December Conitec timing are new",
+    "persistence_estimate": "High — Conitec, consulta pública and 2027 rollout keep it alive",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Steady-declining on social; event-driven upside (Conitec)",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "public health / SUS"
+    ],
+    "evidence_temperature": "Strong for process facts (MS, Anvisa statements via g1); Conitec agenda Unknown",
+    "misinformation_risk": "High — 'as novas canetas vão ser distribuídas para obesidade no SUS' (@costanortenews), 'genérico já é para obesidade', 'SUS já dá caneta'",
+    "audience_question_signal": "Yes — Quando a caneta chega ao SUS? · O genérico serve para obesidade? · Quem vai ter direito?",
+    "content_opportunity": "Medium-High",
+    "predicted_trajectory": "By +30 (2026-12-16): (a) Conitec publicly records a first analysis of semaglutide and/or liraglutide for obesity — a preliminary recommendation (favourable or not) or the opening of a consulta pública — reported by Conitec/MS or national press; (b) no DM2-only generic/similar semaglutide gains an obesity indication from Anvisa by 2026-12-16; (c) no routine SUS dispensing of GLP-1 drugs for obesity starts outside the pilot by 2026-12-16. All three = HIT; (a) missing with (b)+(c) holding = PARTIAL; (b) or (c) failing = MISS.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://saudenalei.com.br/noticias/caneta-obesidade-sus-semaglutida-generica-so-tem-bula-para-diabetes-conitec-23-novembro/",
+     "https://www.estadao.com.br/brasil/canetas-para-obesidade-podem-chegar-ao-sus-em-2027-diz-ministro-entenda/",
+     "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/setembro/ministerio-da-saude-protocola-na-conitec-pedido-de-analise-para-incorporacao-de-canetas-emagrecedoras-no-sus",
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-registra-duas-novas-canetas-de-semaglutida"
+    ],
+    "key_accounts": [
+     "@sbtnews",
+     "@5elemento",
+     "@costanortenews",
+     "@minsaude"
+    ],
+    "why_flagged": "Carried from the 11-11/11-12/11-16 sweeps (generic/similar wave, SUS myth). Conitec's 23/11 meeting and December analysis give a dated, falsifiable event inside the review window.",
+    "ProfileA_relevance": 25,
+    "ProfileB_relevance": 30,
+    "merged_from": [
+     "Sweep 11-11 (RE 4.411 generic + Loryvia)",
+     "Sweep 11-12 (SBT 23 similars; SUS myth)",
+     "Sweep 11-16 (@5elemento SUS continuation)"
+    ],
+    "scan_notes": "Distinct question from NT-2026-11-02-04 (which predicts no FINAL Conitec decision by 12-02) and NT-2026-10-19-06 (electoral SUS framing): this trend predicts whether a FIRST/preliminary analysis happens. Off-label prescribing is a medical decision. Conitec agenda for 23/11 Unknown.",
+    "first_detected_date": "2026-11-11",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-16-06",
+    "topic": "“Caneta para obesidade no SUS” esbarra na bula — as semaglutidas mais baratas pós-patente estão registradas só para diabetes tipo 2 (SBT: 23 similares do Ozempic aprovados em 2026, 18 só para DM2); só a Novo Nordisk tem indicação para obesidade; a Anvisa analisa 2 novos registros para obesidade com prioridade (26/10, sem prazo) e nenhum fabricante de DM2 pediu para incluir obesidade (a EMS avalia para o Ozivy); a Conitec se reúne em 23/11 sem confirmação do tema na pauta; o ministro Padilha espera uma primeira análise em dezembro e canetas no SUS em 2027",
+    "canonical_topic_name": "FAQ do paciente sobre acesso às canetas no SUS: por que a semaglutida “genérica” é só para DM2, o que ainda falta (Conitec, consulta pública, protocolo clínico) e o projeto-piloto (250 pacientes) que existe hoje",
+    "source_market": "BR (nativo)",
+    "origin_community": "g1 (13/11) via Saúde na Lei; SBT News; Estadão (Padilha); Ministério da Saúde; posts políticos no X (@5elemento, mito de @costanortenews)",
+    "origin_type": "Processo de política de saúde + rotulagem regulatória",
+    "source_layer": "Descoberta + Propagação",
+    "stage": "Brazil Growing",
+    "velocity": "X PT (caneta OR canetas OR semaglutida OR ozempic) × SUS, sem RTs, dias UTC 09/11*–16/11*: 14;19;24;12;10;8;7;4 (98/7d; leitura ao vivo em 2026-11-16 ~08:48 SP) — caindo desde o pico eleitoral de outubro; Conitec × canetas: 0;1;0;0;0;0;1;0 (2/7d)",
+    "reach": "Médio nas notícias (g1, SBT, Estadão), moderado nas redes",
+    "novelty": "Média — a NT-2026-10-19-06 e a NT-2026-11-02-04 trataram das expectativas sobre o SUS e da escolha entre canetas; a bula só para DM2 como barreira à compra pública e o calendário Conitec 23/11–dezembro são novos",
+    "persistence_estimate": "Alta — Conitec, consulta pública e implantação em 2027 mantêm o tema vivo",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Estável a em queda nas redes; potencial de alta ligado a eventos (Conitec)",
+    "primary_niches": [
+     "GLP-1 / clínica de obesidade",
+     "saúde pública / SUS"
+    ],
+    "evidence_temperature": "Forte para os fatos do processo (declarações do MS e da Anvisa via g1); pauta da Conitec: desconhecida",
+    "misinformation_risk": "Alto — “as novas canetas vão ser distribuídas para obesidade no SUS” (@costanortenews), “genérico já é para obesidade”, “SUS já dá caneta”",
+    "audience_question_signal": "Sim — Quando a caneta chega ao SUS? · O genérico serve para obesidade? · Quem vai ter direito?",
+    "content_opportunity": "Média-alta",
+    "predicted_trajectory": "Até +30 (2026-12-16): (a) a Conitec registra publicamente uma primeira análise da semaglutida e/ou liraglutida para obesidade — recomendação preliminar (favorável ou não) ou abertura de consulta pública — divulgada pela Conitec/MS ou pela imprensa nacional; (b) nenhuma semaglutida genérica/similar registrada só para DM2 ganha indicação para obesidade na Anvisa até 2026-12-16; (c) não começa dispensação rotineira de GLP-1 para obesidade no SUS fora do projeto-piloto até 2026-12-16. As três = HIT; (a) ausente com (b)+(c) mantidas = PARTIAL; falha em (b) ou (c) = MISS.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://saudenalei.com.br/noticias/caneta-obesidade-sus-semaglutida-generica-so-tem-bula-para-diabetes-conitec-23-novembro/",
+     "https://www.estadao.com.br/brasil/canetas-para-obesidade-podem-chegar-ao-sus-em-2027-diz-ministro-entenda/",
+     "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/setembro/ministerio-da-saude-protocola-na-conitec-pedido-de-analise-para-incorporacao-de-canetas-emagrecedoras-no-sus",
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-registra-duas-novas-canetas-de-semaglutida"
+    ],
+    "key_accounts": [
+     "@sbtnews",
+     "@5elemento",
+     "@costanortenews",
+     "@minsaude"
+    ],
+    "why_flagged": "Levado das varreduras de 11-11/11-12/11-16 (onda de genéricos/similares, mito do SUS). A reunião da Conitec em 23/11 e a análise prevista para dezembro dão um evento datado e verificável dentro da janela de revisão.",
+    "ProfileA_relevance": 25,
+    "ProfileB_relevance": 30,
+    "merged_from": [
+     "Varredura 11-11 (RE 4.411: genérico + Loryvia)",
+     "Varredura 11-12 (SBT: 23 similares; mito do SUS)",
+     "Varredura 11-16 (@5elemento, continuação sobre o SUS)"
+    ],
+    "scan_notes": "Pergunta diferente da NT-2026-11-02-04 (que prevê nenhuma decisão FINAL da Conitec até 12-02) e da NT-2026-10-19-06 (enquadramento eleitoral do SUS): esta tendência prevê se uma PRIMEIRA análise/recomendação preliminar acontece. Prescrição off-label é decisão médica. Pauta da Conitec de 23/11: desconhecida.",
+    "first_detected_date": "2026-11-11",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "translation": {
+    "translated_at": "2026-11-16T09:10:00-03:00",
+    "source_file": "trends/NT-2026-11-16-06.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-16-06",
+    "topic": "'Caneta para obesidade no SUS' meets the label gap — the cheaper post-patent semaglutides are registered only for type 2 diabetes (SBT: 23 Ozempic similars approved in 2026, 18 DM2-only); only Novo Nordisk holds an obesity indication; Anvisa is reviewing 2 new obesity registrations under priority (26/10, no deadline) and no DM2 maker has asked to add obesity (EMS evaluating Ozivy); Conitec meets 23/11 with the topic not confirmed on the agenda; minister Padilha expects a first analysis in December and pens in the SUS in 2027",
+    "stage_at_freeze": "Brazil Growing",
+    "prediction_freeze_date": "2026-11-16",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "next_review_date": "2026-11-23",
+    "prediction_status": "frozen",
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_010"
+   },
+   "cohort_id": "cohort_010",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-11-23",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-11-30",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-16",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-11-23"
+  },
+  {
+   "id": "NT-2026-11-16-07",
+   "frozen": {
+    "trend_id": "NT-2026-11-16-07",
+    "topic": "'A caneta do nutricionista' — CRN-3 (SP+MS) campaign by Brick, AI-produced 30\"/15\" films on open TV, streaming, DOOH and digital from 10/11: the 'other pen' is the nutritionist's ballpoint; tagline 'Consulte sempre um nutricionista. Exija o CRN' — a professional body positioning nutritionists inside the pen era ('com ou sem a outra caneta')",
+    "canonical_topic_name": "Positioning toolkit for nutritionists in the GLP-1 era: how councils frame the nutritionist's role with patients on or off pens, and how professionals can reuse the message ethically",
+    "source_market": "BR (Native)",
+    "origin_community": "CRN-3 + agency Brick (Janela Publicitária, 10/11)",
+    "origin_type": "Professional-council campaign",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X ('caneta do nutricionista' OR (CRN/CRN3/CRN-3/CFN × caneta(s) × nutricionista)), no RTs, UTC days 09/11*–16/11*: 0;0;0;0;0;0;0;0 (0/7d; live read 2026-11-16 ~08:48 SP)",
+    "reach": "Low on X; paid media reach in SP/MS (TV, streaming, DOOH) not published (Unknown)",
+    "novelty": "High — first council ad campaign aimed at the pen debate found by this radar",
+    "persistence_estimate": "Medium — depends on whether CFN/other CRNs follow",
+    "brazil_presence": "Present/Native (SP, MS)",
+    "brazil_momentum": "Launch phase",
+    "primary_niches": [
+     "professional practice / positioning",
+     "GLP-1 / obesity clinic"
+    ],
+    "evidence_temperature": "N/A (campaign) — facts from trade press",
+    "misinformation_risk": "Low-Medium — risk of being read as 'nutricionista contra caneta'; the campaign itself says it is not a competition",
+    "audience_question_signal": "Professional — Como me posicionar sem atacar a caneta? · Posso usar a campanha nas minhas redes?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2026-12-16): (a) ≥1 other CRN or the CFN publishes or launches a campaign or official content specifically about the nutritionist's role for people using GLP-1 pens, dated 2026-11-17 or later (sharing/reposting CRN-3's films counts); (b) PT X campaign count (query above) stays below 30 posts/7d at each checkpoint (no viral spread on X). Both = HIT; one = PARTIAL.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://janela.com.br/2026/11/10/brick-cria-campanha-para-o-crn3-e-da-protagonismo-aos-nutricionistas-no-debate-sobre-canetas-emagrecedoras/"
+    ],
+    "key_accounts": [
+     "@crn3"
+    ],
+    "why_flagged": "Carried from the 11-13 sweep. Directly useful for the customer base (Brazilian nutritionists) as a positioning angle in a week dominated by pen enforcement news.",
+    "ProfileA_relevance": 30,
+    "ProfileB_relevance": 25,
+    "merged_from": [
+     "Sweep 11-13 item 4 (CRN-3 campaign)"
+    ],
+    "scan_notes": "CRN-3 X handle not verified (Unknown). Ethics: CFN Code (Res. 856/2026) vigência 23/01/2027 — reuse must avoid before/after and drug promotion. Related, not rewritten: NT-2026-10-05-10, NT-2026-09-28-10 (CFN ethics × pen ads).",
+    "first_detected_date": "2026-11-10",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-16-07",
+    "topic": "“A caneta do nutricionista” — campanha do CRN-3 (SP+MS) criada pela Brick, com filmes de 30\" e 15\" produzidos com IA, em TV aberta, streaming, DOOH e digital desde 10/11: a “outra caneta” é a esferográfica do nutricionista; assinatura “Consulte sempre um nutricionista. Exija o CRN” — um conselho profissional posicionando o nutricionista na era das canetas (“com ou sem a outra caneta”)",
+    "canonical_topic_name": "Kit de posicionamento para nutricionistas na era dos GLP-1: como os conselhos enquadram o papel do nutricionista para pacientes com ou sem caneta e como o profissional pode reutilizar a mensagem com ética",
+    "source_market": "BR (nativo)",
+    "origin_community": "CRN-3 + agência Brick (Janela Publicitária, 10/11)",
+    "origin_type": "Campanha de conselho profissional",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (“caneta do nutricionista” OR (CRN/CRN3/CRN-3/CFN × caneta(s) × nutricionista)), sem RTs, dias UTC 09/11*–16/11*: 0;0;0;0;0;0;0;0 (0/7d; leitura ao vivo em 2026-11-16 ~08:48 SP)",
+    "reach": "Baixo no X; alcance da mídia paga em SP/MS (TV, streaming, DOOH) não divulgado (desconhecido)",
+    "novelty": "Alta — primeira campanha publicitária de conselho voltada ao debate das canetas encontrada por este radar",
+    "persistence_estimate": "Média — depende de o CFN/outros CRNs seguirem",
+    "brazil_presence": "Presente/nativo (SP, MS)",
+    "brazil_momentum": "Fase de lançamento",
+    "primary_niches": [
+     "prática profissional / posicionamento",
+     "GLP-1 / clínica de obesidade"
+    ],
+    "evidence_temperature": "N/A (campanha) — fatos da imprensa especializada em publicidade",
+    "misinformation_risk": "Baixa-média — risco de ser lida como “nutricionista contra a caneta”; a própria campanha diz que não é competição",
+    "audience_question_signal": "Profissional — Como me posicionar sem atacar a caneta? · Posso usar a campanha nas minhas redes?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2026-12-16): (a) ≥1 outro CRN ou o CFN publica ou lança campanha ou conteúdo oficial especificamente sobre o papel do nutricionista para quem usa canetas GLP-1, com data a partir de 2026-11-17 (compartilhar/republicar os filmes do CRN-3 conta); (b) a contagem no X PT da campanha (consulta acima) fica abaixo de 30 posts/7d em cada checkpoint (sem viralização no X). As duas = HIT; uma = PARTIAL.",
+    "prediction_timeframe": "+7 2026-11-23 · +14 2026-11-30 · +30 2026-12-16",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://janela.com.br/2026/11/10/brick-cria-campanha-para-o-crn3-e-da-protagonismo-aos-nutricionistas-no-debate-sobre-canetas-emagrecedoras/"
+    ],
+    "key_accounts": [
+     "@crn3"
+    ],
+    "why_flagged": "Levado da varredura de 11-13. Útil diretamente para a base de clientes (nutricionistas brasileiros) como ângulo de posicionamento numa semana dominada por notícias de fiscalização de canetas.",
+    "ProfileA_relevance": 30,
+    "ProfileB_relevance": 25,
+    "merged_from": [
+     "Varredura 11-13, item 4 (campanha do CRN-3)"
+    ],
+    "scan_notes": "Perfil do CRN-3 no X não verificado (desconhecido). Ética: Código do CFN (Res. 856/2026) com vigência em 23/01/2027 — a reutilização deve evitar antes/depois e promoção de medicamentos. Relacionadas, não reescritas: NT-2026-10-05-10, NT-2026-09-28-10 (ética do CFN × propaganda de canetas).",
+    "first_detected_date": "2026-11-10",
+    "latest_observation_date": "2026-11-16",
+    "prediction_freeze_date": "2026-11-16",
+    "next_review_date": "2026-11-23",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_010"
+   },
+   "translation": {
+    "translated_at": "2026-11-16T09:10:00-03:00",
+    "source_file": "trends/NT-2026-11-16-07.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-16-07",
+    "topic": "'A caneta do nutricionista' — CRN-3 (SP+MS) campaign by Brick, AI-produced 30\"/15\" films on open TV, streaming, DOOH and digital from 10/11: the 'other pen' is the nutritionist's ballpoint; tagline 'Consulte sempre um nutricionista. Exija o CRN' — a professional body positioning nutritionists inside the pen era ('com ou sem a outra caneta')",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-11-16",
+    "review_dates": {
+     "plus_7": "2026-11-23",
+     "plus_14": "2026-11-30",
+     "plus_30": "2026-12-16"
+    },
+    "next_review_date": "2026-11-23",
+    "prediction_status": "frozen",
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_010"
+   },
+   "cohort_id": "cohort_010",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-11-23",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-11-30",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-16",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-11-23"
   }
  ],
  "general_observations": [
@@ -35089,7 +36364,7 @@
   }
  ],
  "counts": {
-  "trends": 91,
+  "trends": 98,
   "reviews": 241,
   "observations": 296
  },
