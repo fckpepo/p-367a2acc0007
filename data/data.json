@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T12:52:20-03:00",
+ "generated_at": "2026-11-29T12:57:35-03:00",
  "generated_tz": "America/Sao_Paulo",
  "build_date": "2026-11-29",
  "store": {
@@ -15,9 +15,9 @@
    "HIT": 28,
    "PARTIAL": 47,
    "MISS": 5,
-   "ANALYZING": 18
+   "ANALYZING": 23
   },
-  "total": 98,
+  "total": 103,
   "hit_rate": 0.8485,
   "hit_rate_hits": 28,
   "hit_rate_denominator": 33
@@ -462,6 +462,43 @@
     "NT-2026-11-16-05",
     "NT-2026-11-16-06",
     "NT-2026-11-16-07"
+   ],
+   "final": false
+  },
+  {
+   "cohort_id": "cohort_011",
+   "cohort_date": "2026-11-29",
+   "Radar_version": "Radar v0.1",
+   "Score_version": "NutriTrend Score v0.1",
+   "review_cadence_days": [
+    7,
+    14,
+    30
+   ],
+   "_source_file": "reviews/schedule_cohort_011.json",
+   "frozen_date": "2026-11-29",
+   "next_review_date": "2026-12-06",
+   "overdue": 0,
+   "reviews_count": 0,
+   "summary": {
+    "counts": {
+     "HIT": 0,
+     "PARTIAL": 0,
+     "MISS": 0,
+     "ANALYZING": 5
+    },
+    "total": 5,
+    "hit_rate": null,
+    "hit_rate_hits": 0,
+    "hit_rate_denominator": 0
+   },
+   "latest_checkpoint": null,
+   "trend_ids": [
+    "NT-2026-11-29-01",
+    "NT-2026-11-29-02",
+    "NT-2026-11-29-03",
+    "NT-2026-11-29-04",
+    "NT-2026-11-29-05"
    ],
    "final": false
   }
@@ -38989,6 +39026,872 @@
     }
    ],
    "next_checkpoint": "2026-12-16"
+  },
+  {
+   "id": "NT-2026-11-29-01",
+   "frozen": {
+    "trend_id": "NT-2026-11-29-01",
+    "topic": "Anvisa's proposed Instrução Normativa on compounded GLP-1 pens — technical requirements for import, supplier qualification and quality control of inputs used to compound GLP-1 pens (per Estadão 25/11: INCQS analysis of every API lot before import with no maximum deadline, 13 laboratory tests before the pharmacy releases the product, and a veto on supplying compounded product to clinics/offices for fractioned application) — Dicol vote moved from the 25/11 meeting to the 16/12 public ordinary meeting (Anvisa note 24/11: date change does not alter content or the published draft); sector warns of price rises, shortages and waits of 30+ days",
+    "canonical_topic_name": "Compounded GLP-1 pens after Anvisa's input-quality rule: what may change for patients injected at clinics, prices and access, and how nutritionists should talk about it without endorsing products",
+    "source_market": "BR (Native)",
+    "origin_community": "Anvisa (Dicol agenda/news), Estadão (Coluna do Estadão), O Globo (Lauro Jardim), ICTQ; compounding-pharmacy sector and clinic owners",
+    "origin_type": "Regulatory proposal (pending vote)",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (manipulada OR manipuladas OR manipulados) × (caneta OR canetas) × (Anvisa OR clínica OR clínicas), no RTs, UTC days 22/11*–29/11*: 1;2;1;2;0;1;0;0 (7/7d; live read 2026-11-29 ~12:50 SP); largest posts on the postponement: leiatheinvestor ~10.6k imp, revistaoeste ~9k imp (sweep 11-29)",
+    "reach": "Medium in news (Anvisa, Estadão, O Globo, ICTQ), low social",
+    "novelty": "Medium-High — the first rule aimed specifically at compounded GLP-1 inputs; the clinic-supply veto is new for patients",
+    "persistence_estimate": "High until the vote (16/12); afterwards depends on outcome and transition terms (Unknown)",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Event-driven; next peak expected on 16/12",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "compounding & product safety",
+     "aesthetic clinics"
+    ],
+    "evidence_temperature": "Strong for the procedural facts (Anvisa note); details of the draft as reported by Estadão/ICTQ; price and wait-time impact are sector claims (Unknown)",
+    "misinformation_risk": "High — 'Anvisa vai proibir a tirzepatida manipulada', 'a manipulada vai acabar em dezembro', 'manipulada é igual ao Mounjaro'",
+    "audience_question_signal": "Yes (news replies) — Vou poder continuar aplicando na clínica? · A manipulada vai ficar mais cara? · Vai faltar?",
+    "content_opportunity": "Medium-High",
+    "predicted_trajectory": "By +30 (2026-12-29): (a) Anvisa's Diretoria Colegiada deliberates the proposal (approves, approves with changes, or rejects) on or before 2026-12-29; (b) the deliberated outcome does NOT prohibit compounding of GLP-1/GIP pens outright (compounding remains possible under input requirements); (c) ≥3 tier-1 Brazilian outlets (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Valor, Veja, Exame) report the outcome by 2026-12-29. All three = HIT; two = PARTIAL; another postponement past 2026-12-29 or an outright compounding ban = MISS. Checkpoints before 16/12 are INCONCLUSIVE unless a clause is already contradicted.",
+    "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+    "prediction_confidence": "60%",
+    "key_sources": [
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/proposta-de-norma-sobre-de-importacao-e-qualidade-de-insumos-de-canetas-sera-apreciada-em-16-de-dezembro",
+     "https://www.estadao.com.br/politica/coluna-do-estadao/caneta-emagrecedora-anvisa-adia-decisao-sobre-aplicacao-em-clinicas-setor-sinaliza-alta-de-precos/",
+     "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/11/anvisa-adia-votacao-de-regras-para-canetas-emagrecedoras-manipuladas.ghtml",
+     "https://ictq.com.br/assuntos-regulatorios/sem-consulta-publica-e-sem-transicao-anvisa-vota-regra-que-pode-tirar-a-tirzepatida-manipulada-do-mercado"
+    ],
+    "key_accounts": [
+     "@anvisa_oficial",
+     "@Estadao",
+     "@laurojardim"
+    ],
+    "why_flagged": "Biggest regulatory item of the outage window (catch-up sweep 11-29, item 1); a dated decision (16/12) falls inside this cohort's +30 window.",
+    "ProfileA_relevance": 40,
+    "ProfileB_relevance": 70,
+    "merged_from": [
+     "Catch-up sweep 11-29 item 1 (compounded-pen norm postponed)"
+    ],
+    "scan_notes": "Prescription and compounding are medical/pharmacy acts; nutritionists orient intake and refer. Exact draft text not re-read here — clause details are as reported by Estadão (25/11) and ICTQ. Lauro Jardim (29/11) reports the pen market grew 78% in doses and 67% in revenue in 2026 (context, not verified). Related, not rewritten: NT-2026-11-16-04 (compounded tirzepatide / Urupês; its clause (b) 'no general ban by 16/12' overlaps), NT-2026-11-16-01 (clandestine pens), NT-2026-09-28-08 (retatrutide).",
+    "first_detected_date": "2026-11-24",
+    "latest_observation_date": "2026-11-29",
+    "prediction_freeze_date": "2026-11-29",
+    "next_review_date": "2026-12-06",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-29-01",
+    "topic": "Proposta de Instrução Normativa da Anvisa para canetas GLP-1 manipuladas — requisitos técnicos de importação, qualificação de fornecedores e controle de qualidade dos insumos usados na manipulação (segundo o Estadão, 25/11: análise pelo INCQS de cada lote de matéria-prima antes da importação, sem prazo máximo; 13 testes laboratoriais antes de a farmácia liberar o produto; e veto ao fornecimento para clínicas e consultórios aplicarem de forma fracionada) — a votação na Dicol saiu da reunião de 25/11 e foi para a reunião pública ordinária de 16/12 (nota da Anvisa de 24/11: a mudança de data não altera o conteúdo nem a minuta publicada); o setor alerta para alta de preços, desabastecimento e espera de 30 dias ou mais",
+    "canonical_topic_name": "Canetas GLP-1 manipuladas depois da regra de qualidade de insumos da Anvisa: o que pode mudar para quem aplica na clínica, preço e acesso, e como o nutricionista pode falar disso sem endossar produto",
+    "source_market": "BR (nativo)",
+    "origin_community": "Anvisa (pauta/notícias da Dicol), Estadão (Coluna do Estadão), O Globo (Lauro Jardim), ICTQ; setor magistral e donos de clínicas",
+    "origin_type": "Proposta regulatória (votação pendente)",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (manipulada OR manipuladas OR manipulados) × (caneta OR canetas) × (Anvisa OR clínica OR clínicas), sem RTs, dias UTC 22/11*–29/11*: 1;2;1;2;0;1;0;0 (7/7d; leitura ao vivo em 2026-11-29 ~12:50 SP); maiores posts sobre o adiamento: leiatheinvestor ~10,6 mil impressões, revistaoeste ~9 mil (varredura 11-29)",
+    "reach": "Médio na imprensa (Anvisa, Estadão, O Globo, ICTQ), baixo nas redes",
+    "novelty": "Média-alta — primeira regra voltada especificamente aos insumos de GLP-1 manipulados; o veto ao fornecimento para clínicas é novidade para o paciente",
+    "persistence_estimate": "Alta até a votação (16/12); depois depende do resultado e das regras de transição (Desconhecido)",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Puxado por evento; próximo pico esperado em 16/12",
+    "primary_niches": [
+     "GLP-1 / clínica de obesidade",
+     "manipulação e segurança de produtos",
+     "clínicas de estética"
+    ],
+    "evidence_temperature": "Forte para os fatos de procedimento (nota da Anvisa); detalhes da minuta conforme Estadão/ICTQ; impacto em preço e prazo são alegações do setor (Desconhecido)",
+    "misinformation_risk": "Alto — “a Anvisa vai proibir a tirzepatida manipulada”, “a manipulada acaba em dezembro”, “manipulada é igual ao Mounjaro”",
+    "audience_question_signal": "Sim (respostas a notícias) — Vou poder continuar aplicando na clínica? · A manipulada vai ficar mais cara? · Vai faltar?",
+    "content_opportunity": "Média-alta",
+    "predicted_trajectory": "Até +30 (2026-12-29): (a) a Diretoria Colegiada da Anvisa delibera a proposta (aprova, aprova com mudanças ou rejeita) até 2026-12-29; (b) o resultado NÃO proíbe a manipulação de canetas GLP-1/GIP por completo (a manipulação continua possível sob os requisitos de insumo); (c) ≥3 veículos brasileiros de primeira linha (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Valor, Veja, Exame) noticiam o resultado até 2026-12-29. As três = HIT; duas = PARTIAL; novo adiamento para depois de 2026-12-29 ou proibição total da manipulação = MISS. Checkpoints antes de 16/12 ficam INCONCLUSIVE, salvo se uma cláusula já tiver sido contrariada.",
+    "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+    "prediction_confidence": "60%",
+    "key_sources": [
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/proposta-de-norma-sobre-de-importacao-e-qualidade-de-insumos-de-canetas-sera-apreciada-em-16-de-dezembro",
+     "https://www.estadao.com.br/politica/coluna-do-estadao/caneta-emagrecedora-anvisa-adia-decisao-sobre-aplicacao-em-clinicas-setor-sinaliza-alta-de-precos/",
+     "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/11/anvisa-adia-votacao-de-regras-para-canetas-emagrecedoras-manipuladas.ghtml",
+     "https://ictq.com.br/assuntos-regulatorios/sem-consulta-publica-e-sem-transicao-anvisa-vota-regra-que-pode-tirar-a-tirzepatida-manipulada-do-mercado"
+    ],
+    "key_accounts": [
+     "@anvisa_oficial",
+     "@Estadao",
+     "@laurojardim"
+    ],
+    "why_flagged": "Maior item regulatório da janela da queda (varredura de recuperação 11-29, item 1); a decisão com data marcada (16/12) cai dentro da janela de +30 desta coorte.",
+    "ProfileA_relevance": 40,
+    "ProfileB_relevance": 70,
+    "merged_from": [
+     "Varredura de recuperação 11-29, item 1 (norma das canetas manipuladas adiada)"
+    ],
+    "scan_notes": "Prescrição e manipulação são atos médicos/farmacêuticos; o nutricionista orienta a alimentação e encaminha. O texto exato da minuta não foi relido aqui — os detalhes das cláusulas são os relatados pelo Estadão (25/11) e pelo ICTQ. Lauro Jardim (29/11) informa que o mercado de canetas cresceu 78% em doses e 67% em faturamento em 2026 (contexto, não verificado). Relacionadas, não reescritas: NT-2026-11-16-04 (tirzepatida manipulada / Urupês; a cláusula (b) “sem proibição geral até 16/12” se sobrepõe), NT-2026-11-16-01 (canetas clandestinas), NT-2026-09-28-08 (retatrutida).",
+    "first_detected_date": "2026-11-24",
+    "latest_observation_date": "2026-11-29",
+    "prediction_freeze_date": "2026-11-29",
+    "next_review_date": "2026-12-06",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "translation": {
+    "translated_at": "2026-11-29T13:30:00-03:00",
+    "source_file": "trends/NT-2026-11-29-01.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-29-01",
+    "topic": "Anvisa's proposed Instrução Normativa on compounded GLP-1 pens — technical requirements for import, supplier qualification and quality control of inputs used to compound GLP-1 pens (per Estadão 25/11: INCQS analysis of every API lot before import with no maximum deadline, 13 laboratory tests before the pharmacy releases the product, and a veto on supplying compounded product to clinics/offices for fractioned application) — Dicol vote moved from the 25/11 meeting to the 16/12 public ordinary meeting (Anvisa note 24/11: date change does not alter content or the published draft); sector warns of price rises, shortages and waits of 30+ days",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-11-29",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "next_review_date": "2026-12-06",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "cohort_id": "cohort_011",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-29",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-06"
+  },
+  {
+   "id": "NT-2026-11-29-02",
+   "frozen": {
+    "trend_id": "NT-2026-11-29-02",
+    "topic": "Ingredient-specification enforcement reaches a mainstream supplement brand — Anvisa RE 4.638/2026 (DOU 27/11) recalls all lots of 7 Muwiz supplements (V Rili Power, Feno Grego Muwiz, ElaBella Colágeno Verisol + Hialurônico + Silício, Silício Quelato Muwiz, Silício Orgânico Muwiz, Max Fem, Feno Grego + Boro Muwiz) and bans their manufacture, sale, advertising and use: fenugreek outside the only approved specification (Indus Biotech, Pune) and silicon chelated with glycine are not authorized; the same week IN 479/2026 (deliberated 25/11, DOU 27/11) adds to IN 28/2018 magnesium L-threonate monohydrate, nitrate from aqueous beetroot-root extract powder (≥19 y: min 15 mg, max 151 mg per daily dose) and Heyndrickxia (Bacillus) coagulans MTCC 5856 (min 2×10^9 CFU; claim 'may contribute to gastrointestinal health')",
+    "canonical_topic_name": "'Authorized ingredient' now means 'authorized specification and form': how to read supplement labels for ingredient source/form (fenugreek, silicon, magnesium) and what IN 479's new constituents (Mg L-threonate, beet nitrate, B. coagulans MTCC 5856) allow",
+    "source_market": "BR (Native)",
+    "origin_community": "Anvisa/DOU (RE 4.638, IN 479), G1, CNN Brasil; supplement trade press and RD professional accounts",
+    "origin_type": "Regulatory enforcement + rule update",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (Muwiz OR \"feno-grego\" OR \"L-treonato\" OR \"silício quelato\"), no RTs, UTC days 22/11*–29/11*: 0;2;2;4;1;9;10;3 (31/7d; live read 2026-11-29 ~12:50 SP) — rising after G1/CNN 27/11",
+    "reach": "Medium in news (G1, CNN Brasil, Anvisa), low social",
+    "novelty": "High — first recall in this radar driven by an ingredient's specification/manufacturer rather than its name; IN 479 adds a sports-relevant constituent (beet nitrate) with dose limits",
+    "persistence_estimate": "Medium-High — the separate ingredient-specification IN is still unpublished; more recalls of the same type are plausible",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Rising (enforcement + rule in the same week)",
+    "primary_niches": [
+     "supplements",
+     "sports nutrition (nitrate/beetroot)",
+     "women's-health supplement lines"
+    ],
+    "evidence_temperature": "Strong for the legal facts (DOU text of IN 479 via Atlas Público; RE 4.638 via Anvisa/G1); efficacy of the new constituents not assessed here",
+    "misinformation_risk": "Medium — 'feno-grego foi proibido' (only off-spec fenugreek is not authorized), 'silício é proibido' (the form matters), 'beterraba em cápsula agora tem alegação de desempenho' (IN 479 adds no nitrate claim)",
+    "audience_question_signal": "Yes — Meu feno-grego é proibido? · Qual silício pode? · Nitrato de beterraba funciona? Quanto tomar?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2026-12-29): (a) ≥1 further Anvisa resolution published in the DOU on or after 2026-11-30 suspending or recalling supplements because an ingredient is outside its approved specification or is not an authorized constituent/form; (b) ≥2 Brazilian trade or professional explainers (e.g., Foodnews, Food Connection, ABIAD/Brasnutri, CFN/CRN, regulatory consultancies, nutrition-professional sites) on IN 479's new constituents, dated 2026-11-27 or later; (c) the PT X count (query above) stays below 100 posts/7d at each checkpoint. All three = HIT; two = PARTIAL; (c) alone or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+    "prediction_confidence": "65%",
+    "key_sources": [
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-suplementos-da-marca-muwiz",
+     "https://g1.globo.com/saude/noticia/2026/11/27/anvisa-manda-recolher-sete-suplementos-da-muwiz-por-ingredientes-nao-autorizados-veja-lista.ghtml",
+     "https://www.cnnbrasil.com.br/saude/anvisa-manda-recolher-sete-suplementos-por-ingredientes-nao-autorizados/",
+     "https://atlaspublico.com.br/regulacao/dou/instrucao-normativa-anvisa-n-479-de-25-de-novembro-de-2026-948247"
+    ],
+    "key_accounts": [
+     "@anvisa_oficial",
+     "@g1",
+     "@CNNBrasil"
+    ],
+    "why_flagged": "Catch-up sweep 11-29 items 2–3: the same week brings the first specification-based recall of a mainstream brand and a constituent-list update; core Profile B topic, with a sports angle (beet nitrate) for Profile A.",
+    "ProfileA_relevance": 50,
+    "ProfileB_relevance": 92,
+    "merged_from": [
+     "Catch-up sweep 11-29 item 2 (RE 4.638 Muwiz)",
+     "Catch-up sweep 11-29 item 3 (IN 479/2026)"
+    ],
+    "scan_notes": "Two Muwiz products target women (ElaBella, Max Fem) — see NT-2026-11-29-03 for female-marketed blends; no other brand is implied to use the unauthorized silicon form (Unknown). Related, not rewritten: NT-2026-10-19-02 (ingredient-specification package), NT-2026-11-02-02 (authorized ingredient ≠ any food), NT-2026-10-12-01 (PeptiStrong scope dispute), NT-2026-09-28-04 (IN 470).",
+    "first_detected_date": "2026-11-25",
+    "latest_observation_date": "2026-11-29",
+    "prediction_freeze_date": "2026-11-29",
+    "next_review_date": "2026-12-06",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-29-02",
+    "topic": "A fiscalização por especificação de ingrediente chega a uma marca conhecida — a Anvisa (RE 4.638/2026, DOU 27/11) manda recolher todos os lotes de 7 suplementos da Muwiz (V Rili Power, Feno Grego Muwiz, ElaBella Colágeno Verisol + Hialurônico + Silício, Silício Quelato Muwiz, Silício Orgânico Muwiz, Max Fem, Feno Grego + Boro Muwiz) e proíbe fabricação, venda, propaganda e uso: feno-grego fora da única especificação aprovada (Indus Biotech, Pune, Índia) e silício quelato com glicina não são autorizados; na mesma semana, a IN 479/2026 (deliberada em 25/11, DOU 27/11) inclui na IN 28/2018 o L-treonato de magnésio monoidratado, o nitrato do extrato aquoso da raiz de beterraba em pó (≥19 anos: mínimo 15 mg e máximo 151 mg na recomendação diária) e o Heyndrickxia (Bacillus) coagulans MTCC 5856 (mínimo 2×10^9 UFC; alegação “pode contribuir com a saúde do trato gastrointestinal”)",
+    "canonical_topic_name": "“Ingrediente autorizado” agora quer dizer “especificação e forma autorizadas”: como ler o rótulo quanto à origem/forma do ingrediente (feno-grego, silício, magnésio) e o que os novos constituintes da IN 479 (L-treonato de magnésio, nitrato de beterraba, B. coagulans MTCC 5856) permitem",
+    "source_market": "BR (nativo)",
+    "origin_community": "Anvisa/DOU (RE 4.638, IN 479), G1, CNN Brasil; imprensa do setor de suplementos e perfis profissionais de nutricionistas",
+    "origin_type": "Fiscalização regulatória + atualização de norma",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (Muwiz OR “feno-grego” OR “L-treonato” OR “silício quelato”), sem RTs, dias UTC 22/11*–29/11*: 0;2;2;4;1;9;10;3 (31/7d; leitura ao vivo em 2026-11-29 ~12:50 SP) — em alta depois de G1/CNN em 27/11",
+    "reach": "Médio na imprensa (G1, CNN Brasil, Anvisa), baixo nas redes",
+    "novelty": "Alta — primeiro recolhimento neste radar motivado pela especificação/fabricante do ingrediente, e não pelo nome; a IN 479 inclui um constituinte relevante para o esporte (nitrato de beterraba) com limites de dose",
+    "persistence_estimate": "Média-alta — a IN específica de especificações de ingredientes ainda não foi publicada; novos recolhimentos do mesmo tipo são plausíveis",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Em alta (fiscalização + norma na mesma semana)",
+    "primary_niches": [
+     "suplementos",
+     "nutrição esportiva (nitrato/beterraba)",
+     "linhas de suplementos para saúde da mulher"
+    ],
+    "evidence_temperature": "Forte para os fatos legais (texto da IN 479 no DOU via Atlas Público; RE 4.638 via Anvisa/G1); a eficácia dos novos constituintes não foi avaliada aqui",
+    "misinformation_risk": "Médio — “feno-grego foi proibido” (só o fora da especificação não é autorizado), “silício é proibido” (a forma importa), “beterraba em cápsula agora tem alegação de desempenho” (a IN 479 não inclui alegação para nitrato)",
+    "audience_question_signal": "Sim — Meu feno-grego é proibido? · Qual silício pode? · Nitrato de beterraba funciona? Quanto tomar?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2026-12-29): (a) ≥1 nova resolução da Anvisa publicada no DOU a partir de 2026-11-30 suspendendo ou recolhendo suplementos porque um ingrediente está fora da especificação aprovada ou não é constituinte/forma autorizada; (b) ≥2 explicações do setor ou de profissionais no Brasil (ex.: Foodnews, Food Connection, ABIAD/Brasnutri, CFN/CRN, consultorias regulatórias, sites de nutrição) sobre os novos constituintes da IN 479, com data a partir de 2026-11-27; (c) a contagem no X PT (consulta acima) fica abaixo de 100 posts/7d em cada checkpoint. As três = HIT; duas = PARTIAL; só (c) ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+    "prediction_confidence": "65%",
+    "key_sources": [
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-suplementos-da-marca-muwiz",
+     "https://g1.globo.com/saude/noticia/2026/11/27/anvisa-manda-recolher-sete-suplementos-da-muwiz-por-ingredientes-nao-autorizados-veja-lista.ghtml",
+     "https://www.cnnbrasil.com.br/saude/anvisa-manda-recolher-sete-suplementos-por-ingredientes-nao-autorizados/",
+     "https://atlaspublico.com.br/regulacao/dou/instrucao-normativa-anvisa-n-479-de-25-de-novembro-de-2026-948247"
+    ],
+    "key_accounts": [
+     "@anvisa_oficial",
+     "@g1",
+     "@CNNBrasil"
+    ],
+    "why_flagged": "Varredura de recuperação 11-29, itens 2–3: na mesma semana, o primeiro recolhimento por especificação de uma marca conhecida e uma atualização da lista de constituintes; tema central do Perfil B, com ângulo esportivo (nitrato de beterraba) para o Perfil A.",
+    "ProfileA_relevance": 50,
+    "ProfileB_relevance": 92,
+    "merged_from": [
+     "Varredura de recuperação 11-29, item 2 (RE 4.638 Muwiz)",
+     "Varredura de recuperação 11-29, item 3 (IN 479/2026)"
+    ],
+    "scan_notes": "Dois produtos da Muwiz são voltados a mulheres (ElaBella, Max Fem) — ver NT-2026-11-29-03 sobre misturas “femininas”; não se afirma que outra marca use a forma de silício não autorizada (Desconhecido). Relacionadas, não reescritas: NT-2026-10-19-02 (pacote de especificações de ingredientes), NT-2026-11-02-02 (ingrediente autorizado ≠ qualquer alimento), NT-2026-10-12-01 (disputa de escopo PeptiStrong), NT-2026-09-28-04 (IN 470).",
+    "first_detected_date": "2026-11-25",
+    "latest_observation_date": "2026-11-29",
+    "prediction_freeze_date": "2026-11-29",
+    "next_review_date": "2026-12-06",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "translation": {
+    "translated_at": "2026-11-29T13:30:00-03:00",
+    "source_file": "trends/NT-2026-11-29-02.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-29-02",
+    "topic": "Ingredient-specification enforcement reaches a mainstream supplement brand — Anvisa RE 4.638/2026 (DOU 27/11) recalls all lots of 7 Muwiz supplements (V Rili Power, Feno Grego Muwiz, ElaBella Colágeno Verisol + Hialurônico + Silício, Silício Quelato Muwiz, Silício Orgânico Muwiz, Max Fem, Feno Grego + Boro Muwiz) and bans their manufacture, sale, advertising and use: fenugreek outside the only approved specification (Indus Biotech, Pune) and silicon chelated with glycine are not authorized; the same week IN 479/2026 (deliberated 25/11, DOU 27/11) adds to IN 28/2018 magnesium L-threonate monohydrate, nitrate from aqueous beetroot-root extract powder (≥19 y: min 15 mg, max 151 mg per daily dose) and Heyndrickxia (Bacillus) coagulans MTCC 5856 (min 2×10^9 CFU; claim 'may contribute to gastrointestinal health')",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-11-29",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "next_review_date": "2026-12-06",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "cohort_id": "cohort_011",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-29",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-06"
+  },
+  {
+   "id": "NT-2026-11-29-03",
+   "frozen": {
+    "trend_id": "NT-2026-11-29-03",
+    "topic": "'Creatina feminina' — female-marketed creatine in Brazil (creatine + Verisol collagen + silicon + hyaluronic-acid blends such as Creathinex Mulher, influencer creatines and gummies — Exame 06/03 'queridinho das mulheres'; Black-Friday affiliate 'whey feminino + creatina' kits) meets new evidence: a Nutrients RCT (published 24/11; DelBiondo … Smith-Ryan) in 51 perimenopausal women (mean 46.2 y), 6 weeks of high-intensity resistance training with creatine (20 g/d for 5 d, then 4.5 g/d) vs placebo + training vs usual activity — creatine + training increased thigh muscle area (+6.11 cm² vs control) while placebo + training did not, but both training groups gained strength similarly and creatine added no lean-mass or sleep benefit; EN posts frame the strength numbers as a creatine effect",
+    "canonical_topic_name": "Creatine for women and perimenopause: what the evidence supports (muscle size with training) vs the marketing (pink blends with collagen/silicon, 'tonifica'), and how to read 'feminine' creatine labels",
+    "source_market": "EN → BR",
+    "origin_community": "Nutrients/MDPI (Smith-Ryan lab), EN fitness accounts (T Nation, affiliate hooks), BR supplement brands/influencers, BR professional posts (e.g., @DrJoaoDiniz on 2026 reviews)",
+    "origin_type": "Research + marketing positioning",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "PT X creatina × (mulher OR mulheres OR feminina OR menopausa), no RTs, UTC days 22/11*–29/11*: 1;1;0;1;1;0;1;1 (6/7d; live read 2026-11-29 ~12:50 SP) — mostly affiliate offers; EN hook posts far larger (affiliate post ~140k imp; T_Nation 'more women are taking creatine' 18/11)",
+    "reach": "Low in BR social and press for the new trial; medium for the product category",
+    "novelty": "Medium-High — female-positioned creatine blends and a perimenopause RCT were not covered by earlier cohorts (which covered midlife creatine without training and myths)",
+    "persistence_estimate": "Medium-High — category growth and summer/New-Year fitness season",
+    "brazil_presence": "Present (products), Absent (trial coverage)",
+    "brazil_momentum": "Commercial, steady; evidence not yet in PT",
+    "primary_niches": [
+     "sports/hypertrophy (women)",
+     "supplements",
+     "menopause / women's health"
+    ],
+    "evidence_temperature": "Moderate — single 6-week RCT (n=51) with a muscle-size-only added effect; reviews in older adults show small strength gains with training",
+    "misinformation_risk": "Medium-High — 'creatina feminina é diferente', 'creatina dá força sozinha na menopausa', 'colágeno + silício na creatina potencializa', 'creatina incha mulher'",
+    "audience_question_signal": "Yes — Existe creatina para mulher? · Na menopausa funciona? · Precisa ser com colágeno? · Incha?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2026-12-29): (a) ≥1 Brazilian mainstream outlet (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Exame, Metrópoles, Terra) publishes a piece on creatine for women, perimenopause or menopause dated 2026-11-30 or later; (b) the Nutrients perimenopause RCT is covered in Portuguese (press, professional or scientific site) by 2026-12-29; (c) the PT X count (query above) stays below 50 posts/7d at each checkpoint. All three = HIT; two = PARTIAL; (c) alone or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://agingresearch.news/p/DOI-10.3390_NU18233923/creatine-plus-training-increased-muscle-size-in-perimenopausal-women",
+     "https://doi.org/10.20944/preprints202610.1273.v1",
+     "https://exame.com/ciencia/creatina-de-favorita-dos-marombeiros-ao-suplemento-queridinho-das-mulheres/",
+     "https://www.smerp.com.br/registro/25351043301202616"
+    ],
+    "key_accounts": [
+     "@T_Nation",
+     "@DrJoaoDiniz"
+    ],
+    "why_flagged": "Catch-up sweep 11-29 'International' (creatine-for-women hook) plus a new RCT published during the outage; Profile A and B both high.",
+    "ProfileA_relevance": 75,
+    "ProfileB_relevance": 80,
+    "merged_from": [
+     "Catch-up sweep 11-29 International (creatine-for-women affiliate hook)",
+     "Cohort discovery 11-29 (Nutrients perimenopause RCT; BR female-marketed blends)"
+    ],
+    "scan_notes": "Trial details from the AgingResearch.News summary of the Nutrients paper (DOI 10.3390/nu18233923) — full text not re-read; preprint DOI listed. Creathinex Mulher registration as listed by SmERP (not checked on the Anvisa portal); no product is alleged to be irregular. RE 4.638 (NT-2026-11-29-02) shows silicon chelated with glycine is not authorized — the silicon form in other blends is Unknown. Related, not rewritten: NT-2026-10-05-02, NT-2026-10-19-08, NT-2026-10-05-09 (creatine), NT-2026-10-19-09 (women on GLP-1).",
+    "first_detected_date": "2026-11-24",
+    "latest_observation_date": "2026-11-29",
+    "prediction_freeze_date": "2026-11-29",
+    "next_review_date": "2026-12-06",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-29-03",
+    "topic": "“Creatina feminina” — creatina com marketing para mulheres no Brasil (misturas de creatina + colágeno Verisol + silício + ácido hialurônico, como a Creathinex Mulher; creatinas e gomas de influenciadoras — Exame, 06/03, “queridinho das mulheres”; kits “whey feminino + creatina” em ofertas de Black Friday) encontra evidência nova: ensaio randomizado na Nutrients (publicado em 24/11; DelBiondo … Smith-Ryan) com 51 mulheres na perimenopausa (média de 46,2 anos), 6 semanas de musculação de alta intensidade com creatina (20 g/dia por 5 dias, depois 4,5 g/dia) vs placebo + treino vs atividade habitual — creatina + treino aumentou a área muscular da coxa (+6,11 cm² vs controle), placebo + treino não; mas os dois grupos que treinaram ganharam força de forma parecida e a creatina não trouxe benefício extra em massa magra nem no sono; posts em inglês atribuem os números de força à creatina",
+    "canonical_topic_name": "Creatina para mulheres e perimenopausa: o que a evidência sustenta (tamanho muscular com treino) vs o marketing (misturas cor-de-rosa com colágeno/silício, “tonifica”), e como ler rótulos de creatina “feminina”",
+    "source_market": "EN → BR",
+    "origin_community": "Nutrients/MDPI (grupo de Smith-Ryan), perfis fitness em inglês (T Nation, ganchos de afiliados), marcas e influenciadoras de suplementos no BR, posts de profissionais no BR (ex.: @DrJoaoDiniz sobre revisões de 2026)",
+    "origin_type": "Pesquisa + posicionamento de marketing",
+    "source_layer": "Descoberta",
+    "stage": "Migration Candidate",
+    "velocity": "X PT creatina × (mulher OR mulheres OR feminina OR menopausa), sem RTs, dias UTC 22/11*–29/11*: 1;1;0;1;1;0;1;1 (6/7d; leitura ao vivo em 2026-11-29 ~12:50 SP) — quase tudo ofertas de afiliados; posts-gancho em inglês muito maiores (post de afiliado ~140 mil impressões; T_Nation “mais mulheres estão tomando creatina”, 18/11)",
+    "reach": "Baixo nas redes e na imprensa do BR para o novo ensaio; médio para a categoria de produtos",
+    "novelty": "Média-alta — misturas de creatina posicionadas para mulheres e um ensaio na perimenopausa não foram cobertos por coortes anteriores (que trataram creatina na meia-idade sem treino e mitos)",
+    "persistence_estimate": "Média-alta — crescimento da categoria e temporada fitness de verão/Ano-Novo",
+    "brazil_presence": "Presente (produtos), ausente (cobertura do ensaio)",
+    "brazil_momentum": "Comercial, estável; a evidência ainda não chegou em português",
+    "primary_niches": [
+     "esporte/hipertrofia (mulheres)",
+     "suplementos",
+     "menopausa / saúde da mulher"
+    ],
+    "evidence_temperature": "Moderada — um único ensaio de 6 semanas (n=51) com efeito adicional só no tamanho muscular; revisões em idosos mostram pequeno ganho de força com treino",
+    "misinformation_risk": "Médio-alto — “creatina feminina é diferente”, “creatina dá força sozinha na menopausa”, “colágeno + silício na creatina potencializa”, “creatina incha mulher”",
+    "audience_question_signal": "Sim — Existe creatina para mulher? · Na menopausa funciona? · Precisa ser com colágeno? · Incha?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2026-12-29): (a) ≥1 veículo brasileiro de grande circulação (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Exame, Metrópoles, Terra) publica matéria sobre creatina para mulheres, perimenopausa ou menopausa com data a partir de 2026-11-30; (b) o ensaio da Nutrients na perimenopausa é noticiado em português (imprensa, site profissional ou científico) até 2026-12-29; (c) a contagem no X PT (consulta acima) fica abaixo de 50 posts/7d em cada checkpoint. As três = HIT; duas = PARTIAL; só (c) ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://agingresearch.news/p/DOI-10.3390_NU18233923/creatine-plus-training-increased-muscle-size-in-perimenopausal-women",
+     "https://doi.org/10.20944/preprints202610.1273.v1",
+     "https://exame.com/ciencia/creatina-de-favorita-dos-marombeiros-ao-suplemento-queridinho-das-mulheres/",
+     "https://www.smerp.com.br/registro/25351043301202616"
+    ],
+    "key_accounts": [
+     "@T_Nation",
+     "@DrJoaoDiniz"
+    ],
+    "why_flagged": "Varredura de recuperação 11-29, “Internacional” (gancho de creatina para mulheres) mais um ensaio novo publicado durante a queda; Perfis A e B ambos altos.",
+    "ProfileA_relevance": 75,
+    "ProfileB_relevance": 80,
+    "merged_from": [
+     "Varredura de recuperação 11-29, Internacional (gancho de afiliados sobre creatina para mulheres)",
+     "Descoberta da coorte 11-29 (ensaio da Nutrients na perimenopausa; misturas “femininas” no BR)"
+    ],
+    "scan_notes": "Detalhes do ensaio a partir do resumo do AgingResearch.News sobre o artigo da Nutrients (DOI 10.3390/nu18233923) — texto completo não relido; DOI do preprint listado. Registro da Creathinex Mulher conforme listado pelo SmERP (não conferido no portal da Anvisa); nenhum produto é apontado como irregular. A RE 4.638 (NT-2026-11-29-02) mostra que o silício quelato com glicina não é autorizado — a forma de silício em outras misturas é Desconhecida. Relacionadas, não reescritas: NT-2026-10-05-02, NT-2026-10-19-08, NT-2026-10-05-09 (creatina), NT-2026-10-19-09 (mulheres em GLP-1).",
+    "first_detected_date": "2026-11-24",
+    "latest_observation_date": "2026-11-29",
+    "prediction_freeze_date": "2026-11-29",
+    "next_review_date": "2026-12-06",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "translation": {
+    "translated_at": "2026-11-29T13:30:00-03:00",
+    "source_file": "trends/NT-2026-11-29-03.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-29-03",
+    "topic": "'Creatina feminina' — female-marketed creatine in Brazil (creatine + Verisol collagen + silicon + hyaluronic-acid blends such as Creathinex Mulher, influencer creatines and gummies — Exame 06/03 'queridinho das mulheres'; Black-Friday affiliate 'whey feminino + creatina' kits) meets new evidence: a Nutrients RCT (published 24/11; DelBiondo … Smith-Ryan) in 51 perimenopausal women (mean 46.2 y), 6 weeks of high-intensity resistance training with creatine (20 g/d for 5 d, then 4.5 g/d) vs placebo + training vs usual activity — creatine + training increased thigh muscle area (+6.11 cm² vs control) while placebo + training did not, but both training groups gained strength similarly and creatine added no lean-mass or sleep benefit; EN posts frame the strength numbers as a creatine effect",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-11-29",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "next_review_date": "2026-12-06",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "cohort_id": "cohort_011",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-29",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-06"
+  },
+  {
+   "id": "NT-2026-11-29-04",
+   "frozen": {
+    "trend_id": "NT-2026-11-29-04",
+    "topic": "Stopping the pen and do-it-yourself dosing go viral in PT — 'Parei o Mounjaro já faz uns 2 meses. Recuperei aquele peso…' (@linguaafiadda 23/11, ~1.06M imp) and 'perdi 10 kg com o Mounjaro. Parei de tomar e já engordei 4 kg' (@adiosruanzinho 23/11, ~174k imp); g1 (28/11) ''Overdose' de Mounjaro': reports of extra doses spread on social media, presenter Richard Rasmussen took two doses within ~48 h and needed hospital care for severe constipation, a Hospital Nove de Julho endocrinologist reports more ER visits from above-recommended doses, and Alexandre Hohl (SBEM/ABESO) notes the maximum approved dose is 15 mg/week and that compounded and Paraguayan tirzepatide drawn from ampoules by syringe leave dosing to the patient",
+    "canonical_topic_name": "Pens are not a short course: weight regain after stopping, why extra doses do not speed loss, and the nutritionist's maintenance plan (protein, strength, routine) without prescribing",
+    "source_market": "BR (Native)",
+    "origin_community": "PT X patient/humor posts; g1 (Poliana Casemiro), SBEM/ABESO spokespeople; pen-user communities",
+    "origin_type": "Social virality + mainstream explainer",
+    "source_layer": "Discovery",
+    "stage": "Brazil Growing",
+    "velocity": "PT X rebound query [(parei OR parar OR parou OR parando) × (mounjaro OR ozempic OR caneta OR tirzepatida OR semaglutida) × (engordei OR engordou OR reganho OR rebote OR \"voltei a engordar\" OR \"peso de volta\" OR recuperei)], no RTs, UTC days 22/11*–29/11*: 1;3;10;0;0;0;0;0 (14/7d); dose query [(mounjaro OR caneta OR canetas OR tirzepatida) × (overdose OR \"aumentar a dose\" OR \"dobrar a dose\" OR \"dose maior\")]: 0;1;5;1;8;1;13;2 (31/7d); combined 45/7d (live read 2026-11-29 ~12:50 SP). Low post counts, but single posts reach 10^5–10^6 impressions",
+    "reach": "High on X (two posts with ~1.2M combined impressions), medium in press (g1)",
+    "novelty": "Medium — regain after discontinuation was covered as RD planning (NT-2026-09-28-06, closed); the viral patient wave and the 'overdose' framing are new",
+    "persistence_estimate": "High — summer pressure, lower pen prices and compounded/clandestine syringe use keep both stories alive",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Spiky, recurring",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "weight maintenance",
+     "sports (cutting)"
+    ],
+    "evidence_temperature": "Strong that regain after stopping is common (trial literature, not re-cited here); dose facts from g1 interviews (label maximum 15 mg/week)",
+    "misinformation_risk": "High — 'é só aumentar a dose que emagrece mais rápido', 'parou, engordou: a caneta estraga o metabolismo', 'uso 3 meses e paro'",
+    "audience_question_signal": "Yes — Se eu parar, engordo tudo? · Posso aumentar a dose por conta própria? · Como manter depois da caneta?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2026-12-29): (a) ≥2 further Brazilian tier-1 pieces (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Metrópoles, BBC News Brasil) on weight regain after stopping GLP-1 pens or on self-escalated/extra doses, dated 2026-11-30 or later; (b) the combined PT X count (rebound + dose queries above) is ≥20 posts/7d at ≥2 of the 3 checkpoints; (c) ≥1 public communication from SBEM, ABESO, ABRAN, CFM, CFN or a CRN on stopping/maintenance or on dose self-adjustment dated 2026-11-30 or later. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://g1.globo.com/saude/noticia/2026/11/28/overdose-de-mounjaro-por-que-aumentar-a-aplicacao-nao-acelera-o-emagrecimento-e-pode-trazer-riscos.ghtml",
+     "https://x.com/linguaafiadda/status/2124941228110463035",
+     "https://x.com/adiosruanzinho/status/2125003879888896274"
+    ],
+    "key_accounts": [
+     "@g1",
+     "@linguaafiadda",
+     "@adiosruanzinho"
+    ],
+    "why_flagged": "Catch-up sweep 11-29 item 7 (Mounjaro rebound posts; g1 'overdose'); the two biggest pen-related PT posts of the outage window are patient rebound stories.",
+    "ProfileA_relevance": 55,
+    "ProfileB_relevance": 35,
+    "merged_from": [
+     "Catch-up sweep 11-29 item 7 (rebound posts 23/11)",
+     "Catch-up sweep 11-29 item 7 (g1 28/11 'Overdose de Mounjaro')"
+    ],
+    "scan_notes": "Dose and prescription are medical acts; nutritionists work maintenance, intake and referral. Impression counts as fetched by the collector (x_stream 2026-11-29). Hospital ER trend is a quoted clinician observation (no numbers). Related, not rewritten: NT-2026-09-28-06 (discontinuation planning), NT-2026-11-16-05 (pen for summer), NT-2026-11-16-01 (clandestine pens), NT-2026-11-16-04 (compounded tirzepatide), NT-2026-10-12-09 (rapid-loss myths).",
+    "first_detected_date": "2026-11-23",
+    "latest_observation_date": "2026-11-29",
+    "prediction_freeze_date": "2026-11-29",
+    "next_review_date": "2026-12-06",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-29-04",
+    "topic": "Parar a caneta e mexer na dose por conta própria viralizam em PT — “Parei o Mounjaro já faz uns 2 meses. Recuperei aquele peso…” (@linguaafiadda, 23/11, ~1,06 milhão de impressões) e “perdi 10 kg com o Mounjaro. Parei de tomar e já engordei 4 kg” (@adiosruanzinho, 23/11, ~174 mil); g1 (28/11) “‘Overdose’ de Mounjaro”: relatos de doses extras se espalham nas redes, o apresentador Richard Rasmussen tomou duas doses em cerca de 48 h e precisou de atendimento hospitalar por constipação grave, uma endocrinologista do Hospital Nove de Julho relata mais atendimentos em pronto-socorro por dose acima da recomendada, e Alexandre Hohl (SBEM/ABESO) lembra que a dose máxima aprovada é de 15 mg/semana e que a tirzepatida manipulada e a do Paraguai, tiradas de ampolas com seringa, deixam a dose nas mãos do paciente",
+    "canonical_topic_name": "Caneta não é tratamento curto: reganho ao parar, por que dose extra não acelera a perda e o plano de manutenção do nutricionista (proteína, força, rotina) sem prescrever",
+    "source_market": "BR (nativo)",
+    "origin_community": "Posts de pacientes/humor no X PT; g1 (Poliana Casemiro), porta-vozes da SBEM/ABESO; comunidades de usuários de caneta",
+    "origin_type": "Viralização social + matéria explicativa na grande imprensa",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Growing",
+    "velocity": "X PT consulta de reganho [(parei OR parar OR parou OR parando) × (mounjaro OR ozempic OR caneta OR tirzepatida OR semaglutida) × (engordei OR engordou OR reganho OR rebote OR “voltei a engordar” OR “peso de volta” OR recuperei)], sem RTs, dias UTC 22/11*–29/11*: 1;3;10;0;0;0;0;0 (14/7d); consulta de dose [(mounjaro OR caneta OR canetas OR tirzepatida) × (overdose OR “aumentar a dose” OR “dobrar a dose” OR “dose maior”)]: 0;1;5;1;8;1;13;2 (31/7d); somadas 45/7d (leitura ao vivo em 2026-11-29 ~12:50 SP). Poucos posts, mas posts isolados chegam a 10^5–10^6 impressões",
+    "reach": "Alto no X (dois posts com ~1,2 milhão de impressões somadas), médio na imprensa (g1)",
+    "novelty": "Média — o reganho após a suspensão já foi tratado como planejamento do nutricionista (NT-2026-09-28-06, encerrada); a onda viral de pacientes e o enquadramento “overdose” são novos",
+    "persistence_estimate": "Alta — pressão do verão, canetas mais baratas e uso de manipulada/clandestina com seringa mantêm as duas histórias vivas",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Em picos, recorrente",
+    "primary_niches": [
+     "GLP-1 / clínica de obesidade",
+     "manutenção do peso",
+     "esporte (cutting)"
+    ],
+    "evidence_temperature": "Forte de que o reganho após parar é comum (literatura de ensaios, não recitada aqui); fatos sobre dose a partir de entrevistas do g1 (máximo em bula 15 mg/semana)",
+    "misinformation_risk": "Alto — “é só aumentar a dose que emagrece mais rápido”, “parou, engordou: a caneta estraga o metabolismo”, “uso 3 meses e paro”",
+    "audience_question_signal": "Sim — Se eu parar, engordo tudo? · Posso aumentar a dose por conta própria? · Como manter depois da caneta?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2026-12-29): (a) ≥2 novas matérias de veículos brasileiros de primeira linha (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Metrópoles, BBC News Brasil) sobre reganho de peso ao parar canetas GLP-1 ou sobre doses extras/aumentadas por conta própria, com data a partir de 2026-11-30; (b) a contagem somada no X PT (consultas de reganho + dose acima) é ≥20 posts/7d em pelo menos 2 dos 3 checkpoints; (c) ≥1 comunicação pública da SBEM, ABESO, ABRAN, CFM, CFN ou de um CRN sobre parar/manutenção ou sobre ajuste de dose por conta própria, com data a partir de 2026-11-30. As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://g1.globo.com/saude/noticia/2026/11/28/overdose-de-mounjaro-por-que-aumentar-a-aplicacao-nao-acelera-o-emagrecimento-e-pode-trazer-riscos.ghtml",
+     "https://x.com/linguaafiadda/status/2124941228110463035",
+     "https://x.com/adiosruanzinho/status/2125003879888896274"
+    ],
+    "key_accounts": [
+     "@g1",
+     "@linguaafiadda",
+     "@adiosruanzinho"
+    ],
+    "why_flagged": "Varredura de recuperação 11-29, item 7 (posts de reganho com Mounjaro; “overdose” no g1); os dois maiores posts em PT sobre canetas na janela da queda são relatos de reganho.",
+    "ProfileA_relevance": 55,
+    "ProfileB_relevance": 35,
+    "merged_from": [
+     "Varredura de recuperação 11-29, item 7 (posts de reganho de 23/11)",
+     "Varredura de recuperação 11-29, item 7 (g1 28/11 “‘Overdose’ de Mounjaro”)"
+    ],
+    "scan_notes": "Dose e prescrição são atos médicos; o nutricionista trabalha manutenção, alimentação e encaminhamento. Impressões conforme coletadas pelo coletor (x_stream 2026-11-29). O aumento de atendimentos em PS é observação de médica citada (sem números). Relacionadas, não reescritas: NT-2026-09-28-06 (planejamento da suspensão), NT-2026-11-16-05 (caneta para o verão), NT-2026-11-16-01 (canetas clandestinas), NT-2026-11-16-04 (tirzepatida manipulada), NT-2026-10-12-09 (mitos da perda rápida).",
+    "first_detected_date": "2026-11-23",
+    "latest_observation_date": "2026-11-29",
+    "prediction_freeze_date": "2026-11-29",
+    "next_review_date": "2026-12-06",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "translation": {
+    "translated_at": "2026-11-29T13:30:00-03:00",
+    "source_file": "trends/NT-2026-11-29-04.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-29-04",
+    "topic": "Stopping the pen and do-it-yourself dosing go viral in PT — 'Parei o Mounjaro já faz uns 2 meses. Recuperei aquele peso…' (@linguaafiadda 23/11, ~1.06M imp) and 'perdi 10 kg com o Mounjaro. Parei de tomar e já engordei 4 kg' (@adiosruanzinho 23/11, ~174k imp); g1 (28/11) ''Overdose' de Mounjaro': reports of extra doses spread on social media, presenter Richard Rasmussen took two doses within ~48 h and needed hospital care for severe constipation, a Hospital Nove de Julho endocrinologist reports more ER visits from above-recommended doses, and Alexandre Hohl (SBEM/ABESO) notes the maximum approved dose is 15 mg/week and that compounded and Paraguayan tirzepatide drawn from ampoules by syringe leave dosing to the patient",
+    "stage_at_freeze": "Brazil Growing",
+    "prediction_freeze_date": "2026-11-29",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "next_review_date": "2026-12-06",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "cohort_id": "cohort_011",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-29",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-06"
+  },
+  {
+   "id": "NT-2026-11-29-05",
+   "frozen": {
+    "trend_id": "NT-2026-11-29-05",
+    "topic": "Sweeteners in ready-to-drink mixed alcoholic beverages — after Anvisa's sectoral dialogue on sweeteners (19/11), the draft public-consultation text (Notas Técnicas 77/78) proposes acesulfame-K ≤350 mg/kg and sucralose ≤700 mg/kg (plus steviol glycosides) in mixed alcoholic drinks of ≤24% v/v with ≤5 g sugars/100 mL, the sweetener quantity declared in the ingredient list, and no health or weight claims; not yet an open public consultation",
+    "canonical_topic_name": "'Drink zero açúcar' is still alcohol: what Anvisa's sweetener proposal for ready-to-drink cocktails would allow, the ban on health/weight claims, and summer counseling on alcohol calories",
+    "source_market": "BR (Native)",
+    "origin_community": "Anvisa (sectoral dialogue), Foodnews; beverage industry",
+    "origin_type": "Regulatory proposal (draft)",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (edulcorante OR edulcorantes OR adoçante OR sucralose OR acessulfame) × (Anvisa OR \"bebida alcoólica\" OR drinks OR ice), no RTs, UTC days 22/11*–29/11*: 0;0;1;0;0;0;0;0 (1/7d; live read 2026-11-29 ~12:50 SP)",
+    "reach": "Low (trade press only)",
+    "novelty": "Medium — first sweetener-specific rule in this radar; relevant to the summer 'zero sugar' drinks category",
+    "persistence_estimate": "Low-Medium — depends on Anvisa opening the consultation",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Quiet, procedural",
+    "primary_niches": [
+     "food regulation / labeling",
+     "clinical nutrition (alcohol, weight)",
+     "sweeteners"
+    ],
+    "evidence_temperature": "Regulatory draft as reported by Anvisa and Foodnews; limits not re-checked against the Notas Técnicas",
+    "misinformation_risk": "Low-Medium — 'drink zero não engorda', 'adoçante em drink faz mal' (no new safety finding)",
+    "audience_question_signal": "Expected (seasonal) — Drink zero açúcar engorda? · Adoçante em bebida alcoólica faz mal?",
+    "content_opportunity": "Low-Medium",
+    "predicted_trajectory": "By +30 (2026-12-29): (a) Anvisa opens a public consultation (published in the DOU) on sweeteners in mixed alcoholic beverages; (b) ≥2 Brazilian outlets (trade or general press) report the consultation or the proposal, dated 2026-11-30 or later; (c) the PT X count (query above) stays below 50 posts/7d at each checkpoint. All three = HIT; two = PARTIAL; (c) alone or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-promove-dialogo-setorial-sobre-regulamentacao-de-edulcorantes-em-alimentos",
+     "https://foodnews.com.br/anvisa-edulcorantes-bebidas-alcoolicas-mistas-2026/"
+    ],
+    "key_accounts": [
+     "@anvisa_oficial"
+    ],
+    "why_flagged": "Carried from the 11-18 sweep (sectoral dialogue on 19/11); the catch-up sweep 11-29 (carried item 4) found a draft consultation text with claim restrictions.",
+    "ProfileA_relevance": 15,
+    "ProfileB_relevance": 35,
+    "merged_from": [
+     "Sweep 11-18 (edulcorantes sectoral dialogue)",
+     "Catch-up sweep 11-29 carried item 4 (draft CP text)"
+    ],
+    "scan_notes": "Low-priority watch trend; included because a dated regulatory step is plausible within +30 and the 'zero sugar drinks' angle is seasonal. No prior sweetener trend in cohorts 001–010.",
+    "first_detected_date": "2026-11-19",
+    "latest_observation_date": "2026-11-29",
+    "prediction_freeze_date": "2026-11-29",
+    "next_review_date": "2026-12-06",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-11-29-05",
+    "topic": "Edulcorantes em bebidas alcoólicas mistas prontas — depois do diálogo setorial da Anvisa sobre edulcorantes (19/11), a minuta de consulta pública (Notas Técnicas 77/78) propõe acessulfame-K ≤350 mg/kg e sucralose ≤700 mg/kg (além de glicosídeos de esteviol) em bebidas alcoólicas mistas de até 24% v/v com até 5 g de açúcares/100 mL, quantidade do edulcorante declarada na lista de ingredientes e proibição de alegações de saúde ou de peso; ainda não é consulta pública aberta",
+    "canonical_topic_name": "“Drink zero açúcar” continua sendo álcool: o que a proposta da Anvisa para edulcorantes em drinks prontos permitiria, a proibição de alegações de saúde/peso e a orientação de verão sobre calorias do álcool",
+    "source_market": "BR (nativo)",
+    "origin_community": "Anvisa (diálogo setorial), Foodnews; indústria de bebidas",
+    "origin_type": "Proposta regulatória (minuta)",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (edulcorante OR edulcorantes OR adoçante OR sucralose OR acessulfame) × (Anvisa OR “bebida alcoólica” OR drinks OR ice), sem RTs, dias UTC 22/11*–29/11*: 0;0;1;0;0;0;0;0 (1/7d; leitura ao vivo em 2026-11-29 ~12:50 SP)",
+    "reach": "Baixo (só imprensa do setor)",
+    "novelty": "Média — primeira norma específica de edulcorantes neste radar; relevante para a categoria de drinks “zero açúcar” no verão",
+    "persistence_estimate": "Baixa-média — depende de a Anvisa abrir a consulta",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Quieto, de procedimento",
+    "primary_niches": [
+     "regulação de alimentos / rotulagem",
+     "nutrição clínica (álcool, peso)",
+     "edulcorantes"
+    ],
+    "evidence_temperature": "Minuta regulatória conforme Anvisa e Foodnews; limites não conferidos nas Notas Técnicas",
+    "misinformation_risk": "Baixo-médio — “drink zero não engorda”, “adoçante em drink faz mal” (sem achado novo de segurança)",
+    "audience_question_signal": "Esperado (sazonal) — Drink zero açúcar engorda? · Adoçante em bebida alcoólica faz mal?",
+    "content_opportunity": "Baixa-média",
+    "predicted_trajectory": "Até +30 (2026-12-29): (a) a Anvisa abre consulta pública (publicada no DOU) sobre edulcorantes em bebidas alcoólicas mistas; (b) ≥2 veículos brasileiros (do setor ou da imprensa geral) noticiam a consulta ou a proposta com data a partir de 2026-11-30; (c) a contagem no X PT (consulta acima) fica abaixo de 50 posts/7d em cada checkpoint. As três = HIT; duas = PARTIAL; só (c) ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-promove-dialogo-setorial-sobre-regulamentacao-de-edulcorantes-em-alimentos",
+     "https://foodnews.com.br/anvisa-edulcorantes-bebidas-alcoolicas-mistas-2026/"
+    ],
+    "key_accounts": [
+     "@anvisa_oficial"
+    ],
+    "why_flagged": "Levado da varredura de 11-18 (diálogo setorial em 19/11); a varredura de recuperação 11-29 (item levado 4) encontrou uma minuta de consulta com restrição de alegações.",
+    "ProfileA_relevance": 15,
+    "ProfileB_relevance": 35,
+    "merged_from": [
+     "Varredura 11-18 (diálogo setorial sobre edulcorantes)",
+     "Varredura de recuperação 11-29, item levado 4 (minuta de CP)"
+    ],
+    "scan_notes": "Tendência de observação de baixa prioridade; incluída porque um passo regulatório com data é plausível dentro de +30 e o ângulo “drinks zero açúcar” é sazonal. Não há tendência anterior sobre edulcorantes nas coortes 001–010.",
+    "first_detected_date": "2026-11-19",
+    "latest_observation_date": "2026-11-29",
+    "prediction_freeze_date": "2026-11-29",
+    "next_review_date": "2026-12-06",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "translation": {
+    "translated_at": "2026-11-29T13:30:00-03:00",
+    "source_file": "trends/NT-2026-11-29-05.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-11-29-05",
+    "topic": "Sweeteners in ready-to-drink mixed alcoholic beverages — after Anvisa's sectoral dialogue on sweeteners (19/11), the draft public-consultation text (Notas Técnicas 77/78) proposes acesulfame-K ≤350 mg/kg and sucralose ≤700 mg/kg (plus steviol glycosides) in mixed alcoholic drinks of ≤24% v/v with ≤5 g sugars/100 mL, the sweetener quantity declared in the ingredient list, and no health or weight claims; not yet an open public consultation",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-11-29",
+    "review_dates": {
+     "plus_7": "2026-12-06",
+     "plus_14": "2026-12-13",
+     "plus_30": "2026-12-29"
+    },
+    "next_review_date": "2026-12-06",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_011"
+   },
+   "cohort_id": "cohort_011",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2026-12-29",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-06"
   }
  ],
  "general_observations": [
@@ -39161,7 +40064,7 @@
   }
  ],
  "counts": {
-  "trends": 98,
+  "trends": 103,
   "reviews": 272,
   "observations": 327
  },
