@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-29T12:57:35-03:00",
+ "generated_at": "2026-12-06T09:59:47-03:00",
  "generated_tz": "America/Sao_Paulo",
- "build_date": "2026-11-29",
+ "build_date": "2026-12-06",
  "store": {
   "path": "/workspace/nutritrend"
  },
@@ -12,27 +12,27 @@
  },
  "overall": {
   "counts": {
-   "HIT": 28,
-   "PARTIAL": 47,
+   "HIT": 29,
+   "PARTIAL": 48,
    "MISS": 5,
-   "ANALYZING": 23
+   "ANALYZING": 21
   },
   "total": 103,
-  "hit_rate": 0.8485,
-  "hit_rate_hits": 28,
-  "hit_rate_denominator": 33
+  "hit_rate": 0.8529,
+  "hit_rate_hits": 29,
+  "hit_rate_denominator": 34
  },
  "overall_final": {
   "counts": {
-   "HIT": 19,
-   "PARTIAL": 44,
-   "MISS": 4,
-   "ANALYZING": 9
+   "HIT": 23,
+   "PARTIAL": 46,
+   "MISS": 5,
+   "ANALYZING": 10
   },
-  "total": 76,
-  "hit_rate": 0.8261,
-  "hit_rate_hits": 19,
-  "hit_rate_denominator": 23,
+  "total": 84,
+  "hit_rate": 0.8214,
+  "hit_rate_hits": 23,
+  "hit_rate_denominator": 28,
   "cohorts": [
    "cohort_001",
    "cohort_002",
@@ -40,7 +40,8 @@
    "cohort_004",
    "cohort_005",
    "cohort_006",
-   "cohort_007"
+   "cohort_007",
+   "cohort_008"
   ]
  },
  "cohorts": [
@@ -357,11 +358,12 @@
     14,
     30
    ],
+   "status": "complete (final +30 scored 2026-12-06; due 2026-12-02)",
    "_source_file": "reviews/schedule_cohort_008.json",
    "frozen_date": "2026-11-02",
-   "next_review_date": "2026-12-02",
+   "next_review_date": null,
    "overdue": 0,
-   "reviews_count": 16,
+   "reviews_count": 24,
    "summary": {
     "counts": {
      "HIT": 4,
@@ -374,7 +376,7 @@
     "hit_rate_hits": 4,
     "hit_rate_denominator": 5
    },
-   "latest_checkpoint": "plus_14",
+   "latest_checkpoint": "plus_30",
    "trend_ids": [
     "NT-2026-11-02-01",
     "NT-2026-11-02-02",
@@ -385,7 +387,7 @@
     "NT-2026-11-02-07",
     "NT-2026-11-02-08"
    ],
-   "final": false
+   "final": true
   },
   {
    "cohort_id": "cohort_009",
@@ -477,22 +479,22 @@
    ],
    "_source_file": "reviews/schedule_cohort_011.json",
    "frozen_date": "2026-11-29",
-   "next_review_date": "2026-12-06",
+   "next_review_date": "2026-12-13",
    "overdue": 0,
-   "reviews_count": 0,
+   "reviews_count": 5,
    "summary": {
     "counts": {
-     "HIT": 0,
-     "PARTIAL": 0,
+     "HIT": 1,
+     "PARTIAL": 1,
      "MISS": 0,
-     "ANALYZING": 5
+     "ANALYZING": 3
     },
     "total": 5,
-    "hit_rate": null,
-    "hit_rate_hits": 0,
-    "hit_rate_denominator": 0
+    "hit_rate": 1.0,
+    "hit_rate_hits": 1,
+    "hit_rate_denominator": 1
    },
-   "latest_checkpoint": null,
+   "latest_checkpoint": "plus_7",
    "trend_ids": [
     "NT-2026-11-29-01",
     "NT-2026-11-29-02",
@@ -31675,6 +31677,57 @@
       "rationale": "A cláusula (b) e a de baixo volume social se mantêm; a cláusula (a) (novo ato contra alegações de GLP-1/massa magra) ainda não tem evidência e vai até o +30 → PARTIAL (sem mudança)."
      },
      "_translated_at": "2026-11-15T10:45:00-03:00"
+    },
+    {
+     "review_id": "NT-2026-11-02-01_plus30_2026-12-06",
+     "trend_id": "NT-2026-11-02-01",
+     "cohort_id": "cohort_008",
+     "review_horizon": "plus_30",
+     "scheduled_due_date": "2026-12-02",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+     "result": "PARTIAL",
+     "previous_result": "PARTIAL",
+     "frozen_predicted_trajectory": "By +30 (2026-12-02): (a) Anvisa publishes ≥1 further act (RE, ad suspension or alert) on a food/supplement whose irregular claims explicitly target GLP-1/caneta users or 'massa magra'/sarcopenia; and (b) ≥2 Brazilian outlets beyond the original 26–27/10 recall coverage publish explainers on what supplements may claim for pen users. PT X claim-specific talk stays small (<100 posts/7d at each checkpoint). Direction-only (one of a/b) = PARTIAL.",
+     "prediction_confidence": "58%",
+     "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+     "prediction_freeze_date": "2026-11-02",
+     "evidence_summary": "(a) Never met: no Anvisa act (RE, ad suspension or alert) whose irregular claims target GLP-1/pen users or 'massa magra'/sarcopenia was found between 16/11 and 02/12. The supplement acts in that period were RE 4.500 (DOU 17/11: Norvy melatonin spray, all Nutrymed supplements, Morbach Nutri Bluwey/An-T) and RE 4.638 (DOU 27/11: 7 Muwiz supplements — fenugreek outside the approved specification and silicon chelated with glycine); neither cites pen-user or lean-mass claims (RE 4.727/4.729 of 04/12 fall after the checkpoint and do not either). (b) Met since +7 (Primeira Fonte 29/10, Boa Forma 04/11). PT X pens × massa magra/sarcopenia/perda muscular: 15 posts in 25/11–01/12 UTC (<100).",
+     "rationale": "(b) and the low-social clause held through +30, but (a) — a further Anvisa act on GLP-1/lean-mass claims — never came → PARTIAL (final; unchanged from +7 and +14).",
+     "sources_checked": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/venda-de-suplementos-alimentares-irregulares-e-suspensa-pela-anvisa",
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-suplementos-da-marca-muwiz",
+      "https://boaforma.abril.com.br/alimentacao/suplemento-para-quem-usa-caneta/"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_pens_x_lean_mass_sarcopenia_7d": 15,
+      "daily_25_to_01": [
+       5,
+       3,
+       0,
+       3,
+       0,
+       1,
+       3
+      ],
+      "query": "(caneta OR canetas OR ozempic OR mounjaro OR semaglutida OR tirzepatida OR GLP-1) (\"massa magra\" OR sarcopenia OR \"perda muscular\" OR \"perda de massa muscular\") lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-02, a Wednesday; mid-week checkpoint held for the Sunday run per the rule agreed 2026-10-22). Evidence judged as of the checkpoint (2026-12-02); later developments are noted but not counted. Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-29..12-04, live X full-archive window counts.",
+     "final_checkpoint": true,
+     "_source_file": "reviews/NT-2026-11-02-01_plus30_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-02): (a) a Anvisa publica ≥1 novo ato (RE, suspensão de propaganda ou alerta) sobre alimento/suplemento cujas alegações irregulares mirem explicitamente usuários de GLP-1/caneta ou “massa magra”/sarcopenia; e (b) ≥2 veículos brasileiros, além da cobertura original do recolhimento em 26–27/10, publicam explicações sobre o que suplementos podem alegar para usuários de canetas. A conversa específica no X PT continua pequena (<100 posts/7d em cada checkpoint). Só a direção (uma de a/b) = PARTIAL.",
+      "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+      "evidence_summary": "(a) Nunca atingida: entre 16/11 e 02/12 não foi encontrado nenhum ato da Anvisa (RE, suspensão de propaganda ou alerta) cujas alegações irregulares mirassem usuários de GLP-1/caneta ou 'massa magra'/sarcopenia. Os atos sobre suplementos no período foram a RE 4.500 (DOU 17/11: melatonina em spray Norvy, todos os suplementos Nutrymed, Morbach Nutri Bluwey/An-T) e a RE 4.638 (DOU 27/11: 7 suplementos Muwiz — feno-grego fora da especificação aprovada e silício quelato com glicina); nenhum cita alegações para usuários de caneta ou de massa magra (as RE 4.727/4.729 de 04/12 são posteriores ao checkpoint e também não citam). (b) Atingida desde o +7 (Primeira Fonte 29/10, Boa Forma 04/11). X PT canetas × massa magra/sarcopenia/perda muscular: 15 posts em 25/11–01/12 UTC (<100).",
+      "rationale": "(b) e a cláusula de baixo volume social se mantiveram até o +30, mas (a) — novo ato da Anvisa sobre alegações de GLP-1/massa magra — nunca veio → PARTIAL (final; igual ao +7 e ao +14).",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-02, uma quarta-feira; checkpoint de meio de semana guardado para a rodada de domingo, conforme a regra combinada em 2026-10-22). Evidência avaliada na data do checkpoint (2026-12-02); fatos posteriores são citados mas não contam. Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-29 a 12-04, contagens ao vivo no arquivo completo do X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
     }
    ],
    "observations": [
@@ -31738,6 +31791,44 @@
       "stage_now": "Brasil emergente",
       "recommended_action": "Manter 'o que um suplemento pode prometer a quem usa caneta' no pacote de pautas; vigiar o DOU até 02/12 por um ato contra alegações de GLP-1/massa magra."
      }
+    },
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-02-01",
+     "cohort_id": "cohort_008",
+     "observation_type": "plus30_review_probe",
+     "stage_now": "Brazil Emerging",
+     "evidence_notes": "(a) Never met: no Anvisa act (RE, ad suspension or alert) whose irregular claims target GLP-1/pen users or 'massa magra'/sarcopenia was found between 16/11 and 02/12. The supplement acts in that period were RE 4.500 (DOU 17/11: Norvy melatonin spray, all Nutrymed supplements, Morbach Nutri Bluwey/An-T) and RE 4.638 (DOU 27/11: 7 Muwiz supplements — fenugreek outside the approved specification and silicon chelated with glycine); neither cites pen-user or lean-mass claims (RE 4.727/4.729 of 04/12 fall after the checkpoint and do not either). (b) Met since +7 (Primeira Fonte 29/10, Boa Forma 04/11). PT X pens × massa magra/sarcopenia/perda muscular: 15 posts in 25/11–01/12 UTC (<100).",
+     "sources_found": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/venda-de-suplementos-alimentares-irregulares-e-suspensa-pela-anvisa",
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-suplementos-da-marca-muwiz",
+      "https://boaforma.abril.com.br/alimentacao/suplemento-para-quem-usa-caneta/"
+     ],
+     "notes": "plus30 result=PARTIAL; see reviews/NT-2026-11-02-01_plus30_2026-12-06.json (scheduled due 2026-12-02, scored 2026-12-06)",
+     "recommended_action": "Keep 'what a supplement may promise pen users' as an evergreen FAQ; no GLP-1/lean-mass claim act to cite beyond RE 4.160 (Equaliv).",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_pens_x_lean_mass_sarcopenia_7d": 15,
+      "daily_25_to_01": [
+       5,
+       3,
+       0,
+       3,
+       0,
+       1,
+       3
+      ],
+      "query": "(caneta OR canetas OR ozempic OR mounjaro OR semaglutida OR tirzepatida OR GLP-1) (\"massa magra\" OR sarcopenia OR \"perda muscular\" OR \"perda de massa muscular\") lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 1,
+     "_pt": {
+      "evidence_notes": "(a) Nunca atingida: entre 16/11 e 02/12 não foi encontrado nenhum ato da Anvisa (RE, suspensão de propaganda ou alerta) cujas alegações irregulares mirassem usuários de GLP-1/caneta ou 'massa magra'/sarcopenia. Os atos sobre suplementos no período foram a RE 4.500 (DOU 17/11: melatonina em spray Norvy, todos os suplementos Nutrymed, Morbach Nutri Bluwey/An-T) e a RE 4.638 (DOU 27/11: 7 suplementos Muwiz — feno-grego fora da especificação aprovada e silício quelato com glicina); nenhum cita alegações para usuários de caneta ou de massa magra (as RE 4.727/4.729 de 04/12 são posteriores ao checkpoint e também não citam). (b) Atingida desde o +7 (Primeira Fonte 29/10, Boa Forma 04/11). X PT canetas × massa magra/sarcopenia/perda muscular: 15 posts em 25/11–01/12 UTC (<100).",
+      "notes": "resultado +30=PARTIAL; ver reviews/NT-2026-11-02-01_plus30_2026-12-06.json (vencimento programado 2026-12-02, pontuada em 2026-12-06)",
+      "recommended_action": "Manter 'o que um suplemento pode prometer a quem usa caneta' como FAQ permanente; não há ato sobre alegação GLP-1/massa magra para citar além da RE 4.160 (Equaliv)."
+     }
     }
    ],
    "mentions": [
@@ -31760,15 +31851,36 @@
      "plus_14": "2026-11-16",
      "plus_30": "2026-12-02"
     },
-    "next_review_date": "2026-12-02",
+    "next_review_date": null,
     "prediction_status": "frozen",
-    "last_review_date": "2026-11-15",
+    "last_review_date": "2026-12-06",
     "last_result": "PARTIAL",
+    "results": {
+     "plus_7": {
+      "result": "PARTIAL",
+      "scheduled_due_date": "2026-11-09",
+      "review_date": "2026-11-08",
+      "late": false
+     },
+     "plus_14": {
+      "result": "PARTIAL",
+      "scheduled_due_date": "2026-11-16",
+      "review_date": "2026-11-15",
+      "late": false
+     },
+     "plus_30": {
+      "result": "PARTIAL",
+      "scheduled_due_date": "2026-12-02",
+      "review_date": "2026-12-06",
+      "late": false,
+      "note": "mid-week checkpoint scored at the next Sunday run (rule agreed 2026-10-22)"
+     }
+    },
     "cohort_id": "cohort_008"
    },
    "cohort_id": "cohort_008",
    "latest_result": "PARTIAL",
-   "latest_review_date": "2026-11-15",
+   "latest_review_date": "2026-12-06",
    "status": "PARTIAL",
    "timeline": [
     {
@@ -31790,13 +31902,13 @@
     {
      "horizon": "plus_30",
      "due": "2026-12-02",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "PARTIAL",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-02-01_plus30_2026-12-06"
     }
    ],
-   "next_checkpoint": "2026-12-02"
+   "next_checkpoint": null
   },
   {
    "id": "NT-2026-11-02-02",
@@ -32003,6 +32115,49 @@
       "rationale": "A cláusula de baixo volume social se mantém no +14; a cláusula principal (novo ato até o +30) ainda não tem evidência → INCONCLUSIVE (sem mudança)."
      },
      "_translated_at": "2026-11-15T10:45:00-03:00"
+    },
+    {
+     "review_id": "NT-2026-11-02-02_plus30_2026-12-06",
+     "trend_id": "NT-2026-11-02-02",
+     "cohort_id": "cohort_008",
+     "review_horizon": "plus_30",
+     "scheduled_due_date": "2026-12-02",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+     "result": "INCONCLUSIVE",
+     "previous_result": "INCONCLUSIVE",
+     "frozen_predicted_trajectory": "By +30 (2026-12-02): Anvisa publishes ≥1 further act (recall, ban or ad suspension) on a conventional food (not a supplement) containing an ingredient authorised only for supplements, or on another finished product containing PeptiStrong. No broad social uptake: PT X on the popsicle/inositol theme stays below 50 posts/7d at +14 and +30.",
+     "prediction_confidence": "55%",
+     "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+     "prediction_freeze_date": "2026-11-02",
+     "evidence_summary": "No new Anvisa act on a conventional food (not a supplement) containing an ingredient authorised only for supplements, and none on another PeptiStrong finished product, was found between 16/11 and 02/12. The acts in the period target products presented as supplements (RE 4.500: Norvy melatonin spray — ingredient never safety-assessed for sublingual use; RE 4.638: Muwiz) or a conventional food for manufacturing failures rather than a supplement-only ingredient (seizure of all lots of Água Mineral Pura, reported 24/11). PT X popsicle/ice-cream/gelato/Bentô × inositol/melatonina/magnésio/PeptiStrong: 0 posts in 25/11–01/12 UTC (<50).",
+     "rationale": "Low-social clause held at +14 and +30; the substantive clause (a further conventional-food or PeptiStrong act) never appeared, but nothing contradicted the direction → INCONCLUSIVE held (final; not MISS, per the cohort-004/005/007 precedent for absent-event cases).",
+     "sources_checked": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/venda-de-suplementos-alimentares-irregulares-e-suspensa-pela-anvisa",
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-suplementos-da-marca-muwiz",
+      "https://www.metropoles.com/brasil/anvisa-proibe-venda-da-agua-mineral-pura-por-irregularidades-na-fabricacao",
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-o-recolhimento-de-picole-com-ingredientes-nao-autorizados"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_popsicle_x_inositol_melatonin_magnesium_7d": 0,
+      "query": "(picolé OR picole OR sorvete OR gelato OR Bentô) (inositol OR melatonina OR magnésio OR PeptiStrong) lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-02, a Wednesday; mid-week checkpoint held for the Sunday run per the rule agreed 2026-10-22). Evidence judged as of the checkpoint (2026-12-02); later developments are noted but not counted. Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-29..12-04, live X full-archive window counts.",
+     "final_checkpoint": true,
+     "_source_file": "reviews/NT-2026-11-02-02_plus30_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-02): a Anvisa publica ≥1 novo ato (recolhimento, proibição ou suspensão de propaganda) sobre um alimento convencional (não suplemento) com ingrediente autorizado apenas para suplementos, ou sobre outro produto acabado com PeptiStrong. Sem adesão social ampla: o X PT sobre o tema picolé/inositol fica abaixo de 50 posts/7d em +14 e +30.",
+      "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+      "evidence_summary": "Entre 16/11 e 02/12 não foi encontrado nenhum novo ato da Anvisa sobre um alimento convencional (não suplemento) com ingrediente autorizado só para suplementos, nem sobre outro produto acabado com PeptiStrong. Os atos do período miram produtos apresentados como suplementos (RE 4.500: melatonina em spray Norvy — ingrediente nunca avaliado quanto à segurança para uso sublingual; RE 4.638: Muwiz) ou um alimento convencional por falhas de fabricação, e não por ingrediente exclusivo de suplementos (apreensão de todos os lotes da Água Mineral Pura, noticiada em 24/11). X PT picolé/sorvete/gelato/Bentô × inositol/melatonina/magnésio/PeptiStrong: 0 posts em 25/11–01/12 UTC (<50).",
+      "rationale": "A cláusula de baixo volume social se manteve no +14 e no +30; a cláusula principal (novo ato sobre alimento convencional ou PeptiStrong) nunca apareceu, mas nada contrariou a direção → INCONCLUSIVE mantido (final; não MISS, conforme o precedente das coortes 004/005/007 para casos de evento ausente).",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-02, uma quarta-feira; checkpoint de meio de semana guardado para a rodada de domingo, conforme a regra combinada em 2026-10-22). Evidência avaliada na data do checkpoint (2026-12-02); fatos posteriores são citados mas não contam. Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-29 a 12-04, contagens ao vivo no arquivo completo do X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
     }
    ],
    "observations": [
@@ -32064,6 +32219,36 @@
       "stage_now": "Brasil emergente",
       "recommended_action": "Vigiar DOU/Anvisa por atos sobre alimentos convencionais até 02/12."
      }
+    },
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-02-02",
+     "cohort_id": "cohort_008",
+     "observation_type": "plus30_review_probe",
+     "stage_now": "Brazil Emerging",
+     "evidence_notes": "No new Anvisa act on a conventional food (not a supplement) containing an ingredient authorised only for supplements, and none on another PeptiStrong finished product, was found between 16/11 and 02/12. The acts in the period target products presented as supplements (RE 4.500: Norvy melatonin spray — ingredient never safety-assessed for sublingual use; RE 4.638: Muwiz) or a conventional food for manufacturing failures rather than a supplement-only ingredient (seizure of all lots of Água Mineral Pura, reported 24/11). PT X popsicle/ice-cream/gelato/Bentô × inositol/melatonina/magnésio/PeptiStrong: 0 posts in 25/11–01/12 UTC (<50).",
+     "sources_found": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/venda-de-suplementos-alimentares-irregulares-e-suspensa-pela-anvisa",
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-recolhimento-de-suplementos-da-marca-muwiz",
+      "https://www.metropoles.com/brasil/anvisa-proibe-venda-da-agua-mineral-pura-por-irregularidades-na-fabricacao",
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-o-recolhimento-de-picole-com-ingredientes-nao-autorizados"
+     ],
+     "notes": "plus30 result=INCONCLUSIVE; see reviews/NT-2026-11-02-02_plus30_2026-12-06.json (scheduled due 2026-12-02, scored 2026-12-06)",
+     "recommended_action": "Fold into the general 'authorised ingredient ≠ any food' FAQ; no new act to cite.",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_popsicle_x_inositol_melatonin_magnesium_7d": 0,
+      "query": "(picolé OR picole OR sorvete OR gelato OR Bentô) (inositol OR melatonina OR magnésio OR PeptiStrong) lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 2,
+     "_pt": {
+      "evidence_notes": "Entre 16/11 e 02/12 não foi encontrado nenhum novo ato da Anvisa sobre um alimento convencional (não suplemento) com ingrediente autorizado só para suplementos, nem sobre outro produto acabado com PeptiStrong. Os atos do período miram produtos apresentados como suplementos (RE 4.500: melatonina em spray Norvy — ingrediente nunca avaliado quanto à segurança para uso sublingual; RE 4.638: Muwiz) ou um alimento convencional por falhas de fabricação, e não por ingrediente exclusivo de suplementos (apreensão de todos os lotes da Água Mineral Pura, noticiada em 24/11). X PT picolé/sorvete/gelato/Bentô × inositol/melatonina/magnésio/PeptiStrong: 0 posts em 25/11–01/12 UTC (<50).",
+      "notes": "resultado +30=INCONCLUSIVE; ver reviews/NT-2026-11-02-02_plus30_2026-12-06.json (vencimento programado 2026-12-02, pontuada em 2026-12-06)",
+      "recommended_action": "Incorporar ao FAQ geral 'ingrediente autorizado ≠ qualquer alimento'; não há ato novo para citar."
+     }
     }
    ],
    "mentions": [],
@@ -32078,15 +32263,36 @@
      "plus_14": "2026-11-16",
      "plus_30": "2026-12-02"
     },
-    "next_review_date": "2026-12-02",
+    "next_review_date": null,
     "prediction_status": "frozen",
-    "last_review_date": "2026-11-15",
+    "last_review_date": "2026-12-06",
     "last_result": "INCONCLUSIVE",
+    "results": {
+     "plus_7": {
+      "result": "INCONCLUSIVE",
+      "scheduled_due_date": "2026-11-09",
+      "review_date": "2026-11-08",
+      "late": false
+     },
+     "plus_14": {
+      "result": "INCONCLUSIVE",
+      "scheduled_due_date": "2026-11-16",
+      "review_date": "2026-11-15",
+      "late": false
+     },
+     "plus_30": {
+      "result": "INCONCLUSIVE",
+      "scheduled_due_date": "2026-12-02",
+      "review_date": "2026-12-06",
+      "late": false,
+      "note": "mid-week checkpoint scored at the next Sunday run (rule agreed 2026-10-22)"
+     }
+    },
     "cohort_id": "cohort_008"
    },
    "cohort_id": "cohort_008",
    "latest_result": "INCONCLUSIVE",
-   "latest_review_date": "2026-11-15",
+   "latest_review_date": "2026-12-06",
    "status": "ANALYZING",
    "timeline": [
     {
@@ -32108,13 +32314,13 @@
     {
      "horizon": "plus_30",
      "due": "2026-12-02",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "INCONCLUSIVE",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-02-02_plus30_2026-12-06"
     }
    ],
-   "next_checkpoint": "2026-12-02"
+   "next_checkpoint": null
   },
   {
    "id": "NT-2026-11-02-03",
@@ -32314,6 +32520,47 @@
       "rationale": "As duas cláusulas foram atingidas: uma nova apreensão/proibição da Anvisa contra suplemento com alegação de prevenção de diabetes saiu dentro da janela, e o X PT segue muito abaixo de 30/7d → HIT (cláusula de baixo volume social reavaliada no +30)."
      },
      "_translated_at": "2026-11-15T10:45:00-03:00"
+    },
+    {
+     "review_id": "NT-2026-11-02-03_plus30_2026-12-06",
+     "trend_id": "NT-2026-11-02-03",
+     "cohort_id": "cohort_008",
+     "review_horizon": "plus_30",
+     "scheduled_due_date": "2026-12-02",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+     "result": "HIT",
+     "previous_result": "HIT",
+     "frozen_predicted_trajectory": "By +30 (2026-12-02): Anvisa publishes ≥1 further ad suspension, recall or alert targeting a food/supplement with glycemic, insulin or 'diabetes' claims. PT X on supplement × glicose/insulina × Anvisa stays <30 posts/7d at each checkpoint (no social takeoff).",
+     "prediction_confidence": "60%",
+     "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+     "prediction_freeze_date": "2026-11-02",
+     "evidence_summary": "Substantive clause already met at +14: Anvisa RE 4.406/2026 (DOU 10/11) seized and banned Muuh Magic bovine-colostrum supplement, whose unauthorised claims included 'prevenção de diabetes'. No further glycemic-claim act was found 16/11–02/12 (not required). PT X supplement/drops × glicose/insulina/diabetes/glicemia × Anvisa: 0 posts in 25/11–01/12 UTC (<30), so the low-social clause held at every checkpoint (+7: 0, +14: 1, +30: 0).",
+     "rationale": "Both clauses held through +30 → HIT (final; unchanged from +14).",
+     "sources_checked": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-apreensao-de-suplementos-alimentares",
+      "https://g1.globo.com/saude/noticia/2026/11/10/anvisa-proibe-fabricacao-e-determina-apreensao-de-suplementos-de-quatro-marcas.ghtml"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_supplement_x_glucose_insulin_anvisa_7d": 0,
+      "query": "(suplemento OR suplementos OR gotas) (glicose OR insulina OR diabetes OR glicemia) Anvisa lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-02, a Wednesday; mid-week checkpoint held for the Sunday run per the rule agreed 2026-10-22). Evidence judged as of the checkpoint (2026-12-02); later developments are noted but not counted. Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-29..12-04, live X full-archive window counts.",
+     "final_checkpoint": true,
+     "_source_file": "reviews/NT-2026-11-02-03_plus30_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-02): a Anvisa publica ≥1 nova suspensão de propaganda, recolhimento ou alerta contra alimento/suplemento com alegações sobre glicemia, insulina ou “diabetes”. O X PT sobre suplemento × glicose/insulina × Anvisa fica <30 posts/7d em cada checkpoint (sem decolagem social).",
+      "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+      "evidence_summary": "A cláusula principal já estava atingida no +14: a RE 4.406/2026 da Anvisa (DOU 10/11) mandou apreender e proibiu o suplemento de colostro bovino Muuh Magic, cujas alegações não autorizadas incluíam 'prevenção de diabetes'. Nenhum novo ato sobre alegação glicêmica foi encontrado entre 16/11 e 02/12 (não era exigido). X PT suplemento/gotas × glicose/insulina/diabetes/glicemia × Anvisa: 0 posts em 25/11–01/12 UTC (<30), então a cláusula de baixo volume social se manteve em todos os checkpoints (+7: 0, +14: 1, +30: 0).",
+      "rationale": "As duas cláusulas se mantiveram até o +30 → HIT (final; igual ao +14).",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-02, uma quarta-feira; checkpoint de meio de semana guardado para a rodada de domingo, conforme a regra combinada em 2026-10-22). Evidência avaliada na data do checkpoint (2026-12-02); fatos posteriores são citados mas não contam. Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-29 a 12-04, contagens ao vivo no arquivo completo do X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
     }
    ],
    "observations": [
@@ -32376,6 +32623,34 @@
       "stage_now": "Brasil emergente",
       "recommended_action": "Incluir Muuh Magic (colostro que 'previne diabetes') ao lado de Glifit/Glicofit no card de FAQ sobre alegações glicêmicas."
      }
+    },
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-02-03",
+     "cohort_id": "cohort_008",
+     "observation_type": "plus30_review_probe",
+     "stage_now": "Brazil Emerging",
+     "evidence_notes": "Substantive clause already met at +14: Anvisa RE 4.406/2026 (DOU 10/11) seized and banned Muuh Magic bovine-colostrum supplement, whose unauthorised claims included 'prevenção de diabetes'. No further glycemic-claim act was found 16/11–02/12 (not required). PT X supplement/drops × glicose/insulina/diabetes/glicemia × Anvisa: 0 posts in 25/11–01/12 UTC (<30), so the low-social clause held at every checkpoint (+7: 0, +14: 1, +30: 0).",
+     "sources_found": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-determina-apreensao-de-suplementos-alimentares",
+      "https://g1.globo.com/saude/noticia/2026/11/10/anvisa-proibe-fabricacao-e-determina-apreensao-de-suplementos-de-quatro-marcas.ghtml"
+     ],
+     "notes": "plus30 result=HIT; see reviews/NT-2026-11-02-03_plus30_2026-12-06.json (scheduled due 2026-12-02, scored 2026-12-06)",
+     "recommended_action": "Keep the glycemic-claims FAQ card (Glifit/Glicofit, Muuh Magic) as evergreen.",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_supplement_x_glucose_insulin_anvisa_7d": 0,
+      "query": "(suplemento OR suplementos OR gotas) (glicose OR insulina OR diabetes OR glicemia) Anvisa lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 3,
+     "_pt": {
+      "evidence_notes": "A cláusula principal já estava atingida no +14: a RE 4.406/2026 da Anvisa (DOU 10/11) mandou apreender e proibiu o suplemento de colostro bovino Muuh Magic, cujas alegações não autorizadas incluíam 'prevenção de diabetes'. Nenhum novo ato sobre alegação glicêmica foi encontrado entre 16/11 e 02/12 (não era exigido). X PT suplemento/gotas × glicose/insulina/diabetes/glicemia × Anvisa: 0 posts em 25/11–01/12 UTC (<30), então a cláusula de baixo volume social se manteve em todos os checkpoints (+7: 0, +14: 1, +30: 0).",
+      "notes": "resultado +30=HIT; ver reviews/NT-2026-11-02-03_plus30_2026-12-06.json (vencimento programado 2026-12-02, pontuada em 2026-12-06)",
+      "recommended_action": "Manter o card de FAQ sobre alegações glicêmicas (Glifit/Glicofit, Muuh Magic) como permanente."
+     }
     }
    ],
    "mentions": [],
@@ -32390,15 +32665,36 @@
      "plus_14": "2026-11-16",
      "plus_30": "2026-12-02"
     },
-    "next_review_date": "2026-12-02",
+    "next_review_date": null,
     "prediction_status": "frozen",
-    "last_review_date": "2026-11-15",
+    "last_review_date": "2026-12-06",
     "last_result": "HIT",
+    "results": {
+     "plus_7": {
+      "result": "INCONCLUSIVE",
+      "scheduled_due_date": "2026-11-09",
+      "review_date": "2026-11-08",
+      "late": false
+     },
+     "plus_14": {
+      "result": "HIT",
+      "scheduled_due_date": "2026-11-16",
+      "review_date": "2026-11-15",
+      "late": false
+     },
+     "plus_30": {
+      "result": "HIT",
+      "scheduled_due_date": "2026-12-02",
+      "review_date": "2026-12-06",
+      "late": false,
+      "note": "mid-week checkpoint scored at the next Sunday run (rule agreed 2026-10-22)"
+     }
+    },
     "cohort_id": "cohort_008"
    },
    "cohort_id": "cohort_008",
    "latest_result": "HIT",
-   "latest_review_date": "2026-11-15",
+   "latest_review_date": "2026-12-06",
    "status": "HIT",
    "timeline": [
     {
@@ -32420,13 +32716,13 @@
     {
      "horizon": "plus_30",
      "due": "2026-12-02",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "HIT",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-02-03_plus30_2026-12-06"
     }
    ],
-   "next_checkpoint": "2026-12-02"
+   "next_checkpoint": null
   },
   {
    "id": "NT-2026-11-02-04",
@@ -32638,6 +32934,57 @@
       "rationale": "As três cláusulas se mantêm no +14 → HIT. (b) e (c) serão reavaliadas no +30 (a Conitec se reúne em 23/11, antes do checkpoint de 02/12; recomendação preliminar ou consulta pública não contam como decisão final)."
      },
      "_translated_at": "2026-11-15T10:45:00-03:00"
+    },
+    {
+     "review_id": "NT-2026-11-02-04_plus30_2026-12-06",
+     "trend_id": "NT-2026-11-02-04",
+     "cohort_id": "cohort_008",
+     "review_horizon": "plus_30",
+     "scheduled_due_date": "2026-12-02",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+     "result": "HIT",
+     "previous_result": "HIT",
+     "frozen_predicted_trajectory": "By +30 (2026-12-02): (a) Anvisa registers ≥1 more GLP-1 pen (2026 total >20); (b) no final Conitec incorporation decision (published portaria/decision of incorporation) for semaglutide or liraglutide in the SUS — a preliminary recommendation or public consultation does not count as final; (c) absent a Conitec event, the narrow PT X 'canetas × SUS' count stays below 800 posts/7d at +14 and +30. All three = HIT; two = PARTIAL.",
+     "prediction_confidence": "62%",
+     "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+     "prediction_freeze_date": "2026-11-02",
+     "evidence_summary": "(a) Met and extended: after RE 4.411 (10/11), Anvisa registered Moduclick (synthetic semaglutide, Althaia, with a weight-management indication) and Conlira (liraglutide, Farma Vision, T2DM) — RE 4.705/2026 and RE 4.712/2026, DOU 30/11; g1 (30/11, updated 01/12) puts the number of pens of this class approved in 2026 at 25 (>20; the 30/11 radar sweep had noted 27 — the g1 page re-read 06/12 says 25). (b) Holds: no final Conitec incorporation decision; Folha (01/12) reports Conitec left the pens off its December meeting agenda, which may push the start of the SUS process to March 2027. (c) Holds: PT X pens × SUS 93 posts in 25/11–01/12 UTC (<800).",
+     "rationale": "All three clauses held at +30 → HIT (final; unchanged from +14).",
+     "sources_checked": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso-1",
+      "https://g1.globo.com/saude/noticia/2026/11/30/anvisa-aprova-duas-novas-canetas-veja-quais.ghtml",
+      "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/comissao-do-sus-deixa-canetas-emagrecedoras-fora-da-pauta-de-dezembro-e-adia-promessa-eleitoral.shtml"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_pens_x_SUS_7d": 93,
+      "daily_25_to_01": [
+       15,
+       16,
+       17,
+       8,
+       6,
+       12,
+       19
+      ],
+      "query": "(caneta OR canetas OR mounjaro OR ozempic OR semaglutida) SUS lang:pt",
+      "source": "live x 2026-12-06 ~09:55–10:05 SP; 2026-11-25T00:00Z–2026-11-29T13:00Z via search_posts_all paged (57 posts, 4 pages) + 2026-11-29T13:00Z–2026-12-02T00:00Z via get_posts_counts_recent (36); -is:retweet; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-02, a Wednesday; mid-week checkpoint held for the Sunday run per the rule agreed 2026-10-22). Evidence judged as of the checkpoint (2026-12-02); later developments are noted but not counted. Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-29..12-04, live X full-archive window counts.",
+     "final_checkpoint": true,
+     "_source_file": "reviews/NT-2026-11-02-04_plus30_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-02): (a) a Anvisa registra ≥1 nova caneta GLP-1 (total de 2026 >20); (b) não há decisão final de incorporação da Conitec (portaria/decisão de incorporação publicada) para semaglutida ou liraglutida no SUS — recomendação preliminar ou consulta pública não contam como final; (c) sem evento da Conitec, a contagem restrita do X PT “canetas × SUS” fica abaixo de 800 posts/7d em +14 e +30. As três = HIT; duas = PARTIAL.",
+      "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+      "evidence_summary": "(a) Atingida e ampliada: depois da RE 4.411 (10/11), a Anvisa registrou o Moduclick (semaglutida sintética, Althaia, com indicação para controle de peso) e o Conlira (liraglutida, Farma Vision, DM2) — RE 4.705/2026 e RE 4.712/2026, DOU 30/11; o g1 (30/11, atualizado em 01/12) informa que as canetas dessa classe aprovadas em 2026 chegam a 25 (>20; a varredura do radar de 30/11 havia anotado 27 — a página do g1 relida em 06/12 diz 25). (b) Mantida: nenhuma decisão final de incorporação na Conitec; a Folha (01/12) informa que a Conitec deixou as canetas fora da pauta da reunião de dezembro, o que pode empurrar o início do rito no SUS para março de 2027. (c) Mantida: X PT canetas × SUS 93 posts em 25/11–01/12 UTC (<800).",
+      "rationale": "As três cláusulas se mantiveram no +30 → HIT (final; igual ao +14).",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-02, uma quarta-feira; checkpoint de meio de semana guardado para a rodada de domingo, conforme a regra combinada em 2026-10-22). Evidência avaliada na data do checkpoint (2026-12-02); fatos posteriores são citados mas não contam. Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-29 a 12-04, contagens ao vivo no arquivo completo do X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
     }
    ],
    "observations": [
@@ -32702,6 +33049,44 @@
       "stage_now": "Brasil em crescimento",
       "recommended_action": "Usar o explicador '22 canetas, bula só para DM2 vs obesidade/SUS'; acompanhar a pauta da Conitec de 23/11."
      }
+    },
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-02-04",
+     "cohort_id": "cohort_008",
+     "observation_type": "plus30_review_probe",
+     "stage_now": "Brazil Growing",
+     "evidence_notes": "(a) Met and extended: after RE 4.411 (10/11), Anvisa registered Moduclick (synthetic semaglutide, Althaia, with a weight-management indication) and Conlira (liraglutide, Farma Vision, T2DM) — RE 4.705/2026 and RE 4.712/2026, DOU 30/11; g1 (30/11, updated 01/12) puts the number of pens of this class approved in 2026 at 25 (>20; the 30/11 radar sweep had noted 27 — the g1 page re-read 06/12 says 25). (b) Holds: no final Conitec incorporation decision; Folha (01/12) reports Conitec left the pens off its December meeting agenda, which may push the start of the SUS process to March 2027. (c) Holds: PT X pens × SUS 93 posts in 25/11–01/12 UTC (<800).",
+     "sources_found": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso-1",
+      "https://g1.globo.com/saude/noticia/2026/11/30/anvisa-aprova-duas-novas-canetas-veja-quais.ghtml",
+      "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/comissao-do-sus-deixa-canetas-emagrecedoras-fora-da-pauta-de-dezembro-e-adia-promessa-eleitoral.shtml"
+     ],
+     "notes": "plus30 result=HIT; see reviews/NT-2026-11-02-04_plus30_2026-12-06.json (scheduled due 2026-12-02, scored 2026-12-06)",
+     "recommended_action": "Update the 'which pen?' explainer: 25 pens approved in 2026 (g1), Moduclick = 1st synthetic semaglutide with a weight indication; Conitec now likely March 2027.",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_pens_x_SUS_7d": 93,
+      "daily_25_to_01": [
+       15,
+       16,
+       17,
+       8,
+       6,
+       12,
+       19
+      ],
+      "query": "(caneta OR canetas OR mounjaro OR ozempic OR semaglutida) SUS lang:pt",
+      "source": "live x 2026-12-06 ~09:55–10:05 SP; 2026-11-25T00:00Z–2026-11-29T13:00Z via search_posts_all paged (57 posts, 4 pages) + 2026-11-29T13:00Z–2026-12-02T00:00Z via get_posts_counts_recent (36); -is:retweet; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 4,
+     "_pt": {
+      "evidence_notes": "(a) Atingida e ampliada: depois da RE 4.411 (10/11), a Anvisa registrou o Moduclick (semaglutida sintética, Althaia, com indicação para controle de peso) e o Conlira (liraglutida, Farma Vision, DM2) — RE 4.705/2026 e RE 4.712/2026, DOU 30/11; o g1 (30/11, atualizado em 01/12) informa que as canetas dessa classe aprovadas em 2026 chegam a 25 (>20; a varredura do radar de 30/11 havia anotado 27 — a página do g1 relida em 06/12 diz 25). (b) Mantida: nenhuma decisão final de incorporação na Conitec; a Folha (01/12) informa que a Conitec deixou as canetas fora da pauta da reunião de dezembro, o que pode empurrar o início do rito no SUS para março de 2027. (c) Mantida: X PT canetas × SUS 93 posts em 25/11–01/12 UTC (<800).",
+      "notes": "resultado +30=HIT; ver reviews/NT-2026-11-02-04_plus30_2026-12-06.json (vencimento programado 2026-12-02, pontuada em 2026-12-06)",
+      "recommended_action": "Atualizar o explicador 'qual caneta?': 25 canetas aprovadas em 2026 (g1), Moduclick = 1ª semaglutida sintética com indicação para peso; Conitec agora provavelmente em março de 2027."
+     }
     }
    ],
    "mentions": [
@@ -32724,15 +33109,36 @@
      "plus_14": "2026-11-16",
      "plus_30": "2026-12-02"
     },
-    "next_review_date": "2026-12-02",
+    "next_review_date": null,
     "prediction_status": "frozen",
-    "last_review_date": "2026-11-15",
+    "last_review_date": "2026-12-06",
     "last_result": "HIT",
+    "results": {
+     "plus_7": {
+      "result": "INCONCLUSIVE",
+      "scheduled_due_date": "2026-11-09",
+      "review_date": "2026-11-08",
+      "late": false
+     },
+     "plus_14": {
+      "result": "HIT",
+      "scheduled_due_date": "2026-11-16",
+      "review_date": "2026-11-15",
+      "late": false
+     },
+     "plus_30": {
+      "result": "HIT",
+      "scheduled_due_date": "2026-12-02",
+      "review_date": "2026-12-06",
+      "late": false,
+      "note": "mid-week checkpoint scored at the next Sunday run (rule agreed 2026-10-22)"
+     }
+    },
     "cohort_id": "cohort_008"
    },
    "cohort_id": "cohort_008",
    "latest_result": "HIT",
-   "latest_review_date": "2026-11-15",
+   "latest_review_date": "2026-12-06",
    "status": "HIT",
    "timeline": [
     {
@@ -32754,13 +33160,13 @@
     {
      "horizon": "plus_30",
      "due": "2026-12-02",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "HIT",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-02-04_plus30_2026-12-06"
     }
    ],
-   "next_checkpoint": "2026-12-02"
+   "next_checkpoint": null
   },
   {
    "id": "NT-2026-11-02-05",
@@ -32981,6 +33387,71 @@
       "rationale": "O caminho de PARTIAL previsto exige que o sinal EN se mantenha (≥40/7d no +14) enquanto falta a matéria brasileira; no +14 a matéria de primeira linha ainda não saiu e o sinal EN caiu abaixo de 40 nas duas variantes de consulta → MISS (provisório). A cláusula de mídia brasileira fica aberta até o +30 e poderia elevar o veredito final no máximo a PARTIAL."
      },
      "_translated_at": "2026-11-15T10:45:00-03:00"
+    },
+    {
+     "review_id": "NT-2026-11-02-05_plus30_2026-12-06",
+     "trend_id": "NT-2026-11-02-05",
+     "cohort_id": "cohort_008",
+     "review_horizon": "plus_30",
+     "scheduled_due_date": "2026-12-02",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+     "result": "MISS",
+     "previous_result": "MISS",
+     "frozen_predicted_trajectory": "By +30 (2026-12-02): ≥1 Brazilian tier-1 or major health outlet (g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja Saúde, Exame) publishes a piece framing GLP-1 muscle in terms of strength/function or 'massa magra ≠ músculo', or citing an Oct 2026 study on the topic. EN X GLP-1 × high-protein stays ≥40 posts/7d at +14 and +30. PT X pens × massa magra stays <60/7d (no social takeoff). BR media piece missing but EN signal holds = PARTIAL.",
+     "prediction_confidence": "55%",
+     "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+     "prediction_freeze_date": "2026-11-02",
+     "evidence_summary": "BR tier-1/major clause never met: no piece from g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja Saúde or Exame dated 02/11–02/12 framing GLP-1 muscle as strength/function or 'massa magra ≠ músculo' (or citing an Oct 2026 study) was found. The T-REx/Nature Medicine strength framing (published 09/11) reached Brazil only via niche/professional sites (Metabolyka 09/11, Medesporte Papers 10/11, Fitslife 11/11); the tier-1 muscle-loss pieces found are older (Folha 19/04, Veja 22/04). EN X GLP-1 × 'high protein'/'protein shake'/'GLP-1 friendly'/'GLP-1 menu': 42 posts in 25/11–01/12 UTC (≥40; broad variant 65), up from 30 at +14. PT X pens × massa magra: 15 (<60).",
+     "rationale": "The frozen PARTIAL path required the EN signal to hold at both +14 and +30 while the BR piece was missing; EN fell to 30 at +14 and only recovered to 42 at +30, and the BR tier-1 piece never appeared → MISS (final; unchanged from +14).",
+     "sources_checked": [
+      "https://www.nature.com/articles/s41591-026-04752-5",
+      "https://metabolyka.com.br/artigo/com-treino-de-forca-quem-emagrece-com-tirzepatida-fica-mais",
+      "https://medesportepapers.com.br/treino-resistido-tirzepatida-ensaio-t-rex/",
+      "https://veja.abril.com.br/saude/analise-indica-qual-caneta-emagrecedora-leva-a-maior-perda-de-massa-muscular/"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "en_glp1_x_high_protein_7d": 42,
+      "en_glp1_x_high_protein_broad_variant_7d": 65,
+      "pt_pens_x_lean_mass_7d": 15,
+      "daily_25_to_01_en": [
+       7,
+       1,
+       10,
+       9,
+       7,
+       2,
+       6
+      ],
+      "daily_25_to_01_en_broad": [
+       8,
+       4,
+       11,
+       11,
+       14,
+       9,
+       8
+      ],
+      "query_en": "(GLP-1 OR GLP1) (\"high protein\" OR \"protein shake\" OR \"GLP-1 friendly\" OR \"GLP-1 menu\") lang:en",
+      "query_en_broad": "(GLP-1 OR GLP1) (\"high protein\" OR \"high-protein\" OR \"protein shake\" OR \"protein shakes\" OR \"GLP-1 friendly\" OR menu) lang:en",
+      "query_pt": "(caneta OR canetas OR ozempic OR mounjaro OR semaglutida OR tirzepatida OR GLP-1) (\"massa magra\" OR sarcopenia OR \"perda muscular\" OR \"perda de massa muscular\") lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-02, a Wednesday; mid-week checkpoint held for the Sunday run per the rule agreed 2026-10-22). Evidence judged as of the checkpoint (2026-12-02); later developments are noted but not counted. Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-29..12-04, live X full-archive window counts.",
+     "final_checkpoint": true,
+     "_source_file": "reviews/NT-2026-11-02-05_plus30_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-02): ≥1 veículo brasileiro de primeira linha ou grande veículo de saúde (g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja Saúde, Exame) publica matéria que trate o músculo na GLP-1 em termos de força/função ou “massa magra ≠ músculo”, ou que cite um estudo de out/2026 sobre o tema. O X EN GLP-1 × alta proteína fica ≥40 posts/7d em +14 e +30. O X PT canetas × massa magra fica <60/7d (sem decolagem social). Sem matéria brasileira, mas com o sinal em inglês mantido = PARTIAL.",
+      "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+      "evidence_summary": "A cláusula de veículo BR tier-1/grande nunca foi atingida: não foi encontrada nenhuma matéria de g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja Saúde ou Exame com data entre 02/11 e 02/12 tratando o músculo com GLP-1 em termos de força/função ou 'massa magra ≠ músculo' (ou citando um estudo de out/2026). O enquadramento de força do T-REx/Nature Medicine (publicado em 09/11) só chegou ao Brasil por sites de nicho/profissionais (Metabolyka 09/11, Medesporte Papers 10/11, Fitslife 11/11); as matérias tier-1 sobre perda muscular encontradas são mais antigas (Folha 19/04, Veja 22/04). X EN GLP-1 × 'high protein'/'protein shake'/'GLP-1 friendly'/'GLP-1 menu': 42 posts em 25/11–01/12 UTC (≥40; variante ampla 65), acima dos 30 do +14. X PT canetas × massa magra: 15 (<60).",
+      "rationale": "O caminho de PARTIAL congelado exigia que o sinal EN se mantivesse no +14 e no +30 enquanto faltasse a matéria BR; o EN caiu para 30 no +14 e só voltou a 42 no +30, e a matéria BR tier-1 nunca apareceu → MISS (final; igual ao +14).",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-02, uma quarta-feira; checkpoint de meio de semana guardado para a rodada de domingo, conforme a regra combinada em 2026-10-22). Evidência avaliada na data do checkpoint (2026-12-02); fatos posteriores são citados mas não contam. Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-29 a 12-04, contagens ao vivo no arquivo completo do X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
     }
    ],
    "observations": [
@@ -33048,6 +33519,58 @@
       "stage_now": "Candidata a migração",
       "recommended_action": "Manter o card 'massa magra ≠ músculo / força e função' (agora com o T-REx); acompanhar veículos brasileiros de primeira linha até 02/12."
      }
+    },
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-02-05",
+     "cohort_id": "cohort_008",
+     "observation_type": "plus30_review_probe",
+     "stage_now": "Migration Candidate",
+     "evidence_notes": "BR tier-1/major clause never met: no piece from g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja Saúde or Exame dated 02/11–02/12 framing GLP-1 muscle as strength/function or 'massa magra ≠ músculo' (or citing an Oct 2026 study) was found. The T-REx/Nature Medicine strength framing (published 09/11) reached Brazil only via niche/professional sites (Metabolyka 09/11, Medesporte Papers 10/11, Fitslife 11/11); the tier-1 muscle-loss pieces found are older (Folha 19/04, Veja 22/04). EN X GLP-1 × 'high protein'/'protein shake'/'GLP-1 friendly'/'GLP-1 menu': 42 posts in 25/11–01/12 UTC (≥40; broad variant 65), up from 30 at +14. PT X pens × massa magra: 15 (<60).",
+     "sources_found": [
+      "https://www.nature.com/articles/s41591-026-04752-5",
+      "https://metabolyka.com.br/artigo/com-treino-de-forca-quem-emagrece-com-tirzepatida-fica-mais",
+      "https://medesportepapers.com.br/treino-resistido-tirzepatida-ensaio-t-rex/",
+      "https://veja.abril.com.br/saude/analise-indica-qual-caneta-emagrecedora-leva-a-maior-perda-de-massa-muscular/"
+     ],
+     "notes": "plus30 result=MISS; see reviews/NT-2026-11-02-05_plus30_2026-12-06.json (scheduled due 2026-12-02, scored 2026-12-06)",
+     "recommended_action": "Keep the 'massa magra ≠ músculo / força e função' card citing T-REx (Nature Medicine 09/11); it is a professional-channel topic, not tier-1 news.",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "en_glp1_x_high_protein_7d": 42,
+      "en_glp1_x_high_protein_broad_variant_7d": 65,
+      "pt_pens_x_lean_mass_7d": 15,
+      "daily_25_to_01_en": [
+       7,
+       1,
+       10,
+       9,
+       7,
+       2,
+       6
+      ],
+      "daily_25_to_01_en_broad": [
+       8,
+       4,
+       11,
+       11,
+       14,
+       9,
+       8
+      ],
+      "query_en": "(GLP-1 OR GLP1) (\"high protein\" OR \"protein shake\" OR \"GLP-1 friendly\" OR \"GLP-1 menu\") lang:en",
+      "query_en_broad": "(GLP-1 OR GLP1) (\"high protein\" OR \"high-protein\" OR \"protein shake\" OR \"protein shakes\" OR \"GLP-1 friendly\" OR menu) lang:en",
+      "query_pt": "(caneta OR canetas OR ozempic OR mounjaro OR semaglutida OR tirzepatida OR GLP-1) (\"massa magra\" OR sarcopenia OR \"perda muscular\" OR \"perda de massa muscular\") lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 5,
+     "_pt": {
+      "evidence_notes": "A cláusula de veículo BR tier-1/grande nunca foi atingida: não foi encontrada nenhuma matéria de g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja Saúde ou Exame com data entre 02/11 e 02/12 tratando o músculo com GLP-1 em termos de força/função ou 'massa magra ≠ músculo' (ou citando um estudo de out/2026). O enquadramento de força do T-REx/Nature Medicine (publicado em 09/11) só chegou ao Brasil por sites de nicho/profissionais (Metabolyka 09/11, Medesporte Papers 10/11, Fitslife 11/11); as matérias tier-1 sobre perda muscular encontradas são mais antigas (Folha 19/04, Veja 22/04). X EN GLP-1 × 'high protein'/'protein shake'/'GLP-1 friendly'/'GLP-1 menu': 42 posts em 25/11–01/12 UTC (≥40; variante ampla 65), acima dos 30 do +14. X PT canetas × massa magra: 15 (<60).",
+      "notes": "resultado +30=MISS; ver reviews/NT-2026-11-02-05_plus30_2026-12-06.json (vencimento programado 2026-12-02, pontuada em 2026-12-06)",
+      "recommended_action": "Manter o card 'massa magra ≠ músculo / força e função' citando o T-REx (Nature Medicine 09/11); é tema de canal profissional, não de notícia tier-1."
+     }
     }
    ],
    "mentions": [],
@@ -33062,15 +33585,36 @@
      "plus_14": "2026-11-16",
      "plus_30": "2026-12-02"
     },
-    "next_review_date": "2026-12-02",
+    "next_review_date": null,
     "prediction_status": "frozen",
-    "last_review_date": "2026-11-15",
+    "last_review_date": "2026-12-06",
     "last_result": "MISS",
+    "results": {
+     "plus_7": {
+      "result": "INCONCLUSIVE",
+      "scheduled_due_date": "2026-11-09",
+      "review_date": "2026-11-08",
+      "late": false
+     },
+     "plus_14": {
+      "result": "MISS",
+      "scheduled_due_date": "2026-11-16",
+      "review_date": "2026-11-15",
+      "late": false
+     },
+     "plus_30": {
+      "result": "MISS",
+      "scheduled_due_date": "2026-12-02",
+      "review_date": "2026-12-06",
+      "late": false,
+      "note": "mid-week checkpoint scored at the next Sunday run (rule agreed 2026-10-22)"
+     }
+    },
     "cohort_id": "cohort_008"
    },
    "cohort_id": "cohort_008",
    "latest_result": "MISS",
-   "latest_review_date": "2026-11-15",
+   "latest_review_date": "2026-12-06",
    "status": "MISS",
    "timeline": [
     {
@@ -33092,13 +33636,13 @@
     {
      "horizon": "plus_30",
      "due": "2026-12-02",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "MISS",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-02-05_plus30_2026-12-06"
     }
    ],
-   "next_checkpoint": "2026-12-02"
+   "next_checkpoint": null
   },
   {
    "id": "NT-2026-11-02-06",
@@ -33300,6 +33844,56 @@
       "rationale": "Uma ação da Anvisa sobre qualidade de suplementos que alcança uma marca que vende whey saiu dentro da janela, e a conversa sobre qualidade no X segue mínima → HIT (no limite: suspensão de 2025 redimensionada, baseada em BPF e não em teste de teor de proteína; cláusula de baixo volume social reavaliada no +30). Sobe de PARTIAL no +7, quando havia só um lote falsificado de creatina."
      },
      "_translated_at": "2026-11-15T10:45:00-03:00"
+    },
+    {
+     "review_id": "NT-2026-11-02-06_plus30_2026-12-06",
+     "trend_id": "NT-2026-11-02-06",
+     "cohort_id": "cohort_008",
+     "review_horizon": "plus_30",
+     "scheduled_due_date": "2026-12-02",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+     "result": "HIT",
+     "previous_result": "HIT",
+     "frozen_predicted_trajectory": "By +30 (2026-12-02): ≥1 new public action or report on protein-supplement quality in Brazil — a Procon/Senacon/Anvisa action, or a new independent lab test of whey/protein products reported by a Brazilian outlet. PT X whey × fraude/laudo/teste stays <100 posts/7d at each checkpoint (quality talk stays small while promos dominate).",
+     "prediction_confidence": "55%",
+     "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+     "prediction_freeze_date": "2026-11-02",
+     "evidence_summary": "Substantive clause met at +14 (Anvisa RE 4.426, DOU 13/11: Enkaps/MuscleBoss GMP suspension and recall covering a whey-selling brand; borderline — re-scoped 2025 action, not a protein-content test). No new Procon/Senacon action or new independent lab test of whey reported by a Brazilian outlet was found 16/11–02/12; late-November whey talk on X was about price (viral 'whey a 220' post 30/11; WPC cost rise reported by MilkPoint, per radar sweep 01/12) and Black Friday/Cyber Monday promos, not quality. PT X whey × falsificado/adulterado/teste/laudo/fraude/'menos proteína': 8 posts in 25/11–01/12 UTC (<100), so the low-social clause held at every checkpoint.",
+     "rationale": "Both clauses held through +30 → HIT (final; unchanged from +14; RE 4.426 borderline caveat kept).",
+     "sources_checked": [
+      "https://atlaspublico.com.br/noticias/anvisa-suspende-alimentos-e-suplementos-da-enkaps-incluindo-101766",
+      "https://www.poder360.com.br/poder-saude/anvisa-determina-recolhimento-de-produtos-da-muscleboss/"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_whey_x_fraud_test_7d": 8,
+      "daily_25_to_01": [
+       1,
+       0,
+       4,
+       0,
+       0,
+       1,
+       2
+      ],
+      "query": "whey (falsificado OR adulterado OR teste OR laudo OR fraude OR \"menos proteína\") lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-02, a Wednesday; mid-week checkpoint held for the Sunday run per the rule agreed 2026-10-22). Evidence judged as of the checkpoint (2026-12-02); later developments are noted but not counted. Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-29..12-04, live X full-archive window counts.",
+     "final_checkpoint": true,
+     "_source_file": "reviews/NT-2026-11-02-06_plus30_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-02): ≥1 nova ação pública ou reportagem sobre qualidade de suplementos proteicos no Brasil — ação de Procon/Senacon/Anvisa ou novo teste laboratorial independente de whey/produtos proteicos divulgado por veículo brasileiro. O X PT whey × fraude/laudo/teste fica <100 posts/7d em cada checkpoint (a conversa sobre qualidade continua pequena enquanto as promoções dominam).",
+      "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+      "evidence_summary": "A cláusula principal foi atingida no +14 (Anvisa RE 4.426, DOU 13/11: suspensão e recolhimento por falhas de BPF na Enkaps/MuscleBoss, marca que vende whey; limítrofe — ação de 2025 redimensionada, não um teste de teor de proteína). Entre 16/11 e 02/12 não foi encontrada nova ação de Procon/Senacon nem novo teste laboratorial independente de whey noticiado por veículo brasileiro; a conversa de fim de novembro sobre whey no X foi sobre preço (post viral 'whey a 220' em 30/11; alta do custo do WPC noticiada pelo MilkPoint, segundo a varredura do radar de 01/12) e promoções de Black Friday/Cyber Monday, não sobre qualidade. X PT whey × falsificado/adulterado/teste/laudo/fraude/'menos proteína': 8 posts em 25/11–01/12 UTC (<100), então a cláusula de baixo volume social se manteve em todos os checkpoints.",
+      "rationale": "As duas cláusulas se mantiveram até o +30 → HIT (final; igual ao +14; mantida a ressalva de que a RE 4.426 é limítrofe).",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-02, uma quarta-feira; checkpoint de meio de semana guardado para a rodada de domingo, conforme a regra combinada em 2026-10-22). Evidência avaliada na data do checkpoint (2026-12-02); fatos posteriores são citados mas não contam. Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-29 a 12-04, contagens ao vivo no arquivo completo do X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
     }
    ],
    "observations": [
@@ -33364,6 +33958,43 @@
       "stage_now": "Brasil emergente",
       "recommended_action": "Incluir 'conferir data de fabricação/lote de MuscleBoss e de produtos fabricados pela Enkaps' no checklist de compra segura de suplementos."
      }
+    },
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-02-06",
+     "cohort_id": "cohort_008",
+     "observation_type": "plus30_review_probe",
+     "stage_now": "Brazil Emerging",
+     "evidence_notes": "Substantive clause met at +14 (Anvisa RE 4.426, DOU 13/11: Enkaps/MuscleBoss GMP suspension and recall covering a whey-selling brand; borderline — re-scoped 2025 action, not a protein-content test). No new Procon/Senacon action or new independent lab test of whey reported by a Brazilian outlet was found 16/11–02/12; late-November whey talk on X was about price (viral 'whey a 220' post 30/11; WPC cost rise reported by MilkPoint, per radar sweep 01/12) and Black Friday/Cyber Monday promos, not quality. PT X whey × falsificado/adulterado/teste/laudo/fraude/'menos proteína': 8 posts in 25/11–01/12 UTC (<100), so the low-social clause held at every checkpoint.",
+     "sources_found": [
+      "https://atlaspublico.com.br/noticias/anvisa-suspende-alimentos-e-suplementos-da-enkaps-incluindo-101766",
+      "https://www.poder360.com.br/poder-saude/anvisa-determina-recolhimento-de-produtos-da-muscleboss/"
+     ],
+     "notes": "plus30 result=HIT; see reviews/NT-2026-11-02-06_plus30_2026-12-06.json (scheduled due 2026-12-02, scored 2026-12-06)",
+     "recommended_action": "Pair the buy-supplements-safely checklist with the whey-price angle (cheap 'isolado' promos vs ABCF test).",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_whey_x_fraud_test_7d": 8,
+      "daily_25_to_01": [
+       1,
+       0,
+       4,
+       0,
+       0,
+       1,
+       2
+      ],
+      "query": "whey (falsificado OR adulterado OR teste OR laudo OR fraude OR \"menos proteína\") lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 6,
+     "_pt": {
+      "evidence_notes": "A cláusula principal foi atingida no +14 (Anvisa RE 4.426, DOU 13/11: suspensão e recolhimento por falhas de BPF na Enkaps/MuscleBoss, marca que vende whey; limítrofe — ação de 2025 redimensionada, não um teste de teor de proteína). Entre 16/11 e 02/12 não foi encontrada nova ação de Procon/Senacon nem novo teste laboratorial independente de whey noticiado por veículo brasileiro; a conversa de fim de novembro sobre whey no X foi sobre preço (post viral 'whey a 220' em 30/11; alta do custo do WPC noticiada pelo MilkPoint, segundo a varredura do radar de 01/12) e promoções de Black Friday/Cyber Monday, não sobre qualidade. X PT whey × falsificado/adulterado/teste/laudo/fraude/'menos proteína': 8 posts em 25/11–01/12 UTC (<100), então a cláusula de baixo volume social se manteve em todos os checkpoints.",
+      "notes": "resultado +30=HIT; ver reviews/NT-2026-11-02-06_plus30_2026-12-06.json (vencimento programado 2026-12-02, pontuada em 2026-12-06)",
+      "recommended_action": "Combinar o checklist de compra segura de suplementos com o ângulo do preço do whey (promoções de 'isolado' barato × teste da ABCF)."
+     }
     }
    ],
    "mentions": [
@@ -33386,15 +34017,36 @@
      "plus_14": "2026-11-16",
      "plus_30": "2026-12-02"
     },
-    "next_review_date": "2026-12-02",
+    "next_review_date": null,
     "prediction_status": "frozen",
-    "last_review_date": "2026-11-15",
+    "last_review_date": "2026-12-06",
     "last_result": "HIT",
+    "results": {
+     "plus_7": {
+      "result": "PARTIAL",
+      "scheduled_due_date": "2026-11-09",
+      "review_date": "2026-11-08",
+      "late": false
+     },
+     "plus_14": {
+      "result": "HIT",
+      "scheduled_due_date": "2026-11-16",
+      "review_date": "2026-11-15",
+      "late": false
+     },
+     "plus_30": {
+      "result": "HIT",
+      "scheduled_due_date": "2026-12-02",
+      "review_date": "2026-12-06",
+      "late": false,
+      "note": "mid-week checkpoint scored at the next Sunday run (rule agreed 2026-10-22)"
+     }
+    },
     "cohort_id": "cohort_008"
    },
    "cohort_id": "cohort_008",
    "latest_result": "HIT",
-   "latest_review_date": "2026-11-15",
+   "latest_review_date": "2026-12-06",
    "status": "HIT",
    "timeline": [
     {
@@ -33416,13 +34068,13 @@
     {
      "horizon": "plus_30",
      "due": "2026-12-02",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "HIT",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-02-06_plus30_2026-12-06"
     }
    ],
-   "next_checkpoint": "2026-12-02"
+   "next_checkpoint": null
   },
   {
    "id": "NT-2026-11-02-07",
@@ -33622,6 +34274,56 @@
       "rationale": "Direção confirmada (nova cobertura de veículos brasileiros relevantes sobre a proibição e a venda pelas redes; baixo volume social mantido), mas ainda sem ação da Anvisa nem investigação de vendas propriamente dita → PARTIAL (sobe de INCONCLUSIVE; a janela vai até o +30)."
      },
      "_translated_at": "2026-11-15T10:45:00-03:00"
+    },
+    {
+     "review_id": "NT-2026-11-02-07_plus30_2026-12-06",
+     "trend_id": "NT-2026-11-02-07",
+     "cohort_id": "cohort_008",
+     "review_horizon": "plus_30",
+     "scheduled_due_date": "2026-12-02",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+     "result": "PARTIAL",
+     "previous_result": "PARTIAL",
+     "frozen_predicted_trajectory": "By +30 (2026-12-02): ≥1 further Anvisa act, alert, seizure or ad action naming ashwagandha products, or ≥1 new Brazilian outlet investigation of ashwagandha sales. PT X ashwagandha stays <50 posts/7d at each checkpoint.",
+     "prediction_confidence": "55%",
+     "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+     "prediction_freeze_date": "2026-11-02",
+     "evidence_summary": "No Anvisa act, alert, seizure or ad action naming ashwagandha and no new Brazilian outlet investigation of ashwagandha sales were found 16/11–02/12 (the Estadão sales investigation of 27/10 is the trigger coverage; the Boa Forma 09/11 and UOL VivaBem 11/11 explainers were counted at +14). Anvisa's 21/10 note and RE 3.669/2022 remain the standing acts. PT X ashwagandha: 3 posts in 25/11–01/12 UTC (<50).",
+     "rationale": "Direction held (fresh explainers by +14, tiny social), but neither an Anvisa action nor a new sales investigation came by +30 → PARTIAL (final; unchanged from +14).",
+     "sources_checked": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/ashwagandha-suplemento-do-tiktok-nao-tem-registro-no-brasil",
+      "https://www.estadao.com.br/pulsa/nutricao/proibida-no-brasil-ashwagandha-e-vendida-com-promessas-de-aliviar-ansiedade-e-melhorar-o-sono-nprm/"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_ashwagandha_7d": 3,
+      "daily_25_to_01": [
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "query": "ashwagandha lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-02, a Wednesday; mid-week checkpoint held for the Sunday run per the rule agreed 2026-10-22). Evidence judged as of the checkpoint (2026-12-02); later developments are noted but not counted. Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-29..12-04, live X full-archive window counts.",
+     "final_checkpoint": true,
+     "_source_file": "reviews/NT-2026-11-02-07_plus30_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-02): ≥1 novo ato, alerta, apreensão ou ação de propaganda da Anvisa citando produtos de ashwagandha, ou ≥1 nova investigação de veículo brasileiro sobre a venda de ashwagandha. O X PT sobre ashwagandha fica <50 posts/7d em cada checkpoint.",
+      "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+      "evidence_summary": "Entre 16/11 e 02/12 não foi encontrado nenhum ato, alerta, apreensão ou ação de propaganda da Anvisa citando ashwagandha, nem nova investigação de veículo brasileiro sobre a venda de ashwagandha (a investigação de vendas do Estadão, de 27/10, é a cobertura de origem; os explicadores de Boa Forma 09/11 e UOL VivaBem 11/11 foram contados no +14). A nota da Anvisa de 21/10 e a RE 3.669/2022 seguem como atos vigentes. X PT ashwagandha: 3 posts em 25/11–01/12 UTC (<50).",
+      "rationale": "A direção se manteve (explicadores novos até o +14, volume social mínimo), mas nem ação da Anvisa nem nova investigação de vendas vieram até o +30 → PARTIAL (final; igual ao +14).",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-02, uma quarta-feira; checkpoint de meio de semana guardado para a rodada de domingo, conforme a regra combinada em 2026-10-22). Evidência avaliada na data do checkpoint (2026-12-02); fatos posteriores são citados mas não contam. Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-29 a 12-04, contagens ao vivo no arquivo completo do X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
     }
    ],
    "observations": [
@@ -33682,6 +34384,43 @@
       "stage_now": "Brasil emergente",
       "recommended_action": "Usar o ângulo de VivaBem/Boa Forma ('natural ≠ seguro', riscos para fígado e tireoide, conferir notificação) no FAQ de segurança de fitoterápicos."
      }
+    },
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-02-07",
+     "cohort_id": "cohort_008",
+     "observation_type": "plus30_review_probe",
+     "stage_now": "Brazil Emerging",
+     "evidence_notes": "No Anvisa act, alert, seizure or ad action naming ashwagandha and no new Brazilian outlet investigation of ashwagandha sales were found 16/11–02/12 (the Estadão sales investigation of 27/10 is the trigger coverage; the Boa Forma 09/11 and UOL VivaBem 11/11 explainers were counted at +14). Anvisa's 21/10 note and RE 3.669/2022 remain the standing acts. PT X ashwagandha: 3 posts in 25/11–01/12 UTC (<50).",
+     "sources_found": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/ashwagandha-suplemento-do-tiktok-nao-tem-registro-no-brasil",
+      "https://www.estadao.com.br/pulsa/nutricao/proibida-no-brasil-ashwagandha-e-vendida-com-promessas-de-aliviar-ansiedade-e-melhorar-o-sono-nprm/"
+     ],
+     "notes": "plus30 result=PARTIAL; see reviews/NT-2026-11-02-07_plus30_2026-12-06.json (scheduled due 2026-12-02, scored 2026-12-06)",
+     "recommended_action": "Keep the herbal liver-safety FAQ (ashwagandha prohibited; cúrcuma IN 438 warning) as evergreen.",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_ashwagandha_7d": 3,
+      "daily_25_to_01": [
+       1,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "query": "ashwagandha lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 7,
+     "_pt": {
+      "evidence_notes": "Entre 16/11 e 02/12 não foi encontrado nenhum ato, alerta, apreensão ou ação de propaganda da Anvisa citando ashwagandha, nem nova investigação de veículo brasileiro sobre a venda de ashwagandha (a investigação de vendas do Estadão, de 27/10, é a cobertura de origem; os explicadores de Boa Forma 09/11 e UOL VivaBem 11/11 foram contados no +14). A nota da Anvisa de 21/10 e a RE 3.669/2022 seguem como atos vigentes. X PT ashwagandha: 3 posts em 25/11–01/12 UTC (<50).",
+      "notes": "resultado +30=PARTIAL; ver reviews/NT-2026-11-02-07_plus30_2026-12-06.json (vencimento programado 2026-12-02, pontuada em 2026-12-06)",
+      "recommended_action": "Manter o FAQ de segurança hepática de fitoterápicos (ashwagandha proibida; advertência da cúrcuma na IN 438) como permanente."
+     }
     }
    ],
    "mentions": [],
@@ -33696,15 +34435,36 @@
      "plus_14": "2026-11-16",
      "plus_30": "2026-12-02"
     },
-    "next_review_date": "2026-12-02",
+    "next_review_date": null,
     "prediction_status": "frozen",
-    "last_review_date": "2026-11-15",
+    "last_review_date": "2026-12-06",
     "last_result": "PARTIAL",
+    "results": {
+     "plus_7": {
+      "result": "INCONCLUSIVE",
+      "scheduled_due_date": "2026-11-09",
+      "review_date": "2026-11-08",
+      "late": false
+     },
+     "plus_14": {
+      "result": "PARTIAL",
+      "scheduled_due_date": "2026-11-16",
+      "review_date": "2026-11-15",
+      "late": false
+     },
+     "plus_30": {
+      "result": "PARTIAL",
+      "scheduled_due_date": "2026-12-02",
+      "review_date": "2026-12-06",
+      "late": false,
+      "note": "mid-week checkpoint scored at the next Sunday run (rule agreed 2026-10-22)"
+     }
+    },
     "cohort_id": "cohort_008"
    },
    "cohort_id": "cohort_008",
    "latest_result": "PARTIAL",
-   "latest_review_date": "2026-11-15",
+   "latest_review_date": "2026-12-06",
    "status": "PARTIAL",
    "timeline": [
     {
@@ -33726,13 +34486,13 @@
     {
      "horizon": "plus_30",
      "due": "2026-12-02",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "PARTIAL",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-02-07_plus30_2026-12-06"
     }
    ],
-   "next_checkpoint": "2026-12-02"
+   "next_checkpoint": null
   },
   {
    "id": "NT-2026-11-02-08",
@@ -33926,6 +34686,56 @@
       "rationale": "Todas as cláusulas da previsão 'continua pequeno' se mantêm no +14 → HIT (sem mudança; verificação final no +30)."
      },
      "_translated_at": "2026-11-15T10:45:00-03:00"
+    },
+    {
+     "review_id": "NT-2026-11-02-08_plus30_2026-12-06",
+     "trend_id": "NT-2026-11-02-08",
+     "cohort_id": "cohort_008",
+     "review_horizon": "plus_30",
+     "scheduled_due_date": "2026-12-02",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+     "result": "HIT",
+     "previous_result": "HIT",
+     "frozen_predicted_trajectory": "Stays small: by +30 (2026-12-02) no Anvisa rule change or official statement on the ≤100 cm² exemption, no tier-1 Brazilian outlet story on brands shrinking packs to avoid the table, and PT X on the label-size theme stays <50 posts/7d at +14 and +30. Any tier-1 story or Anvisa response = MISS.",
+     "prediction_confidence": "70%",
+     "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+     "prediction_freeze_date": "2026-11-02",
+     "evidence_summary": "Still small at +30: no Anvisa rule change or official statement on the ≤100 cm² nutrition-table exemption (RDC 429/2020 + IN 75/2020) and no tier-1 Brazilian story on brands shrinking packs to skip the table were found 16/11–02/12. PT X label-size theme: 30 posts in 25/11–01/12 UTC (<50); reading all 30, none is about the ≤100 cm² exemption (generic label talk, label-reading jokes, whey/supplement labels).",
+     "rationale": "Every clause of the 'stays small' prediction held through +30 → HIT (final; unchanged).",
+     "sources_checked": [
+      "https://bvs.saude.gov.br/bvs/saudelegis/anvisa/2020/RDC_429_2020_.pdf",
+      "http://www.gov.br/anvisa/pt-br/assuntos/alimentos/rotulagem/rotulagem-nutricional"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_label_size_theme_7d": 30,
+      "daily_25_to_01": [
+       7,
+       1,
+       3,
+       4,
+       6,
+       4,
+       5
+      ],
+      "query": "(\"tabela nutricional\" OR rótulo OR rotulagem) (embalagem OR \"100 cm\" OR Anvisa) lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-02, a Wednesday; mid-week checkpoint held for the Sunday run per the rule agreed 2026-10-22). Evidence judged as of the checkpoint (2026-12-02); later developments are noted but not counted. Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-29..12-04, live X full-archive window counts.",
+     "final_checkpoint": true,
+     "_source_file": "reviews/NT-2026-11-02-08_plus30_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-16..2026-12-02 (X: 2026-11-25..2026-12-01 UTC)",
+      "frozen_predicted_trajectory": "Continua pequeno: até +30 (2026-12-02) não há mudança de regra nem manifestação oficial da Anvisa sobre a dispensa de ≤100 cm², nenhum veículo brasileiro de primeira linha publica matéria sobre marcas encolhendo embalagens para evitar a tabela, e o X PT sobre o tema fica <50 posts/7d em +14 e +30. Qualquer matéria de primeira linha ou resposta da Anvisa = MISS.",
+      "prediction_timeframe": "+7 2026-11-09 · +14 2026-11-16 · +30 2026-12-02",
+      "evidence_summary": "Continua pequeno no +30: entre 16/11 e 02/12 não foi encontrada mudança de norma nem manifestação oficial da Anvisa sobre a dispensa de tabela nutricional para embalagens ≤100 cm² (RDC 429/2020 + IN 75/2020), nem matéria de veículo brasileiro tier-1 sobre marcas que encolhem embalagens para fugir da tabela. Tema de tamanho de rótulo no X PT: 30 posts em 25/11–01/12 UTC (<50); lidos os 30, nenhum trata da dispensa de ≤100 cm² (conversa genérica sobre rótulos, piadas sobre ler rótulo, rótulos de whey/suplementos).",
+      "rationale": "Todas as cláusulas da previsão 'continua pequeno' se mantiveram até o +30 → HIT (final; inalterado).",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-02, uma quarta-feira; checkpoint de meio de semana guardado para a rodada de domingo, conforme a regra combinada em 2026-10-22). Evidência avaliada na data do checkpoint (2026-12-02); fatos posteriores são citados mas não contam. Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-29 a 12-04, contagens ao vivo no arquivo completo do X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
     }
    ],
    "observations": [
@@ -33984,6 +34794,43 @@
       "stage_now": "Brasil emergente",
       "recommended_action": "Manter apenas como FAQ de checagem de mito."
      }
+    },
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-02-08",
+     "cohort_id": "cohort_008",
+     "observation_type": "plus30_review_probe",
+     "stage_now": "Brazil Emerging",
+     "evidence_notes": "Still small at +30: no Anvisa rule change or official statement on the ≤100 cm² nutrition-table exemption (RDC 429/2020 + IN 75/2020) and no tier-1 Brazilian story on brands shrinking packs to skip the table were found 16/11–02/12. PT X label-size theme: 30 posts in 25/11–01/12 UTC (<50); reading all 30, none is about the ≤100 cm² exemption (generic label talk, label-reading jokes, whey/supplement labels).",
+     "sources_found": [
+      "https://bvs.saude.gov.br/bvs/saudelegis/anvisa/2020/RDC_429_2020_.pdf",
+      "http://www.gov.br/anvisa/pt-br/assuntos/alimentos/rotulagem/rotulagem-nutricional"
+     ],
+     "notes": "plus30 result=HIT; see reviews/NT-2026-11-02-08_plus30_2026-12-06.json (scheduled due 2026-12-02, scored 2026-12-06)",
+     "recommended_action": "Keep as myth-check FAQ only.",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_label_size_theme_7d": 30,
+      "daily_25_to_01": [
+       7,
+       1,
+       3,
+       4,
+       6,
+       4,
+       5
+      ],
+      "query": "(\"tabela nutricional\" OR rótulo OR rotulagem) (embalagem OR \"100 cm\" OR Anvisa) lang:pt",
+      "source": "live x search_posts_all (full archive) paged window count 2026-12-06 ~09:51–10:05 SP; window 2026-11-25T00:00Z–2026-12-02T00:00Z (7 UTC days ending at the +30 checkpoint), -is:retweet, max 25 posts/page; raw pages x_stream/_raw_2026-12-06/review_windows/; X reads free"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 8,
+     "_pt": {
+      "evidence_notes": "Continua pequeno no +30: entre 16/11 e 02/12 não foi encontrada mudança de norma nem manifestação oficial da Anvisa sobre a dispensa de tabela nutricional para embalagens ≤100 cm² (RDC 429/2020 + IN 75/2020), nem matéria de veículo brasileiro tier-1 sobre marcas que encolhem embalagens para fugir da tabela. Tema de tamanho de rótulo no X PT: 30 posts em 25/11–01/12 UTC (<50); lidos os 30, nenhum trata da dispensa de ≤100 cm² (conversa genérica sobre rótulos, piadas sobre ler rótulo, rótulos de whey/suplementos).",
+      "notes": "resultado +30=HIT; ver reviews/NT-2026-11-02-08_plus30_2026-12-06.json (vencimento programado 2026-12-02, pontuada em 2026-12-06)",
+      "recommended_action": "Manter apenas como FAQ de checagem de mito."
+     }
     }
    ],
    "mentions": [],
@@ -33998,15 +34845,36 @@
      "plus_14": "2026-11-16",
      "plus_30": "2026-12-02"
     },
-    "next_review_date": "2026-12-02",
+    "next_review_date": null,
     "prediction_status": "frozen",
-    "last_review_date": "2026-11-15",
+    "last_review_date": "2026-12-06",
     "last_result": "HIT",
+    "results": {
+     "plus_7": {
+      "result": "HIT",
+      "scheduled_due_date": "2026-11-09",
+      "review_date": "2026-11-08",
+      "late": false
+     },
+     "plus_14": {
+      "result": "HIT",
+      "scheduled_due_date": "2026-11-16",
+      "review_date": "2026-11-15",
+      "late": false
+     },
+     "plus_30": {
+      "result": "HIT",
+      "scheduled_due_date": "2026-12-02",
+      "review_date": "2026-12-06",
+      "late": false,
+      "note": "mid-week checkpoint scored at the next Sunday run (rule agreed 2026-10-22)"
+     }
+    },
     "cohort_id": "cohort_008"
    },
    "cohort_id": "cohort_008",
    "latest_result": "HIT",
-   "latest_review_date": "2026-11-15",
+   "latest_review_date": "2026-12-06",
    "status": "HIT",
    "timeline": [
     {
@@ -34028,13 +34896,13 @@
     {
      "horizon": "plus_30",
      "due": "2026-12-02",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "HIT",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-02-08_plus30_2026-12-06"
     }
    ],
-   "next_checkpoint": "2026-12-02"
+   "next_checkpoint": null
   },
   {
    "id": "NT-2026-11-09-01",
@@ -39151,8 +40019,104 @@
     "translated_at": "2026-11-29T13:30:00-03:00",
     "source_file": "trends/NT-2026-11-29-01.json"
    },
-   "reviews": [],
-   "observations": [],
+   "reviews": [
+    {
+     "review_id": "NT-2026-11-29-01_plus7_2026-12-06",
+     "trend_id": "NT-2026-11-29-01",
+     "cohort_id": "cohort_011",
+     "review_horizon": "plus_7",
+     "scheduled_due_date": "2026-12-06",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-29..2026-12-06 (X: 2026-11-29T13:00Z..2026-12-06T12:50Z)",
+     "result": "INCONCLUSIVE",
+     "previous_result": null,
+     "frozen_predicted_trajectory": "By +30 (2026-12-29): (a) Anvisa's Diretoria Colegiada deliberates the proposal (approves, approves with changes, or rejects) on or before 2026-12-29; (b) the deliberated outcome does NOT prohibit compounding of GLP-1/GIP pens outright (compounding remains possible under input requirements); (c) ≥3 tier-1 Brazilian outlets (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Valor, Veja, Exame) report the outcome by 2026-12-29. All three = HIT; two = PARTIAL; another postponement past 2026-12-29 or an outright compounding ban = MISS. Checkpoints before 16/12 are INCONCLUSIVE unless a clause is already contradicted.",
+     "prediction_confidence": "60%",
+     "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+     "prediction_freeze_date": "2026-11-29",
+     "evidence_summary": "(a) Pending, still dated: the proposal remains set for the Dicol public ordinary meeting of 16/12 — Anvisa's 24/11 note (re-read 06/12) is unchanged, and Folha (03/12) reports that rapporteur director Daniel Meirelles Pereira, target of a PF investigation into alleged favouring of companies in the compounded-GLP-1 chain, went on leave until 31/12 and will not attend, while director Thiago Campos is due to present his vista vote on 16/12 (INCQS documentary and laboratory analysis of imported inputs; ban on clinics selling or applying compounded pens). Meirelles says his absence does not change the process. The official 16/12 agenda was not yet posted on the Dicol agenda page when checked 06/12; no new postponement found. (b) and (c) can only be tested after 16/12. PT X manipulada × caneta × Anvisa/clínica: 1 post in the window (context only).",
+     "rationale": "Per the frozen rule, checkpoints before 16/12 are INCONCLUSIVE unless a clause is already contradicted; the vote is still set for 16/12 (now without the rapporteur) and no outright compounding ban has been deliberated → INCONCLUSIVE.",
+     "sources_checked": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/proposta-de-norma-sobre-de-importacao-e-qualidade-de-insumos-de-canetas-sera-apreciada-em-16-de-dezembro",
+      "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/diretor-da-anvisa-alvo-da-pf-pede-ferias-e-nao-participara-de-reuniao-sobre-canetas-emagrecedoras.shtml",
+      "https://futurodasaude.com.br/anvisa-remarca-para-dezembro-regras-ifas-de-glp-1/",
+      "https://sbtnews.sbt.com.br/noticia/brasil/anvisa-discute-novas-regras-para-canetas-emagrecedoras",
+      "https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/pautas/2026"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_compounded_pens_anvisa_clinic_7d": 1,
+      "daily": [
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "query": "(manipulada OR manipuladas OR manipulados) (caneta OR canetas) (Anvisa OR clínica OR clínicas) lang:pt",
+      "source": "live x get_posts_counts_recent 2026-12-06 ~09:50 SP; window 2026-11-29T13:00Z–2026-12-06T12:50Z (~7 days, UTC day buckets, first and last partial), lang:pt -is:retweet; X reads free (955→950/1000 left)"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-06). Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-30..12-04, live X counts.",
+     "_source_file": "reviews/NT-2026-11-29-01_plus7_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-29..2026-12-06 (X: 2026-11-29T13:00Z..2026-12-06T12:50Z)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-29): (a) a Diretoria Colegiada da Anvisa delibera a proposta (aprova, aprova com mudanças ou rejeita) até 2026-12-29; (b) o resultado NÃO proíbe a manipulação de canetas GLP-1/GIP por completo (a manipulação continua possível sob os requisitos de insumo); (c) ≥3 veículos brasileiros de primeira linha (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Valor, Veja, Exame) noticiam o resultado até 2026-12-29. As três = HIT; duas = PARTIAL; novo adiamento para depois de 2026-12-29 ou proibição total da manipulação = MISS. Checkpoints antes de 16/12 ficam INCONCLUSIVE, salvo se uma cláusula já tiver sido contrariada.",
+      "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+      "evidence_summary": "(a) Pendente, ainda com data: a proposta continua marcada para a reunião ordinária pública da Dicol de 16/12 — a nota da Anvisa de 24/11 (relida em 06/12) não mudou, e a Folha (03/12) informa que o diretor relator Daniel Meirelles Pereira, alvo de investigação da PF por suposto favorecimento de empresas da cadeia de GLP-1 manipulado, entrou de férias até 31/12 e não participará, enquanto o diretor Thiago Campos deve apresentar seu voto-vista em 16/12 (análise documental e laboratorial dos insumos importados pelo INCQS; proibição de clínicas venderem ou aplicarem canetas manipuladas). Meirelles diz que sua ausência não altera o trâmite. A pauta oficial de 16/12 ainda não estava publicada na página de pautas da Dicol quando consultada em 06/12; nenhum novo adiamento encontrado. (b) e (c) só podem ser testadas depois de 16/12. X PT manipulada × caneta × Anvisa/clínica: 1 post na janela (só contexto).",
+      "rationale": "Pela regra congelada, checkpoints antes de 16/12 são INCONCLUSIVE, a menos que alguma cláusula já esteja contrariada; a votação segue marcada para 16/12 (agora sem o relator) e nenhuma proibição total da manipulação foi deliberada → INCONCLUSIVE.",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-06). Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-30 a 12-04, contagens ao vivo no X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
+    }
+   ],
+   "observations": [
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-29-01",
+     "cohort_id": "cohort_011",
+     "observation_type": "plus7_review_probe",
+     "stage_now": "Brazil Emerging",
+     "evidence_notes": "(a) Pending, still dated: the proposal remains set for the Dicol public ordinary meeting of 16/12 — Anvisa's 24/11 note (re-read 06/12) is unchanged, and Folha (03/12) reports that rapporteur director Daniel Meirelles Pereira, target of a PF investigation into alleged favouring of companies in the compounded-GLP-1 chain, went on leave until 31/12 and will not attend, while director Thiago Campos is due to present his vista vote on 16/12 (INCQS documentary and laboratory analysis of imported inputs; ban on clinics selling or applying compounded pens). Meirelles says his absence does not change the process. The official 16/12 agenda was not yet posted on the Dicol agenda page when checked 06/12; no new postponement found. (b) and (c) can only be tested after 16/12. PT X manipulada × caneta × Anvisa/clínica: 1 post in the window (context only).",
+     "sources_found": [
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/proposta-de-norma-sobre-de-importacao-e-qualidade-de-insumos-de-canetas-sera-apreciada-em-16-de-dezembro",
+      "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/diretor-da-anvisa-alvo-da-pf-pede-ferias-e-nao-participara-de-reuniao-sobre-canetas-emagrecedoras.shtml",
+      "https://futurodasaude.com.br/anvisa-remarca-para-dezembro-regras-ifas-de-glp-1/",
+      "https://sbtnews.sbt.com.br/noticia/brasil/anvisa-discute-novas-regras-para-canetas-emagrecedoras",
+      "https://www.gov.br/anvisa/pt-br/composicao/diretoria-colegiada/reunioes-da-diretoria/pautas/2026"
+     ],
+     "notes": "plus7 result=INCONCLUSIVE; see reviews/NT-2026-11-29-01_plus7_2026-12-06.json (scheduled due 2026-12-06, scored 2026-12-06)",
+     "recommended_action": "Hold the 'compounded pen rules' FAQ until the 16/12 vote; re-check the Dicol agenda the week of 14/12 (rapporteur absent → postponement risk).",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_compounded_pens_anvisa_clinic_7d": 1,
+      "daily": [
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "query": "(manipulada OR manipuladas OR manipulados) (caneta OR canetas) (Anvisa OR clínica OR clínicas) lang:pt",
+      "source": "live x get_posts_counts_recent 2026-12-06 ~09:50 SP; window 2026-11-29T13:00Z–2026-12-06T12:50Z (~7 days, UTC day buckets, first and last partial), lang:pt -is:retweet; X reads free (955→950/1000 left)"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 9,
+     "_pt": {
+      "evidence_notes": "(a) Pendente, ainda com data: a proposta continua marcada para a reunião ordinária pública da Dicol de 16/12 — a nota da Anvisa de 24/11 (relida em 06/12) não mudou, e a Folha (03/12) informa que o diretor relator Daniel Meirelles Pereira, alvo de investigação da PF por suposto favorecimento de empresas da cadeia de GLP-1 manipulado, entrou de férias até 31/12 e não participará, enquanto o diretor Thiago Campos deve apresentar seu voto-vista em 16/12 (análise documental e laboratorial dos insumos importados pelo INCQS; proibição de clínicas venderem ou aplicarem canetas manipuladas). Meirelles diz que sua ausência não altera o trâmite. A pauta oficial de 16/12 ainda não estava publicada na página de pautas da Dicol quando consultada em 06/12; nenhum novo adiamento encontrado. (b) e (c) só podem ser testadas depois de 16/12. X PT manipulada × caneta × Anvisa/clínica: 1 post na janela (só contexto).",
+      "notes": "resultado +7=INCONCLUSIVE; ver reviews/NT-2026-11-29-01_plus7_2026-12-06.json (vencimento programado 2026-12-06, pontuada em 2026-12-06)",
+      "recommended_action": "Segurar o FAQ 'regras das canetas manipuladas' até a votação de 16/12; reconferir a pauta da Dicol na semana de 14/12 (relator ausente → risco de novo adiamento)."
+     }
+    }
+   ],
    "mentions": [],
    "embedded_observation_log": [],
    "schedule": {
@@ -39165,22 +40129,32 @@
      "plus_14": "2026-12-13",
      "plus_30": "2026-12-29"
     },
-    "next_review_date": "2026-12-06",
+    "next_review_date": "2026-12-13",
     "prediction_status": "frozen",
+    "last_review_date": "2026-12-06",
+    "last_result": "INCONCLUSIVE",
+    "results": {
+     "plus_7": {
+      "result": "INCONCLUSIVE",
+      "scheduled_due_date": "2026-12-06",
+      "review_date": "2026-12-06",
+      "late": false
+     }
+    },
     "cohort_id": "cohort_011"
    },
    "cohort_id": "cohort_011",
-   "latest_result": null,
-   "latest_review_date": null,
+   "latest_result": "INCONCLUSIVE",
+   "latest_review_date": "2026-12-06",
    "status": "ANALYZING",
    "timeline": [
     {
      "horizon": "plus_7",
      "due": "2026-12-06",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "INCONCLUSIVE",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-29-01_plus7_2026-12-06"
     },
     {
      "horizon": "plus_14",
@@ -39199,7 +40173,7 @@
      "review_id": null
     }
    ],
-   "next_checkpoint": "2026-12-06"
+   "next_checkpoint": "2026-12-13"
   },
   {
    "id": "NT-2026-11-29-02",
@@ -39327,8 +40301,104 @@
     "translated_at": "2026-11-29T13:30:00-03:00",
     "source_file": "trends/NT-2026-11-29-02.json"
    },
-   "reviews": [],
-   "observations": [],
+   "reviews": [
+    {
+     "review_id": "NT-2026-11-29-02_plus7_2026-12-06",
+     "trend_id": "NT-2026-11-29-02",
+     "cohort_id": "cohort_011",
+     "review_horizon": "plus_7",
+     "scheduled_due_date": "2026-12-06",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-29..2026-12-06 (X: 2026-11-29T13:00Z..2026-12-06T12:50Z)",
+     "result": "PARTIAL",
+     "previous_result": null,
+     "frozen_predicted_trajectory": "By +30 (2026-12-29): (a) ≥1 further Anvisa resolution published in the DOU on or after 2026-11-30 suspending or recalling supplements because an ingredient is outside its approved specification or is not an authorized constituent/form; (b) ≥2 Brazilian trade or professional explainers (e.g., Foodnews, Food Connection, ABIAD/Brasnutri, CFN/CRN, regulatory consultancies, nutrition-professional sites) on IN 479's new constituents, dated 2026-11-27 or later; (c) the PT X count (query above) stays below 100 posts/7d at each checkpoint. All three = HIT; two = PARTIAL; (c) alone or none = MISS.",
+     "prediction_confidence": "65%",
+     "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+     "prediction_freeze_date": "2026-11-29",
+     "evidence_summary": "(a) Not yet: no Anvisa resolution published in the DOU on or after 30/11 recalling/suspending supplements because an ingredient is outside its approved specification or is not an authorised constituent/form was found. The supplement acts found are RE 4.729 (signed 02/12, DOU 04/12: Lux Life — voluntary recall and suspension of listed lots of New Face, Uric Off, Corp Reduct, Labiritin, Circula Caps and Vita Caps for no 24-month stability study, lycopene concentration above the permitted level, no finished-product quality control and collagen not declared in the notification) and RE 4.727 (DOU 04/12: seizure of all lots of falsified Vicicury and Gastrizen). Lycopene above the permitted level is a limit breach, not an off-specification or unauthorised constituent, so it is not counted (borderline). (b) Met: ≥2 Brazilian trade/professional explainers on IN 479 dated ≥27/11 — Fukuma Advogados informativo (27/11) and FTH News (02/12, 'Anvisa autoriza três novos ingredientes para suplementos alimentares', with nitrate dose and L-threonate evidence caveats); ChemLinked's English piece not counted. (c) Holds: PT X Muwiz/feno-grego/L-treonato/silício quelato 32 posts in the window (<100).",
+     "rationale": "(b) and (c) met; (a) — a further specification-based act — is open to +30 → PARTIAL (two of three so far).",
+     "sources_checked": [
+      "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1696&cod_modulo=134&numeroAto=00004729&orgao=RE%2FGGFIS%2FANVISA%2FMS&pesquisa=true&seqAto=000&tipo=RES&valorAno=2026",
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-suspende-venda-de-suplementos-da-marca-lux-life",
+      "https://www.fukumaadvogados.com.br/informativos/alterada-lista-de-novos-ingredientes-para-formulas-infantis-e-suplementos/",
+      "https://fthnews.com.br/in-479-2026-anvisa-suplementos-alimentares/",
+      "https://atlaspublico.com.br/regulacao/dou/instrucao-normativa-anvisa-n-479-de-25-de-novembro-de-2026-948247"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_muwiz_fenugreek_threonate_silicon_7d": 32,
+      "daily": [
+       5,
+       6,
+       6,
+       2,
+       7,
+       4,
+       2,
+       0
+      ],
+      "query": "(Muwiz OR \"feno-grego\" OR \"L-treonato\" OR \"silício quelato\") lang:pt",
+      "source": "live x get_posts_counts_recent 2026-12-06 ~09:50 SP; window 2026-11-29T13:00Z–2026-12-06T12:50Z (~7 days, UTC day buckets, first and last partial), lang:pt -is:retweet; X reads free (955→950/1000 left)"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-06). Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-30..12-04, live X counts.",
+     "_source_file": "reviews/NT-2026-11-29-02_plus7_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-29..2026-12-06 (X: 2026-11-29T13:00Z..2026-12-06T12:50Z)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-29): (a) ≥1 nova resolução da Anvisa publicada no DOU a partir de 2026-11-30 suspendendo ou recolhendo suplementos porque um ingrediente está fora da especificação aprovada ou não é constituinte/forma autorizada; (b) ≥2 explicações do setor ou de profissionais no Brasil (ex.: Foodnews, Food Connection, ABIAD/Brasnutri, CFN/CRN, consultorias regulatórias, sites de nutrição) sobre os novos constituintes da IN 479, com data a partir de 2026-11-27; (c) a contagem no X PT (consulta acima) fica abaixo de 100 posts/7d em cada checkpoint. As três = HIT; duas = PARTIAL; só (c) ou nenhuma = MISS.",
+      "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+      "evidence_summary": "(a) Ainda não: não foi encontrada resolução da Anvisa publicada no DOU a partir de 30/11 recolhendo/suspendendo suplementos porque um ingrediente está fora da especificação aprovada ou não é constituinte/forma autorizada. Os atos sobre suplementos encontrados são a RE 4.729 (assinada em 02/12, DOU 04/12: Lux Life — recolhimento voluntário e suspensão de lotes listados de New Face, Uric Off, Corp Reduct, Labiritin, Circula Caps e Vita Caps por falta de estudo de estabilidade de 24 meses, concentração de licopeno acima do permitido, ausência de controle de qualidade do produto final e colágeno não declarado na notificação) e a RE 4.727 (DOU 04/12: apreensão de todos os lotes de Vicicury e Gastrizen falsificados). Licopeno acima do permitido é estouro de limite, não constituinte fora de especificação ou não autorizado, então não foi contado (limítrofe). (b) Atingida: ≥2 explicadores brasileiros de trade/profissionais sobre a IN 479 com data ≥27/11 — informativo da Fukuma Advogados (27/11) e FTH News (02/12, 'Anvisa autoriza três novos ingredientes para suplementos alimentares', com ressalvas sobre dose de nitrato e evidência do L-treonato); a matéria em inglês da ChemLinked não foi contada. (c) Mantida: X PT Muwiz/feno-grego/L-treonato/silício quelato 32 posts na janela (<100).",
+      "rationale": "(b) e (c) atingidas; (a) — novo ato baseado em especificação — fica em aberto até o +30 → PARTIAL (duas de três até agora).",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-06). Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-30 a 12-04, contagens ao vivo no X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
+    }
+   ],
+   "observations": [
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-29-02",
+     "cohort_id": "cohort_011",
+     "observation_type": "plus7_review_probe",
+     "stage_now": "Brazil Emerging",
+     "evidence_notes": "(a) Not yet: no Anvisa resolution published in the DOU on or after 30/11 recalling/suspending supplements because an ingredient is outside its approved specification or is not an authorised constituent/form was found. The supplement acts found are RE 4.729 (signed 02/12, DOU 04/12: Lux Life — voluntary recall and suspension of listed lots of New Face, Uric Off, Corp Reduct, Labiritin, Circula Caps and Vita Caps for no 24-month stability study, lycopene concentration above the permitted level, no finished-product quality control and collagen not declared in the notification) and RE 4.727 (DOU 04/12: seizure of all lots of falsified Vicicury and Gastrizen). Lycopene above the permitted level is a limit breach, not an off-specification or unauthorised constituent, so it is not counted (borderline). (b) Met: ≥2 Brazilian trade/professional explainers on IN 479 dated ≥27/11 — Fukuma Advogados informativo (27/11) and FTH News (02/12, 'Anvisa autoriza três novos ingredientes para suplementos alimentares', with nitrate dose and L-threonate evidence caveats); ChemLinked's English piece not counted. (c) Holds: PT X Muwiz/feno-grego/L-treonato/silício quelato 32 posts in the window (<100).",
+     "sources_found": [
+      "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=1696&cod_modulo=134&numeroAto=00004729&orgao=RE%2FGGFIS%2FANVISA%2FMS&pesquisa=true&seqAto=000&tipo=RES&valorAno=2026",
+      "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-suspende-venda-de-suplementos-da-marca-lux-life",
+      "https://www.fukumaadvogados.com.br/informativos/alterada-lista-de-novos-ingredientes-para-formulas-infantis-e-suplementos/",
+      "https://fthnews.com.br/in-479-2026-anvisa-suplementos-alimentares/",
+      "https://atlaspublico.com.br/regulacao/dou/instrucao-normativa-anvisa-n-479-de-25-de-novembro-de-2026-948247"
+     ],
+     "notes": "plus7 result=PARTIAL; see reviews/NT-2026-11-29-02_plus7_2026-12-06.json (scheduled due 2026-12-06, scored 2026-12-06)",
+     "recommended_action": "Use FTH News' IN 479 caveats (nitrate 15–151 mg vs ~384–521 mg in trials; no cognition/sleep claim for L-threonate) in the supplements FAQ; watch DOU for specification-based recalls.",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_muwiz_fenugreek_threonate_silicon_7d": 32,
+      "daily": [
+       5,
+       6,
+       6,
+       2,
+       7,
+       4,
+       2,
+       0
+      ],
+      "query": "(Muwiz OR \"feno-grego\" OR \"L-treonato\" OR \"silício quelato\") lang:pt",
+      "source": "live x get_posts_counts_recent 2026-12-06 ~09:50 SP; window 2026-11-29T13:00Z–2026-12-06T12:50Z (~7 days, UTC day buckets, first and last partial), lang:pt -is:retweet; X reads free (955→950/1000 left)"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 10,
+     "_pt": {
+      "evidence_notes": "(a) Ainda não: não foi encontrada resolução da Anvisa publicada no DOU a partir de 30/11 recolhendo/suspendendo suplementos porque um ingrediente está fora da especificação aprovada ou não é constituinte/forma autorizada. Os atos sobre suplementos encontrados são a RE 4.729 (assinada em 02/12, DOU 04/12: Lux Life — recolhimento voluntário e suspensão de lotes listados de New Face, Uric Off, Corp Reduct, Labiritin, Circula Caps e Vita Caps por falta de estudo de estabilidade de 24 meses, concentração de licopeno acima do permitido, ausência de controle de qualidade do produto final e colágeno não declarado na notificação) e a RE 4.727 (DOU 04/12: apreensão de todos os lotes de Vicicury e Gastrizen falsificados). Licopeno acima do permitido é estouro de limite, não constituinte fora de especificação ou não autorizado, então não foi contado (limítrofe). (b) Atingida: ≥2 explicadores brasileiros de trade/profissionais sobre a IN 479 com data ≥27/11 — informativo da Fukuma Advogados (27/11) e FTH News (02/12, 'Anvisa autoriza três novos ingredientes para suplementos alimentares', com ressalvas sobre dose de nitrato e evidência do L-treonato); a matéria em inglês da ChemLinked não foi contada. (c) Mantida: X PT Muwiz/feno-grego/L-treonato/silício quelato 32 posts na janela (<100).",
+      "notes": "resultado +7=PARTIAL; ver reviews/NT-2026-11-29-02_plus7_2026-12-06.json (vencimento programado 2026-12-06, pontuada em 2026-12-06)",
+      "recommended_action": "Usar as ressalvas da FTH News sobre a IN 479 (nitrato 15–151 mg vs ~384–521 mg nos estudos; sem alegação de cognição/sono para o L-treonato) no FAQ de suplementos; vigiar o DOU para recolhimentos por especificação."
+     }
+    }
+   ],
    "mentions": [],
    "embedded_observation_log": [],
    "schedule": {
@@ -39341,22 +40411,32 @@
      "plus_14": "2026-12-13",
      "plus_30": "2026-12-29"
     },
-    "next_review_date": "2026-12-06",
+    "next_review_date": "2026-12-13",
     "prediction_status": "frozen",
+    "last_review_date": "2026-12-06",
+    "last_result": "PARTIAL",
+    "results": {
+     "plus_7": {
+      "result": "PARTIAL",
+      "scheduled_due_date": "2026-12-06",
+      "review_date": "2026-12-06",
+      "late": false
+     }
+    },
     "cohort_id": "cohort_011"
    },
    "cohort_id": "cohort_011",
-   "latest_result": null,
-   "latest_review_date": null,
-   "status": "ANALYZING",
+   "latest_result": "PARTIAL",
+   "latest_review_date": "2026-12-06",
+   "status": "PARTIAL",
    "timeline": [
     {
      "horizon": "plus_7",
      "due": "2026-12-06",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "PARTIAL",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-29-02_plus7_2026-12-06"
     },
     {
      "horizon": "plus_14",
@@ -39375,7 +40455,7 @@
      "review_id": null
     }
    ],
-   "next_checkpoint": "2026-12-06"
+   "next_checkpoint": "2026-12-13"
   },
   {
    "id": "NT-2026-11-29-03",
@@ -39501,8 +40581,102 @@
     "translated_at": "2026-11-29T13:30:00-03:00",
     "source_file": "trends/NT-2026-11-29-03.json"
    },
-   "reviews": [],
-   "observations": [],
+   "reviews": [
+    {
+     "review_id": "NT-2026-11-29-03_plus7_2026-12-06",
+     "trend_id": "NT-2026-11-29-03",
+     "cohort_id": "cohort_011",
+     "review_horizon": "plus_7",
+     "scheduled_due_date": "2026-12-06",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-29..2026-12-06 (X: 2026-11-29T13:00Z..2026-12-06T12:50Z)",
+     "result": "INCONCLUSIVE",
+     "previous_result": null,
+     "frozen_predicted_trajectory": "By +30 (2026-12-29): (a) ≥1 Brazilian mainstream outlet (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Exame, Metrópoles, Terra) publishes a piece on creatine for women, perimenopause or menopause dated 2026-11-30 or later; (b) the Nutrients perimenopause RCT is covered in Portuguese (press, professional or scientific site) by 2026-12-29; (c) the PT X count (query above) stays below 50 posts/7d at each checkpoint. All three = HIT; two = PARTIAL; (c) alone or none = MISS.",
+     "prediction_confidence": "50%",
+     "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+     "prediction_freeze_date": "2026-11-29",
+     "evidence_summary": "(a) Not yet: no mainstream-outlet piece (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Exame, Metrópoles, Terra) on creatine for women, perimenopause or menopause dated ≥30/11 was found; PT coverage in the window came from smaller lifestyle sites (Afina Menina 03/12; Ousados Moda 04/12). (b) Not yet: those PT pieces describe the companion paper from the same UNC trial (51 perimenopausal women; cognition/sleep outcomes, European Journal of Applied Physiology per Afina Menina), not the Nutrients body-composition/strength RCT (DOI 10.3390/nu18233923); no PT coverage of the Nutrients paper was found. Internationally, New Scientist covered the trial on 02/12. (c) Holds: PT X creatina × mulher/mulheres/feminina/menopausa 9 posts in the window (<50).",
+     "rationale": "Only the low-social clause holds; the mainstream piece and PT coverage of the Nutrients RCT are due by +30 and nothing contradicts them yet → INCONCLUSIVE.",
+     "sources_checked": [
+      "https://afinamenina.com.br/2026/12/03/creatina-na-menopausa-o-que-estudos-mostram-sobre-cognicao/",
+      "https://www.ousadosmoda.com/2026/12/creatina-na-menopausa-ajuda-cerebro.html",
+      "https://www.newscientist.com/article/2602149-why-women-over-the-age-of-40-should-consider-taking-creatine/",
+      "https://europepmc.org/article/MED/42926218"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_creatine_x_women_7d": 9,
+      "daily": [
+       1,
+       0,
+       0,
+       3,
+       1,
+       2,
+       1,
+       1
+      ],
+      "query": "creatina (mulher OR mulheres OR feminina OR menopausa) lang:pt",
+      "source": "live x get_posts_counts_recent 2026-12-06 ~09:50 SP; window 2026-11-29T13:00Z–2026-12-06T12:50Z (~7 days, UTC day buckets, first and last partial), lang:pt -is:retweet; X reads free (955→950/1000 left)"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-06). Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-30..12-04, live X counts.",
+     "_source_file": "reviews/NT-2026-11-29-03_plus7_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-29..2026-12-06 (X: 2026-11-29T13:00Z..2026-12-06T12:50Z)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-29): (a) ≥1 veículo brasileiro de grande circulação (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Exame, Metrópoles, Terra) publica matéria sobre creatina para mulheres, perimenopausa ou menopausa com data a partir de 2026-11-30; (b) o ensaio da Nutrients na perimenopausa é noticiado em português (imprensa, site profissional ou científico) até 2026-12-29; (c) a contagem no X PT (consulta acima) fica abaixo de 50 posts/7d em cada checkpoint. As três = HIT; duas = PARTIAL; só (c) ou nenhuma = MISS.",
+      "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+      "evidence_summary": "(a) Ainda não: não foi encontrada matéria de veículo mainstream (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Exame, Metrópoles, Terra) sobre creatina para mulheres, perimenopausa ou menopausa com data ≥30/11; a cobertura em PT na janela veio de sites menores de estilo de vida (Afina Menina 03/12; Ousados Moda 04/12). (b) Ainda não: essas matérias em PT descrevem o artigo-irmão do mesmo ensaio da UNC (51 mulheres na perimenopausa; desfechos de cognição/sono, European Journal of Applied Physiology segundo a Afina Menina), e não o RCT de composição corporal/força da Nutrients (DOI 10.3390/nu18233923); não foi encontrada cobertura em PT do artigo da Nutrients. No exterior, a New Scientist cobriu o ensaio em 02/12. (c) Mantida: X PT creatina × mulher/mulheres/feminina/menopausa 9 posts na janela (<50).",
+      "rationale": "Só a cláusula de baixo volume social se mantém; a matéria mainstream e a cobertura em PT do RCT da Nutrients vencem no +30 e nada as contraria ainda → INCONCLUSIVE.",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-06). Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-30 a 12-04, contagens ao vivo no X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
+    }
+   ],
+   "observations": [
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-29-03",
+     "cohort_id": "cohort_011",
+     "observation_type": "plus7_review_probe",
+     "stage_now": "Migration Candidate",
+     "evidence_notes": "(a) Not yet: no mainstream-outlet piece (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Exame, Metrópoles, Terra) on creatine for women, perimenopause or menopause dated ≥30/11 was found; PT coverage in the window came from smaller lifestyle sites (Afina Menina 03/12; Ousados Moda 04/12). (b) Not yet: those PT pieces describe the companion paper from the same UNC trial (51 perimenopausal women; cognition/sleep outcomes, European Journal of Applied Physiology per Afina Menina), not the Nutrients body-composition/strength RCT (DOI 10.3390/nu18233923); no PT coverage of the Nutrients paper was found. Internationally, New Scientist covered the trial on 02/12. (c) Holds: PT X creatina × mulher/mulheres/feminina/menopausa 9 posts in the window (<50).",
+     "sources_found": [
+      "https://afinamenina.com.br/2026/12/03/creatina-na-menopausa-o-que-estudos-mostram-sobre-cognicao/",
+      "https://www.ousadosmoda.com/2026/12/creatina-na-menopausa-ajuda-cerebro.html",
+      "https://www.newscientist.com/article/2602149-why-women-over-the-age-of-40-should-consider-taking-creatine/",
+      "https://europepmc.org/article/MED/42926218"
+     ],
+     "notes": "plus7 result=INCONCLUSIVE; see reviews/NT-2026-11-29-03_plus7_2026-12-06.json (scheduled due 2026-12-06, scored 2026-12-06)",
+     "recommended_action": "Draft the 'creatina para mulher' card (training does the strength work; creatine adds muscle size, not strength, in the 6-week trial); watch tier-1 outlets.",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_creatine_x_women_7d": 9,
+      "daily": [
+       1,
+       0,
+       0,
+       3,
+       1,
+       2,
+       1,
+       1
+      ],
+      "query": "creatina (mulher OR mulheres OR feminina OR menopausa) lang:pt",
+      "source": "live x get_posts_counts_recent 2026-12-06 ~09:50 SP; window 2026-11-29T13:00Z–2026-12-06T12:50Z (~7 days, UTC day buckets, first and last partial), lang:pt -is:retweet; X reads free (955→950/1000 left)"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 11,
+     "_pt": {
+      "evidence_notes": "(a) Ainda não: não foi encontrada matéria de veículo mainstream (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Exame, Metrópoles, Terra) sobre creatina para mulheres, perimenopausa ou menopausa com data ≥30/11; a cobertura em PT na janela veio de sites menores de estilo de vida (Afina Menina 03/12; Ousados Moda 04/12). (b) Ainda não: essas matérias em PT descrevem o artigo-irmão do mesmo ensaio da UNC (51 mulheres na perimenopausa; desfechos de cognição/sono, European Journal of Applied Physiology segundo a Afina Menina), e não o RCT de composição corporal/força da Nutrients (DOI 10.3390/nu18233923); não foi encontrada cobertura em PT do artigo da Nutrients. No exterior, a New Scientist cobriu o ensaio em 02/12. (c) Mantida: X PT creatina × mulher/mulheres/feminina/menopausa 9 posts na janela (<50).",
+      "notes": "resultado +7=INCONCLUSIVE; ver reviews/NT-2026-11-29-03_plus7_2026-12-06.json (vencimento programado 2026-12-06, pontuada em 2026-12-06)",
+      "recommended_action": "Rascunhar o card 'creatina para mulher' (quem dá a força é o treino; no ensaio de 6 semanas a creatina somou tamanho muscular, não força); vigiar veículos tier-1."
+     }
+    }
+   ],
    "mentions": [],
    "embedded_observation_log": [],
    "schedule": {
@@ -39515,22 +40689,32 @@
      "plus_14": "2026-12-13",
      "plus_30": "2026-12-29"
     },
-    "next_review_date": "2026-12-06",
+    "next_review_date": "2026-12-13",
     "prediction_status": "frozen",
+    "last_review_date": "2026-12-06",
+    "last_result": "INCONCLUSIVE",
+    "results": {
+     "plus_7": {
+      "result": "INCONCLUSIVE",
+      "scheduled_due_date": "2026-12-06",
+      "review_date": "2026-12-06",
+      "late": false
+     }
+    },
     "cohort_id": "cohort_011"
    },
    "cohort_id": "cohort_011",
-   "latest_result": null,
-   "latest_review_date": null,
+   "latest_result": "INCONCLUSIVE",
+   "latest_review_date": "2026-12-06",
    "status": "ANALYZING",
    "timeline": [
     {
      "horizon": "plus_7",
      "due": "2026-12-06",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "INCONCLUSIVE",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-29-03_plus7_2026-12-06"
     },
     {
      "horizon": "plus_14",
@@ -39549,7 +40733,7 @@
      "review_id": null
     }
    ],
-   "next_checkpoint": "2026-12-06"
+   "next_checkpoint": "2026-12-13"
   },
   {
    "id": "NT-2026-11-29-04",
@@ -39675,8 +40859,128 @@
     "translated_at": "2026-11-29T13:30:00-03:00",
     "source_file": "trends/NT-2026-11-29-04.json"
    },
-   "reviews": [],
-   "observations": [],
+   "reviews": [
+    {
+     "review_id": "NT-2026-11-29-04_plus7_2026-12-06",
+     "trend_id": "NT-2026-11-29-04",
+     "cohort_id": "cohort_011",
+     "review_horizon": "plus_7",
+     "scheduled_due_date": "2026-12-06",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-29..2026-12-06 (X: 2026-11-29T13:00Z..2026-12-06T12:50Z)",
+     "result": "INCONCLUSIVE",
+     "previous_result": null,
+     "frozen_predicted_trajectory": "By +30 (2026-12-29): (a) ≥2 further Brazilian tier-1 pieces (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Metrópoles, BBC News Brasil) on weight regain after stopping GLP-1 pens or on self-escalated/extra doses, dated 2026-11-30 or later; (b) the combined PT X count (rebound + dose queries above) is ≥20 posts/7d at ≥2 of the 3 checkpoints; (c) ≥1 public communication from SBEM, ABESO, ABRAN, CFM, CFN or a CRN on stopping/maintenance or on dose self-adjustment dated 2026-11-30 or later. All three = HIT; two = PARTIAL; one or none = MISS.",
+     "prediction_confidence": "55%",
+     "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+     "prediction_freeze_date": "2026-11-29",
+     "evidence_summary": "(a) 0 of ≥2 so far: no tier-1 piece (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Metrópoles, BBC News Brasil) dated ≥30/11 on regain after stopping GLP-1 pens or on self-escalated/extra doses was found; the 'overdose' coverage predates the window (O Globo 24/11, Veja Saúde 25/11, g1 28/11), and Band (02/12, 'É possível ter overdose de caneta emagrecedora?') is not a listed outlet. (b) Fails at +7: combined PT X 10 posts (rebound 7 + dose 3) in the window (<20); the clause now needs ≥20/7d at both +14 and +30. (c) No SBEM, ABESO, ABRAN, CFM, CFN or CRN communication on stopping/maintenance or dose self-adjustment dated ≥30/11 was found (the SBEM/SBD/ABESO joint alert found is from July 2026).",
+     "rationale": "No clause met yet and (b) already missed one of its three checkpoints; (a) and (c) remain open to +30 → INCONCLUSIVE (MISS risk rising: social volume collapsed after the 23–28/11 viral posts).",
+     "sources_checked": [
+      "https://g1.globo.com/saude/noticia/2026/11/28/overdose-de-mounjaro-por-que-aumentar-a-aplicacao-nao-acelera-o-emagrecimento-e-pode-trazer-riscos.ghtml",
+      "https://saude.abril.com.br/medicina/overdose-de-mounjaro-o-que-aconteceu-com-richard-rasmussen/",
+      "https://www.band.com.br/saude/e-possivel-ter-overdose-de-caneta-emagrecedora-entenda-os-riscos",
+      "https://www.endocrino.org.br/noticias/alerta-conjunto-sbem-sbd-e-abeso-a-populacao-e-aos-medicos-brasileiros/"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_rebound_plus_dose_7d": 10,
+      "pt_rebound_7d": 7,
+      "pt_dose_7d": 3,
+      "daily_rebound": [
+       0,
+       0,
+       1,
+       1,
+       3,
+       2,
+       0,
+       0
+      ],
+      "daily_dose": [
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "query_rebound": "(parei OR parar OR parou OR parando) (mounjaro OR ozempic OR caneta OR tirzepatida OR semaglutida) (engordei OR engordou OR reganho OR rebote OR \"voltei a engordar\" OR \"peso de volta\" OR recuperei) lang:pt",
+      "query_dose": "(mounjaro OR caneta OR canetas OR tirzepatida) (overdose OR \"aumentar a dose\" OR \"dobrar a dose\" OR \"dose maior\") lang:pt",
+      "source": "live x get_posts_counts_recent 2026-12-06 ~09:50 SP; window 2026-11-29T13:00Z–2026-12-06T12:50Z (~7 days, UTC day buckets, first and last partial), lang:pt -is:retweet; X reads free (955→950/1000 left)"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-06). Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-30..12-04, live X counts.",
+     "_source_file": "reviews/NT-2026-11-29-04_plus7_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-29..2026-12-06 (X: 2026-11-29T13:00Z..2026-12-06T12:50Z)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-29): (a) ≥2 novas matérias de veículos brasileiros de primeira linha (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Metrópoles, BBC News Brasil) sobre reganho de peso ao parar canetas GLP-1 ou sobre doses extras/aumentadas por conta própria, com data a partir de 2026-11-30; (b) a contagem somada no X PT (consultas de reganho + dose acima) é ≥20 posts/7d em pelo menos 2 dos 3 checkpoints; (c) ≥1 comunicação pública da SBEM, ABESO, ABRAN, CFM, CFN ou de um CRN sobre parar/manutenção ou sobre ajuste de dose por conta própria, com data a partir de 2026-11-30. As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+      "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+      "evidence_summary": "(a) 0 de ≥2 até agora: não foi encontrada matéria tier-1 (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Metrópoles, BBC News Brasil) com data ≥30/11 sobre reganho de peso após parar canetas GLP-1 ou sobre doses extras/aumentadas por conta própria; a cobertura da 'overdose' é anterior à janela (O Globo 24/11, Veja Saúde 25/11, g1 28/11), e a Band (02/12, 'É possível ter overdose de caneta emagrecedora?') não está na lista de veículos. (b) Falha no +7: X PT combinado de 10 posts (rebote 7 + dose 3) na janela (<20); a cláusula agora precisa de ≥20/7d no +14 e no +30. (c) Não foi encontrada comunicação de SBEM, ABESO, ABRAN, CFM, CFN ou CRN sobre interrupção/manutenção ou autoajuste de dose com data ≥30/11 (o alerta conjunto SBEM/SBD/ABESO encontrado é de julho de 2026).",
+      "rationale": "Nenhuma cláusula atingida ainda e (b) já perdeu um de seus três checkpoints; (a) e (c) seguem abertas até o +30 → INCONCLUSIVE (risco de MISS crescendo: o volume social desabou depois dos posts virais de 23–28/11).",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-06). Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-30 a 12-04, contagens ao vivo no X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
+    }
+   ],
+   "observations": [
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-29-04",
+     "cohort_id": "cohort_011",
+     "observation_type": "plus7_review_probe",
+     "stage_now": "Brazil Growing",
+     "evidence_notes": "(a) 0 of ≥2 so far: no tier-1 piece (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Metrópoles, BBC News Brasil) dated ≥30/11 on regain after stopping GLP-1 pens or on self-escalated/extra doses was found; the 'overdose' coverage predates the window (O Globo 24/11, Veja Saúde 25/11, g1 28/11), and Band (02/12, 'É possível ter overdose de caneta emagrecedora?') is not a listed outlet. (b) Fails at +7: combined PT X 10 posts (rebound 7 + dose 3) in the window (<20); the clause now needs ≥20/7d at both +14 and +30. (c) No SBEM, ABESO, ABRAN, CFM, CFN or CRN communication on stopping/maintenance or dose self-adjustment dated ≥30/11 was found (the SBEM/SBD/ABESO joint alert found is from July 2026).",
+     "sources_found": [
+      "https://g1.globo.com/saude/noticia/2026/11/28/overdose-de-mounjaro-por-que-aumentar-a-aplicacao-nao-acelera-o-emagrecimento-e-pode-trazer-riscos.ghtml",
+      "https://saude.abril.com.br/medicina/overdose-de-mounjaro-o-que-aconteceu-com-richard-rasmussen/",
+      "https://www.band.com.br/saude/e-possivel-ter-overdose-de-caneta-emagrecedora-entenda-os-riscos",
+      "https://www.endocrino.org.br/noticias/alerta-conjunto-sbem-sbd-e-abeso-a-populacao-e-aos-medicos-brasileiros/"
+     ],
+     "notes": "plus7 result=INCONCLUSIVE; see reviews/NT-2026-11-29-04_plus7_2026-12-06.json (scheduled due 2026-12-06, scored 2026-12-06)",
+     "recommended_action": "Keep the 'parei a caneta, e agora?' maintenance card; dose questions → refer to the prescriber.",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_rebound_plus_dose_7d": 10,
+      "pt_rebound_7d": 7,
+      "pt_dose_7d": 3,
+      "daily_rebound": [
+       0,
+       0,
+       1,
+       1,
+       3,
+       2,
+       0,
+       0
+      ],
+      "daily_dose": [
+       0,
+       0,
+       2,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "query_rebound": "(parei OR parar OR parou OR parando) (mounjaro OR ozempic OR caneta OR tirzepatida OR semaglutida) (engordei OR engordou OR reganho OR rebote OR \"voltei a engordar\" OR \"peso de volta\" OR recuperei) lang:pt",
+      "query_dose": "(mounjaro OR caneta OR canetas OR tirzepatida) (overdose OR \"aumentar a dose\" OR \"dobrar a dose\" OR \"dose maior\") lang:pt",
+      "source": "live x get_posts_counts_recent 2026-12-06 ~09:50 SP; window 2026-11-29T13:00Z–2026-12-06T12:50Z (~7 days, UTC day buckets, first and last partial), lang:pt -is:retweet; X reads free (955→950/1000 left)"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 12,
+     "_pt": {
+      "evidence_notes": "(a) 0 de ≥2 até agora: não foi encontrada matéria tier-1 (G1, Folha, Estadão, O Globo, UOL, CNN Brasil, Veja, Metrópoles, BBC News Brasil) com data ≥30/11 sobre reganho de peso após parar canetas GLP-1 ou sobre doses extras/aumentadas por conta própria; a cobertura da 'overdose' é anterior à janela (O Globo 24/11, Veja Saúde 25/11, g1 28/11), e a Band (02/12, 'É possível ter overdose de caneta emagrecedora?') não está na lista de veículos. (b) Falha no +7: X PT combinado de 10 posts (rebote 7 + dose 3) na janela (<20); a cláusula agora precisa de ≥20/7d no +14 e no +30. (c) Não foi encontrada comunicação de SBEM, ABESO, ABRAN, CFM, CFN ou CRN sobre interrupção/manutenção ou autoajuste de dose com data ≥30/11 (o alerta conjunto SBEM/SBD/ABESO encontrado é de julho de 2026).",
+      "notes": "resultado +7=INCONCLUSIVE; ver reviews/NT-2026-11-29-04_plus7_2026-12-06.json (vencimento programado 2026-12-06, pontuada em 2026-12-06)",
+      "recommended_action": "Manter o card de manutenção 'parei a caneta, e agora?'; dúvidas de dose → encaminhar a quem prescreveu."
+     }
+    }
+   ],
    "mentions": [],
    "embedded_observation_log": [],
    "schedule": {
@@ -39689,22 +40993,32 @@
      "plus_14": "2026-12-13",
      "plus_30": "2026-12-29"
     },
-    "next_review_date": "2026-12-06",
+    "next_review_date": "2026-12-13",
     "prediction_status": "frozen",
+    "last_review_date": "2026-12-06",
+    "last_result": "INCONCLUSIVE",
+    "results": {
+     "plus_7": {
+      "result": "INCONCLUSIVE",
+      "scheduled_due_date": "2026-12-06",
+      "review_date": "2026-12-06",
+      "late": false
+     }
+    },
     "cohort_id": "cohort_011"
    },
    "cohort_id": "cohort_011",
-   "latest_result": null,
-   "latest_review_date": null,
+   "latest_result": "INCONCLUSIVE",
+   "latest_review_date": "2026-12-06",
    "status": "ANALYZING",
    "timeline": [
     {
      "horizon": "plus_7",
      "due": "2026-12-06",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "INCONCLUSIVE",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-29-04_plus7_2026-12-06"
     },
     {
      "horizon": "plus_14",
@@ -39723,7 +41037,7 @@
      "review_id": null
     }
    ],
-   "next_checkpoint": "2026-12-06"
+   "next_checkpoint": "2026-12-13"
   },
   {
    "id": "NT-2026-11-29-05",
@@ -39843,8 +41157,100 @@
     "translated_at": "2026-11-29T13:30:00-03:00",
     "source_file": "trends/NT-2026-11-29-05.json"
    },
-   "reviews": [],
-   "observations": [],
+   "reviews": [
+    {
+     "review_id": "NT-2026-11-29-05_plus7_2026-12-06",
+     "trend_id": "NT-2026-11-29-05",
+     "cohort_id": "cohort_011",
+     "review_horizon": "plus_7",
+     "scheduled_due_date": "2026-12-06",
+     "review_date": "2026-12-06",
+     "timezone": "America/Sao_Paulo",
+     "evidence_window": "2026-11-29..2026-12-06 (X: 2026-11-29T13:00Z..2026-12-06T12:50Z)",
+     "result": "HIT",
+     "previous_result": null,
+     "frozen_predicted_trajectory": "By +30 (2026-12-29): (a) Anvisa opens a public consultation (published in the DOU) on sweeteners in mixed alcoholic beverages; (b) ≥2 Brazilian outlets (trade or general press) report the consultation or the proposal, dated 2026-11-30 or later; (c) the PT X count (query above) stays below 50 posts/7d at each checkpoint. All three = HIT; two = PARTIAL; (c) alone or none = MISS.",
+     "prediction_confidence": "40%",
+     "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+     "prediction_freeze_date": "2026-11-29",
+     "evidence_summary": "(a) Met: Anvisa Consulta Pública nº 1.440 (signed 30/11, published in the DOU on 04/12/2026) proposes amending IN 211/2023 to allow acesulfame-K (INS 950), sucralose (INS 955) and steviol glycosides (INS 960a–d) in mixed alcoholic beverages (categories 16.1.2.1 and 16.1.2.2); contributions 11/12/2026–08/02/2027 (AnvisaLegis). (b) Met (borderline on outlet type): Fukuma Advogados informativo 81/26 (04/12) on the sweeteners-in-mixed-drinks consultation, and Atlas Público (04/12), a news report on CP 1.440 framed as an additives-list update without naming the sweeteners; no general-press piece was found. (c) Holds: PT X sweeteners × Anvisa/bebida alcoólica/drinks/ice 0 posts in the window (<50).",
+     "rationale": "All three clauses met at +7 → HIT (the consultation opened within a week of the freeze; (b) rests on a regulatory-consultancy bulletin plus a DOU news site; (c) is re-checked at +14 and +30).",
+     "sources_checked": [
+      "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9373&cod_modulo=630&link=S&numeroAto=00001440&orgao=ANVISA%2FMS&seqAto=222&tipo=CPB&valorAno=2026",
+      "https://www.fukumaadvogados.com.br/informativos/anvisa-propoe-uso-de-edulcorantes-em-bebidas-alcoolicas-por-mistura/",
+      "https://atlaspublico.com.br/noticias/anvisa-abre-consulta-publica-sobre-atualizacao-das-listas-107810"
+     ],
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_sweeteners_x_alcohol_anvisa_7d": 0,
+      "daily": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "query": "(edulcorante OR edulcorantes OR adoçante OR sucralose OR acessulfame) (Anvisa OR \"bebida alcoólica\" OR drinks OR ice) lang:pt",
+      "source": "live x get_posts_counts_recent 2026-12-06 ~09:50 SP; window 2026-11-29T13:00Z–2026-12-06T12:50Z (~7 days, UTC day buckets, first and last partial), lang:pt -is:retweet; X reads free (955→950/1000 left)"
+     },
+     "run_note": "Scored by the Sunday Prediction Reviews routine on 2026-12-06 (scheduled due 2026-12-06). Frozen prediction copied verbatim from trends/; never edited. Evidence: web/Anvisa/DOU checks 2026-12-06, radar sweeps 2026-11-30..12-04, live X counts.",
+     "_source_file": "reviews/NT-2026-11-29-05_plus7_2026-12-06.json",
+     "_pt": {
+      "evidence_window": "2026-11-29..2026-12-06 (X: 2026-11-29T13:00Z..2026-12-06T12:50Z)",
+      "frozen_predicted_trajectory": "Até +30 (2026-12-29): (a) a Anvisa abre consulta pública (publicada no DOU) sobre edulcorantes em bebidas alcoólicas mistas; (b) ≥2 veículos brasileiros (do setor ou da imprensa geral) noticiam a consulta ou a proposta com data a partir de 2026-11-30; (c) a contagem no X PT (consulta acima) fica abaixo de 50 posts/7d em cada checkpoint. As três = HIT; duas = PARTIAL; só (c) ou nenhuma = MISS.",
+      "prediction_timeframe": "+7 2026-12-06 · +14 2026-12-13 · +30 2026-12-29",
+      "evidence_summary": "(a) Atingida: a Consulta Pública nº 1.440 da Anvisa (assinada em 30/11, publicada no DOU em 04/12/2026) propõe alterar a IN 211/2023 para permitir acessulfame-K (INS 950), sucralose (INS 955) e glicosídeos de esteviol (INS 960a–d) em bebidas alcoólicas por mistura (categorias 16.1.2.1 e 16.1.2.2); contribuições de 11/12/2026 a 08/02/2027 (AnvisaLegis). (b) Atingida (limítrofe quanto ao tipo de veículo): informativo 81/26 da Fukuma Advogados (04/12) sobre a consulta de edulcorantes em bebidas por mistura, e Atlas Público (04/12), notícia sobre a CP 1.440 apresentada como atualização da lista de aditivos, sem citar os edulcorantes; não foi encontrada matéria da imprensa geral. (c) Mantida: X PT edulcorantes × Anvisa/bebida alcoólica/drinks/ice 0 posts na janela (<50).",
+      "rationale": "As três cláusulas atingidas no +7 → HIT (a consulta abriu menos de uma semana após o congelamento; (b) se apoia num boletim de consultoria regulatória mais um site de notícias do DOU; (c) será reconferida no +14 e no +30).",
+      "run_note": "Pontuada pela rotina de revisões de domingo em 2026-12-06 (vencimento programado 2026-12-06). Previsão congelada copiada literalmente de trends/; nunca editada. Evidência: checagens web/Anvisa/DOU em 2026-12-06, varreduras do radar de 2026-11-30 a 12-04, contagens ao vivo no X."
+     },
+     "_translated_at": "2026-12-06T10:40:00-03:00"
+    }
+   ],
+   "observations": [
+    {
+     "observation_date": "2026-12-06",
+     "trend_id": "NT-2026-11-29-05",
+     "cohort_id": "cohort_011",
+     "observation_type": "plus7_review_probe",
+     "stage_now": "Brazil Emerging",
+     "evidence_notes": "(a) Met: Anvisa Consulta Pública nº 1.440 (signed 30/11, published in the DOU on 04/12/2026) proposes amending IN 211/2023 to allow acesulfame-K (INS 950), sucralose (INS 955) and steviol glycosides (INS 960a–d) in mixed alcoholic beverages (categories 16.1.2.1 and 16.1.2.2); contributions 11/12/2026–08/02/2027 (AnvisaLegis). (b) Met (borderline on outlet type): Fukuma Advogados informativo 81/26 (04/12) on the sweeteners-in-mixed-drinks consultation, and Atlas Público (04/12), a news report on CP 1.440 framed as an additives-list update without naming the sweeteners; no general-press piece was found. (c) Holds: PT X sweeteners × Anvisa/bebida alcoólica/drinks/ice 0 posts in the window (<50).",
+     "sources_found": [
+      "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=9373&cod_modulo=630&link=S&numeroAto=00001440&orgao=ANVISA%2FMS&seqAto=222&tipo=CPB&valorAno=2026",
+      "https://www.fukumaadvogados.com.br/informativos/anvisa-propoe-uso-de-edulcorantes-em-bebidas-alcoolicas-por-mistura/",
+      "https://atlaspublico.com.br/noticias/anvisa-abre-consulta-publica-sobre-atualizacao-das-listas-107810"
+     ],
+     "notes": "plus7 result=HIT; see reviews/NT-2026-11-29-05_plus7_2026-12-06.json (scheduled due 2026-12-06, scored 2026-12-06)",
+     "recommended_action": "Add 'drink zero açúcar com adoçante: o que a CP 1.440 propõe' to the seasonal FAQ (no health/weight claims; sweetener amount on the label).",
+     "Radar_version": "Radar v0.1",
+     "Score_version": "NutriTrend Score v0.1",
+     "x_counts": {
+      "pt_sweeteners_x_alcohol_anvisa_7d": 0,
+      "daily": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "query": "(edulcorante OR edulcorantes OR adoçante OR sucralose OR acessulfame) (Anvisa OR \"bebida alcoólica\" OR drinks OR ice) lang:pt",
+      "source": "live x get_posts_counts_recent 2026-12-06 ~09:50 SP; window 2026-11-29T13:00Z–2026-12-06T12:50Z (~7 days, UTC day buckets, first and last partial), lang:pt -is:retweet; X reads free (955→950/1000 left)"
+     },
+     "_source_file": "observations/2026-12-06.jsonl",
+     "_line": 13,
+     "_pt": {
+      "evidence_notes": "(a) Atingida: a Consulta Pública nº 1.440 da Anvisa (assinada em 30/11, publicada no DOU em 04/12/2026) propõe alterar a IN 211/2023 para permitir acessulfame-K (INS 950), sucralose (INS 955) e glicosídeos de esteviol (INS 960a–d) em bebidas alcoólicas por mistura (categorias 16.1.2.1 e 16.1.2.2); contribuições de 11/12/2026 a 08/02/2027 (AnvisaLegis). (b) Atingida (limítrofe quanto ao tipo de veículo): informativo 81/26 da Fukuma Advogados (04/12) sobre a consulta de edulcorantes em bebidas por mistura, e Atlas Público (04/12), notícia sobre a CP 1.440 apresentada como atualização da lista de aditivos, sem citar os edulcorantes; não foi encontrada matéria da imprensa geral. (c) Mantida: X PT edulcorantes × Anvisa/bebida alcoólica/drinks/ice 0 posts na janela (<50).",
+      "notes": "resultado +7=HIT; ver reviews/NT-2026-11-29-05_plus7_2026-12-06.json (vencimento programado 2026-12-06, pontuada em 2026-12-06)",
+      "recommended_action": "Incluir no FAQ sazonal 'drink zero açúcar com adoçante: o que a CP 1.440 propõe' (sem alegações de saúde/peso; quantidade de edulcorante no rótulo)."
+     }
+    }
+   ],
    "mentions": [],
    "embedded_observation_log": [],
    "schedule": {
@@ -39857,22 +41263,32 @@
      "plus_14": "2026-12-13",
      "plus_30": "2026-12-29"
     },
-    "next_review_date": "2026-12-06",
+    "next_review_date": "2026-12-13",
     "prediction_status": "frozen",
+    "last_review_date": "2026-12-06",
+    "last_result": "HIT",
+    "results": {
+     "plus_7": {
+      "result": "HIT",
+      "scheduled_due_date": "2026-12-06",
+      "review_date": "2026-12-06",
+      "late": false
+     }
+    },
     "cohort_id": "cohort_011"
    },
    "cohort_id": "cohort_011",
-   "latest_result": null,
-   "latest_review_date": null,
-   "status": "ANALYZING",
+   "latest_result": "HIT",
+   "latest_review_date": "2026-12-06",
+   "status": "HIT",
    "timeline": [
     {
      "horizon": "plus_7",
      "due": "2026-12-06",
-     "state": "pending",
-     "result": null,
-     "review_date": null,
-     "review_id": null
+     "state": "scored",
+     "result": "HIT",
+     "review_date": "2026-12-06",
+     "review_id": "NT-2026-11-29-05_plus7_2026-12-06"
     },
     {
      "horizon": "plus_14",
@@ -39891,7 +41307,7 @@
      "review_id": null
     }
    ],
-   "next_checkpoint": "2026-12-06"
+   "next_checkpoint": "2026-12-13"
   }
  ],
  "general_observations": [
@@ -40065,8 +41481,8 @@
  ],
  "counts": {
   "trends": 103,
-  "reviews": 272,
-  "observations": 327
+  "reviews": 285,
+  "observations": 340
  },
  "warnings": [],
  "translations": {
