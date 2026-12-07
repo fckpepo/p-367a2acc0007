@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T09:59:47-03:00",
+ "generated_at": "2026-12-07T08:59:23-03:00",
  "generated_tz": "America/Sao_Paulo",
- "build_date": "2026-12-06",
+ "build_date": "2026-12-07",
  "store": {
   "path": "/workspace/nutritrend"
  },
@@ -15,9 +15,9 @@
    "HIT": 29,
    "PARTIAL": 48,
    "MISS": 5,
-   "ANALYZING": 21
+   "ANALYZING": 28
   },
-  "total": 103,
+  "total": 110,
   "hit_rate": 0.8529,
   "hit_rate_hits": 29,
   "hit_rate_denominator": 34
@@ -501,6 +501,45 @@
     "NT-2026-11-29-03",
     "NT-2026-11-29-04",
     "NT-2026-11-29-05"
+   ],
+   "final": false
+  },
+  {
+   "cohort_id": "cohort_012",
+   "cohort_date": "2026-12-07",
+   "Radar_version": "Radar v0.1",
+   "Score_version": "NutriTrend Score v0.1",
+   "review_cadence_days": [
+    7,
+    14,
+    30
+   ],
+   "_source_file": "reviews/schedule_cohort_012.json",
+   "frozen_date": "2026-12-07",
+   "next_review_date": "2026-12-14",
+   "overdue": 0,
+   "reviews_count": 0,
+   "summary": {
+    "counts": {
+     "HIT": 0,
+     "PARTIAL": 0,
+     "MISS": 0,
+     "ANALYZING": 7
+    },
+    "total": 7,
+    "hit_rate": null,
+    "hit_rate_hits": 0,
+    "hit_rate_denominator": 0
+   },
+   "latest_checkpoint": null,
+   "trend_ids": [
+    "NT-2026-12-07-01",
+    "NT-2026-12-07-02",
+    "NT-2026-12-07-03",
+    "NT-2026-12-07-04",
+    "NT-2026-12-07-05",
+    "NT-2026-12-07-06",
+    "NT-2026-12-07-07"
    ],
    "final": false
   }
@@ -41308,6 +41347,1271 @@
     }
    ],
    "next_checkpoint": "2026-12-13"
+  },
+  {
+   "id": "NT-2026-12-07-01",
+   "frozen": {
+    "trend_id": "NT-2026-12-07-01",
+    "topic": "Brazil's first nationally manufactured semaglutide with an obesity label — Anvisa (news 07/12 06:19 SP; Resolução 4.779/2026 and RE 4.793/2026 per Anvisa, DOU not read directly) approves Ozivy (EMS) for weight control, developed by comparability with Wegovy, made in Brazil with Chinese API; new presentations Ozivy 1,7 and Ozivy 2,4 (g1 07/12); Ozivy had been DM2-only since June and used off-label for obesity. One week earlier (DOU 30/11, RE 4.705/2026) Anvisa approved Moduclick (Althaia), the first synthetic semaglutide with a weight indication (Poder360/Exame per sweep 12-07: pharmacies late Dec 2026–early 2027, 20–30% below Wegovy, price depends on CMED). Price and launch date of the obesity presentations: not disclosed in the sources read. Conitec left pens off its December agenda (Folha/g1 01/12); next analysis expected in 2027",
+    "canonical_topic_name": "National semaglutide now carries an obesity label: what changes (and what does not) for patients switching from Ozempic/Wegovy or from off-label DM2 pens, price/launch expectations, SUS timeline, and the nutritionist's intake checklist",
+    "source_market": "BR (Native)",
+    "origin_community": "Anvisa (news/DOU), g1, Fato em Dia, Folha; EMS, Althaia; Ministério da Saúde (celeridade request, end of October)",
+    "origin_type": "Regulatory approval (drug registration / new indication)",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (ozivy OR moduclick OR \"semaglutida nacional\" OR \"semaglutida da EMS\"), no RTs, UTC days 30/11*–07/12* (first bucket from 12:00Z, last partial to ~11:52Z); live read 2026-12-07 ~08:52 SP: 21;8;11;8;9;1;5;2 (65/7d; 30/11 bucket includes the Moduclick news). Sweep 12-07 query (ozivy OR \"semaglutida da EMS\" OR \"semaglutida nacional\") 30/11→07/12*: 1,2,7,7,7,2,5,2 — no acceleration yet on the Ozivy news",
+    "reach": "Medium in news (Anvisa, g1, regional outlets), low social so far",
+    "novelty": "Medium — continuation of the post-patent registration wave, but the first DM2-only national semaglutide to gain an obesity indication",
+    "persistence_estimate": "Medium-High — launch, CMED price and the SUS/Conitec process keep it in the news into 2027",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Event-driven; next peaks expected at CMED price/launch",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "pharmacy access & price",
+     "public health (SUS)"
+    ],
+    "evidence_temperature": "Strong for the approval (Anvisa note); price/launch timing Unknown; Moduclick price range is a company/press estimate",
+    "misinformation_risk": "Medium — 'Ozivy é genérico do Wegovy e pode trocar sem médico', 'já está no SUS', 'nacional é mais fraco'",
+    "audience_question_signal": "Expected — Posso trocar o Ozempic/Wegovy pelo Ozivy? · Quanto vai custar? · Vai ter no SUS?",
+    "content_opportunity": "Medium-High",
+    "predicted_trajectory": "By +30 (2027-01-06): (a) a consumer price (CMED ceiling or company list price) for the Ozivy obesity presentations (1,7 and/or 2,4) is published by CMED/EMS or reported by ≥1 tier-1 Brazilian outlet (g1, Folha, Estadão, O Globo, UOL, CNN Brasil, Valor, Veja, Exame, Metrópoles), dated 2026-12-08 or later; (b) ≥1 tier-1 outlet reports Ozivy obesity presentations or Moduclick actually on sale in Brazilian pharmacies by 2027-01-06; (c) the PT X count (query above) reaches ≥70 posts in the 7-day window ending at any checkpoint. All three = HIT; two = PARTIAL; one or none = MISS. Checkpoints before +30 are INCONCLUSIVE unless all three are already met.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida",
+     "https://g1.globo.com/saude/noticia/2026/12/07/anvisa-aprova-versao-de-caneta-de-semaglutida-da-ozivy-contra-a-obesidade.ghtml",
+     "https://www.fatoemdia.com.br/noticia/anvisa-ozivy-ems-obesidade-glinovy-libbs/",
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso-1",
+     "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/comissao-do-sus-deixa-canetas-emagrecedoras-fora-da-pauta-de-dezembro-e-adia-promessa-eleitoral.shtml"
+    ],
+    "key_accounts": [
+     "@anvisa_oficial",
+     "@g1",
+     "@brasil247"
+    ],
+    "why_flagged": "Verified regulatory fact of 07/12 (sweep 12-07 item 1); with Moduclick (30/11) there are two national semaglutides with an obesity label in 7 days; launch/price fall inside the +30 window.",
+    "ProfileA_relevance": 35,
+    "ProfileB_relevance": 55,
+    "merged_from": [
+     "Sweep 12-07 item 1 (Ozivy obesity)",
+     "Sweep 11-30 item 1 / sweep 12-07 item 2 (Moduclick)",
+     "Sweep 12-01 item 1 (Conitec off the December agenda)"
+    ],
+    "scan_notes": "Prescription and dose are medical acts; the nutritionist's role is intake (protein, lean mass, GI tolerance) and referral. Existing CMED ceilings found (Reco do Remédio / Orbis, CMED Nov 2026 list) are for the DM2 Ozivy 1,34 mg/mL presentations (SP: R$ 664,02 for 1.5 mL, R$ 1.314,37 for 3 mL) — not for the obesity presentations. Related, not rewritten: NT-2026-11-16-06 (its clause (b) 'no DM2-only semaglutide gains an obesity indication by 2026-12-16' is contradicted by this approval — to be scored at its +30, not here), NT-2026-11-09-04 (cheaper national semaglutide / switching), NT-2026-11-02-04 (brand/indication confusion), NT-2026-09-28-05 (EMS/Ozivy price pressure), NT-2026-09-14-01.",
+    "first_detected_date": "2026-11-30",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-07-01",
+    "topic": "Primeira semaglutida fabricada no Brasil com indicação de obesidade — a Anvisa (notícia de 07/12, 06:19 SP; Resolução 4.779/2026 e RE 4.793/2026 segundo a Anvisa, DOU não lido diretamente) aprova o Ozivy (EMS) para controle de peso, desenvolvido por comparabilidade com o Wegovy, fabricado no Brasil com IFA da China; novas apresentações Ozivy 1,7 e Ozivy 2,4 (g1 07/12); o Ozivy era só para DM2 desde junho e usado off-label para obesidade. Uma semana antes (DOU 30/11, RE 4.705/2026) a Anvisa aprovou o Moduclick (Althaia), primeira semaglutida sintética com indicação de peso (Poder360/Exame, segundo a varredura de 12-07: farmácias entre fim de dez/2026 e início de 2027, 20–30% abaixo do Wegovy, preço depende da CMED). Preço e data de lançamento das apresentações para obesidade: não divulgados nas fontes lidas. A Conitec deixou as canetas fora da pauta de dezembro (Folha/g1 01/12); próxima análise prevista para 2027",
+    "canonical_topic_name": "Semaglutida nacional agora tem obesidade em bula: o que muda (e o que não muda) para quem troca de Ozempic/Wegovy ou de canetas DM2 usadas off-label, expectativa de preço/lançamento, prazo do SUS e o checklist de anamnese do nutricionista",
+    "source_market": "BR (nativo)",
+    "origin_community": "Anvisa (notícia/DOU), g1, Fato em Dia, Folha; EMS, Althaia; Ministério da Saúde (pedido de celeridade, fim de outubro)",
+    "origin_type": "Aprovação regulatória (registro de medicamento / nova indicação)",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (ozivy OR moduclick OR “semaglutida nacional” OR “semaglutida da EMS”), sem RTs, dias UTC 30/11*–07/12* (primeiro bucket a partir de 12:00Z, último parcial até ~11:52Z); leitura ao vivo em 2026-12-07 ~08:52 SP: 21;8;11;8;9;1;5;2 (65/7d; o bucket de 30/11 inclui a notícia do Moduclick). Consulta da varredura de 12-07 (ozivy OR “semaglutida da EMS” OR “semaglutida nacional”) 30/11→07/12*: 1,2,7,7,7,2,5,2 — ainda sem aceleração com a notícia do Ozivy",
+    "reach": "Médio no noticiário (Anvisa, g1, veículos regionais), baixo no social até agora",
+    "novelty": "Média — continuação da onda de registros pós-patente, mas a primeira semaglutida nacional só-DM2 a ganhar indicação de obesidade",
+    "persistence_estimate": "Média-alta — lançamento, preço CMED e o processo SUS/Conitec mantêm o tema no noticiário até 2027",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Puxado por eventos; próximos picos esperados no preço CMED/lançamento",
+    "primary_niches": [
+     "GLP-1 / clínica de obesidade",
+     "acesso e preço em farmácia",
+     "saúde pública (SUS)"
+    ],
+    "evidence_temperature": "Forte para a aprovação (nota da Anvisa); preço/data de lançamento desconhecidos; a faixa de preço do Moduclick é estimativa da empresa/imprensa",
+    "misinformation_risk": "Média — “Ozivy é genérico do Wegovy e dá para trocar sem médico”, “já está no SUS”, “a nacional é mais fraca”",
+    "audience_question_signal": "Esperado — Posso trocar o Ozempic/Wegovy pelo Ozivy? · Quanto vai custar? · Vai ter no SUS?",
+    "content_opportunity": "Média-alta",
+    "predicted_trajectory": "Até +30 (2027-01-06): (a) um preço ao consumidor (teto CMED ou preço de tabela da empresa) das apresentações do Ozivy para obesidade (1,7 e/ou 2,4) é publicado pela CMED/EMS ou noticiado por ≥1 veículo brasileiro de primeira linha (g1, Folha, Estadão, O Globo, UOL, CNN Brasil, Valor, Veja, Exame, Metrópoles), com data a partir de 2026-12-08; (b) ≥1 veículo de primeira linha noticia as apresentações de obesidade do Ozivy ou o Moduclick efetivamente à venda em farmácias brasileiras até 2027-01-06; (c) a contagem no X PT (consulta acima) chega a ≥70 posts na janela de 7 dias que termina em algum checkpoint. As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS. Checkpoints antes de +30 são INCONCLUSIVE, a menos que as três já estejam cumpridas.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-duas-novas-canetas-de-semaglutida",
+     "https://g1.globo.com/saude/noticia/2026/12/07/anvisa-aprova-versao-de-caneta-de-semaglutida-da-ozivy-contra-a-obesidade.ghtml",
+     "https://www.fatoemdia.com.br/noticia/anvisa-ozivy-ems-obesidade-glinovy-libbs/",
+     "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-primeira-semaglutida-sintetica-para-perda-de-peso-1",
+     "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/comissao-do-sus-deixa-canetas-emagrecedoras-fora-da-pauta-de-dezembro-e-adia-promessa-eleitoral.shtml"
+    ],
+    "key_accounts": [
+     "@anvisa_oficial",
+     "@g1",
+     "@brasil247"
+    ],
+    "why_flagged": "Fato regulatório verificado de 07/12 (varredura 12-07, item 1); com o Moduclick (30/11), são duas semaglutidas nacionais com obesidade em bula em 7 dias; lançamento/preço caem dentro da janela de +30.",
+    "ProfileA_relevance": 35,
+    "ProfileB_relevance": 55,
+    "merged_from": [
+     "Varredura 12-07, item 1 (Ozivy obesidade)",
+     "Varredura 11-30, item 1 / varredura 12-07, item 2 (Moduclick)",
+     "Varredura 12-01, item 1 (Conitec fora da pauta de dezembro)"
+    ],
+    "scan_notes": "Prescrição e dose são atos médicos; o papel do nutricionista é a alimentação (proteína, massa magra, tolerância GI) e o encaminhamento. Os tetos CMED encontrados (Reco do Remédio / Orbis, lista CMED de nov/2026) são das apresentações DM2 do Ozivy 1,34 mg/mL (SP: R$ 664,02 para 1,5 mL, R$ 1.314,37 para 3 mL) — não das apresentações para obesidade. Relacionadas, não reescritas: NT-2026-11-16-06 (sua cláusula (b) “nenhuma semaglutida só-DM2 ganha indicação de obesidade até 2026-12-16” é contrariada por esta aprovação — a ser pontuada no +30 dela, não aqui), NT-2026-11-09-04 (semaglutida nacional mais barata / troca), NT-2026-11-02-04 (confusão de marca/indicação), NT-2026-09-28-05 (pressão de preço EMS/Ozivy), NT-2026-09-14-01.",
+    "first_detected_date": "2026-11-30",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "translation": {
+    "translated_at": "2026-12-07T09:40:00-03:00",
+    "source_file": "trends/NT-2026-12-07-01.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-07-01",
+    "topic": "Brazil's first nationally manufactured semaglutide with an obesity label — Anvisa (news 07/12 06:19 SP; Resolução 4.779/2026 and RE 4.793/2026 per Anvisa, DOU not read directly) approves Ozivy (EMS) for weight control, developed by comparability with Wegovy, made in Brazil with Chinese API; new presentations Ozivy 1,7 and Ozivy 2,4 (g1 07/12); Ozivy had been DM2-only since June and used off-label for obesity. One week earlier (DOU 30/11, RE 4.705/2026) Anvisa approved Moduclick (Althaia), the first synthetic semaglutide with a weight indication (Poder360/Exame per sweep 12-07: pharmacies late Dec 2026–early 2027, 20–30% below Wegovy, price depends on CMED). Price and launch date of the obesity presentations: not disclosed in the sources read. Conitec left pens off its December agenda (Folha/g1 01/12); next analysis expected in 2027",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-12-07",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "next_review_date": "2026-12-14",
+    "prediction_status": "frozen",
+    "results": {},
+    "cohort_id": "cohort_012"
+   },
+   "cohort_id": "cohort_012",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-14",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-14"
+  },
+  {
+   "id": "NT-2026-12-07-02",
+   "frozen": {
+    "trend_id": "NT-2026-12-07-02",
+    "topic": "'100 g de proteína por dia não dá' — a Brazilian consumer debate on daily protein targets: @jocafiatuno (30/11, ~683k impressions, 5.6k likes, 363 quotes per sweep 12-01) triggered reply chains with food-only menus (@emanzin_ ~19k: whey + queijo coalho + frango ≈ 200 g/day), the 'the body only absorbs 20–30 g per meal' myth, 'NÃO DÁ pra ingerir 150 g' posts and counter-posts (@alcysio ~31.6k: cyclist, 75 kg, 120 g/day); O Globo 29/11 'Proteínas: os riscos da obsessão pelo consumo' (title/excerpt only, not opened); the collector added q56 (meta de proteína) on 01/12",
+    "canonical_topic_name": "Realistic daily protein targets with food: g/kg ranges by goal, per-meal distribution vs the '20–30 g absorption' myth, when supplements help, and why 'obsession' framing and 'impossible' framing are both off",
+    "source_market": "BR (Native)",
+    "origin_community": "Brazilian X general public (viral complaint thread), fitness replies; O Globo health desk",
+    "origin_type": "Social debate (viral) + mainstream explainer",
+    "source_layer": "Propagation",
+    "stage": "Brazil Growing",
+    "velocity": "PT X (\"meta de proteína\" OR \"gramas de proteína\" OR \"g de proteína por dia\"), no RTs, UTC days 30/11*–07/12* (first bucket from 12:00Z, last partial to ~11:52Z); live read 2026-12-07 ~08:52 SP: 33;61;33;41;17;11;12;0 (208/7d; peak 01/12, cooling). Sweep 12-01 phrase query: 0–2/day 24–29/11 → 43 on 30/11. Stream q56: 0, 48, 46, 43, 22, 18, 12 posts/day 01→07/12",
+    "reach": "High social (one post ~683k impressions), medium news",
+    "novelty": "Low-Medium for professionals (evergreen), High as public conversation this week",
+    "persistence_estimate": "Medium — evergreen topic; spikes on viral posts",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Cooling after the 30/11–03/12 peak",
+    "primary_niches": [
+     "sports nutrition / hypertrophy",
+     "clinical nutrition (GLP-1 users, older adults)",
+     "nutrition communication"
+    ],
+    "evidence_temperature": "Strong for protein-need ranges and per-meal anabolic evidence (established literature, not re-read here); the social signal is engagement, not need",
+    "misinformation_risk": "Medium-High — 'o corpo só absorve 30 g por refeição', '100 g é impossível sem suplemento', 'proteína demais destrói o rim' (in healthy people)",
+    "audience_question_signal": "Yes (replies) — Quanto de proteína eu preciso? · Dá pra bater só com comida? · O corpo absorve mais de 30 g de uma vez?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2027-01-06): (a) ≥2 tier-1 Brazilian outlets (g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja, Exame, Metrópoles) publish pieces on how much protein people need per day or on protein 'obsession'/excess, dated 2026-12-08 or later (O Globo 29/11 does not count); (b) the PT X count (query above) stays ≥100 posts in the 7-day windows ending at +14 and at +30 (the debate persists as a baseline, not a one-off). Both = HIT; one = PARTIAL; none = MISS. +7 is INCONCLUSIVE unless (a) is already met and the +7 window is ≥100.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://x.com/jocafiatuno/status/2127233563380826607",
+     "https://oglobo.globo.com/saude/noticia/2026/11/29/proteinas-os-riscos-da-obsessao-pelo-consumo-quantos-gramas-devemos-ingerir-por-dia-e-o-que-acontece-se-exagerarmos.ghtml",
+     "https://x.com/Itspedrito/status/2128193365686518180",
+     "https://x.com/mazzog_/status/2127880311233229132"
+    ],
+    "key_accounts": [
+     "@jocafiatuno",
+     "@emanzin_",
+     "@alcysio"
+    ],
+    "why_flagged": "Largest organic PT nutrition conversation of the week (sweeps 12-01 item 5 and 12-02); collector q56 at its 48-post cap on day 1.",
+    "ProfileA_relevance": 90,
+    "ProfileB_relevance": 50,
+    "merged_from": [
+     "Sweep 12-01 item 5 ('100 g não dá')",
+     "Sweep 12-02 social (meta de proteína cooling)",
+     "Sweep 12-03 social (@alcysio)"
+    ],
+    "scan_notes": "Impressions are as fetched in the sweeps/stream (30/11–02/12), not re-read. The O Globo piece was not opened (title/excerpt via search). Related, not rewritten: NT-2026-10-12-04 (protein-ization of foods / 'proteína em tudo'), NT-2026-10-05-05 (absolute protein intake on GLP-1), NT-2026-10-12-07 (heterogeneous protein targets in GLP-1 trials). Folded here: 'whey é hype?/creatina meme' thread (sweep 12-02) as reply noise.",
+    "first_detected_date": "2026-11-30",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-07-02",
+    "topic": "“100 g de proteína por dia não dá” — debate brasileiro de consumidores sobre metas diárias de proteína: @jocafiatuno (30/11, ~683 mil impressões, 5,6 mil curtidas, 363 citações segundo a varredura de 12-01) puxou cadeias de respostas com cardápios só de comida (@emanzin_ ~19 mil: whey + queijo coalho + frango ≈ 200 g/dia), o mito “o corpo só absorve 20–30 g por refeição”, posts “NÃO DÁ pra ingerir 150 g” e contrapontos (@alcysio ~31,6 mil: ciclista, 75 kg, 120 g/dia); O Globo 29/11 “Proteínas: os riscos da obsessão pelo consumo” (só título/trecho, não aberto); o coletor adicionou a q56 (meta de proteína) em 01/12",
+    "canonical_topic_name": "Metas diárias de proteína realistas com comida: faixas em g/kg por objetivo, distribuição por refeição × mito da “absorção de 20–30 g”, quando o suplemento ajuda e por que tanto o enquadramento de “obsessão” quanto o de “impossível” erram",
+    "source_market": "BR (nativo)",
+    "origin_community": "Público geral do X brasileiro (thread viral de reclamação), respostas fitness; editoria de saúde do O Globo",
+    "origin_type": "Debate social (viral) + matéria explicativa da grande imprensa",
+    "source_layer": "Propagação",
+    "stage": "Brazil Growing",
+    "velocity": "X PT (“meta de proteína” OR “gramas de proteína” OR “g de proteína por dia”), sem RTs, dias UTC 30/11*–07/12* (primeiro bucket a partir de 12:00Z, último parcial até ~11:52Z); leitura ao vivo em 2026-12-07 ~08:52 SP: 33;61;33;41;17;11;12;0 (208/7d; pico em 01/12, esfriando). Consulta de frases da varredura de 12-01: 0–2/dia em 24–29/11 → 43 em 30/11. q56 do stream: 0, 48, 46, 43, 22, 18, 12 posts/dia de 01→07/12",
+    "reach": "Alto no social (um post com ~683 mil impressões), médio no noticiário",
+    "novelty": "Baixa-média para profissionais (tema perene); alta como conversa pública nesta semana",
+    "persistence_estimate": "Média — tema perene; picos com posts virais",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Esfriando depois do pico de 30/11–03/12",
+    "primary_niches": [
+     "nutrição esportiva / hipertrofia",
+     "nutrição clínica (usuários de GLP-1, idosos)",
+     "comunicação em nutrição"
+    ],
+    "evidence_temperature": "Forte para faixas de necessidade proteica e evidência anabólica por refeição (literatura consolidada, não relida aqui); o sinal social é engajamento, não necessidade",
+    "misinformation_risk": "Média-alta — “o corpo só absorve 30 g por refeição”, “100 g é impossível sem suplemento”, “proteína demais destrói o rim” (em pessoas saudáveis)",
+    "audience_question_signal": "Sim (respostas) — Quanto de proteína eu preciso? · Dá pra bater só com comida? · O corpo absorve mais de 30 g de uma vez?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2027-01-06): (a) ≥2 veículos brasileiros de primeira linha (g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja, Exame, Metrópoles) publicam matérias sobre quanto de proteína as pessoas precisam por dia ou sobre “obsessão”/excesso de proteína, com data a partir de 2026-12-08 (O Globo 29/11 não conta); (b) a contagem no X PT (consulta acima) fica ≥100 posts nas janelas de 7 dias que terminam em +14 e em +30 (o debate se mantém como base, não como episódio único). As duas = HIT; uma = PARTIAL; nenhuma = MISS. O +7 é INCONCLUSIVE, a menos que (a) já esteja cumprida e a janela do +7 seja ≥100.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://x.com/jocafiatuno/status/2127233563380826607",
+     "https://oglobo.globo.com/saude/noticia/2026/11/29/proteinas-os-riscos-da-obsessao-pelo-consumo-quantos-gramas-devemos-ingerir-por-dia-e-o-que-acontece-se-exagerarmos.ghtml",
+     "https://x.com/Itspedrito/status/2128193365686518180",
+     "https://x.com/mazzog_/status/2127880311233229132"
+    ],
+    "key_accounts": [
+     "@jocafiatuno",
+     "@emanzin_",
+     "@alcysio"
+    ],
+    "why_flagged": "Maior conversa orgânica de nutrição em PT da semana (varreduras 12-01 item 5 e 12-02); q56 do coletor no teto de 48 posts no 1º dia.",
+    "ProfileA_relevance": 90,
+    "ProfileB_relevance": 50,
+    "merged_from": [
+     "Varredura 12-01, item 5 (“100 g não dá”)",
+     "Varredura 12-02, social (meta de proteína esfriando)",
+     "Varredura 12-03, social (@alcysio)"
+    ],
+    "scan_notes": "Impressões conforme coletadas nas varreduras/stream (30/11–02/12), não relidas. A matéria do O Globo não foi aberta (título/trecho via busca). Relacionadas, não reescritas: NT-2026-10-12-04 (proteinização dos alimentos / “proteína em tudo”), NT-2026-10-05-05 (ingestão absoluta de proteína com GLP-1), NT-2026-10-12-07 (metas proteicas heterogêneas em ensaios com GLP-1). Incorporado aqui: thread “whey é hype?/creatina meme” (varredura 12-02) como ruído de respostas.",
+    "first_detected_date": "2026-11-30",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "translation": {
+    "translated_at": "2026-12-07T09:40:00-03:00",
+    "source_file": "trends/NT-2026-12-07-02.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-07-02",
+    "topic": "'100 g de proteína por dia não dá' — a Brazilian consumer debate on daily protein targets: @jocafiatuno (30/11, ~683k impressions, 5.6k likes, 363 quotes per sweep 12-01) triggered reply chains with food-only menus (@emanzin_ ~19k: whey + queijo coalho + frango ≈ 200 g/day), the 'the body only absorbs 20–30 g per meal' myth, 'NÃO DÁ pra ingerir 150 g' posts and counter-posts (@alcysio ~31.6k: cyclist, 75 kg, 120 g/day); O Globo 29/11 'Proteínas: os riscos da obsessão pelo consumo' (title/excerpt only, not opened); the collector added q56 (meta de proteína) on 01/12",
+    "stage_at_freeze": "Brazil Growing",
+    "prediction_freeze_date": "2026-12-07",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "next_review_date": "2026-12-14",
+    "prediction_status": "frozen",
+    "results": {},
+    "cohort_id": "cohort_012"
+   },
+   "cohort_id": "cohort_012",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-14",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-14"
+  },
+  {
+   "id": "NT-2026-12-07-03",
+   "frozen": {
+    "trend_id": "NT-2026-12-07-03",
+    "topic": "Whey price shock reaches consumers — @SafonovBR 'pq que o whey de 1kg da growth tá 220? … n era uns 99' (30/11, ~248k impressions, per sweep 12-01); replies cite raw-material scarcity, whey 'misturado com colágeno/soja', switching to chicken/eggs/liver/protein milk and 450 g packs. Fundamentals: Abenutri reports WPC 80 up to +120% per tonne in a year; Brazil imports ~70% of its WPC 80/WPI; US WPC 80 ~US$10k/t (early 2025) → US$28k/t (Aug 2026); new southern plants (Sooro Renner, Piracanjuba) only from 2027 (MilkPoint/Aditivos Ingredientes; Varejo News 21/09; Folha Painel S.A. 31/08). Demand side: Worldpanel by Numerator (24/11; >3,000 unweighted households) — GLP-1 households buy ~3× more whey/protein powder; ready-to-drink protein beverages reach >40% of households vs 20% for whey powder. Innova (08/10) 'Precision Protein' 2027 trend: protein-quality positioning launches +90%",
+    "canonical_topic_name": "Whey at R$200+: how to keep protein targets affordable (food-first swaps, cost per 25 g of protein), how to read blends (collagen/soy/plant + whey) and amino profiles, and what the price cycle means for 2027",
+    "source_market": "BR (Native) with global supply driver",
+    "origin_community": "Brazilian X consumers; Abenutri; MilkPoint/dairy trade press; Worldpanel; Innova",
+    "origin_type": "Market/price shock + consumer reaction",
+    "source_layer": "Propagation",
+    "stage": "Brazil Growing",
+    "velocity": "PT X whey (caro OR preço OR escassez OR \"matéria prima\" OR \"matéria-prima\"), no RTs, UTC days 30/11*–07/12* (first bucket from 12:00Z, last partial to ~11:52Z); live read 2026-12-07 ~08:52 SP: 56;76;33;49;24;37;22;9 (306/7d). Sweep 12-01 same query: 38/54/68/115 (27/11 Black Friday)/45/21/64 (30/11) — the viral post sits below the Black-Friday volume peak",
+    "reach": "High social (~248k impressions on one post), medium trade press",
+    "novelty": "Low-Medium — scarcity documented since Aug/2026; new is the consumer-price shock and the blend/substitution conversation",
+    "persistence_estimate": "High — Abenutri expects tight supply through 2026, balance only in H2 2027",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Sustained (promo cycles mask the trend)",
+    "primary_niches": [
+     "sports nutrition / hypertrophy",
+     "supplements",
+     "GLP-1 clinic (protein support)"
+    ],
+    "evidence_temperature": "Medium-Strong — price data from Abenutri/MilkPoint/StoneX/Vesper as reported; Worldpanel is an unweighted declared-purchase panel (not extrapolable). Note: the UOL 04/12 '~120% whey / ~90% creatine' figures trace to Scanntech Jan–Oct 2025 retail volume, not 2026 prices",
+    "misinformation_risk": "Medium — 'whey é só achocolatado com proteína', 'whey blend é golpe', 'colágeno substitui whey'",
+    "audience_question_signal": "Yes (replies) — Vale trocar o whey por frango/ovo? · Blend com colágeno é pior? · Qual whey barato é confiável?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2027-01-06): (a) ≥2 Brazilian outlets (trade or general press) publish pieces on whey/WPC price rises or shortage dated 2026-12-08 or later; (b) ≥1 Brazilian outlet reports a brand reformulating, launching or repositioning a protein product toward blends or non-whey bases (collagen, plant, beef, egg, yeast) citing whey cost/supply, dated 2026-12-08 or later; (c) the PT X count (query above) stays ≥150 posts in the 7-day window ending at each checkpoint (+7, +14, +30). All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://x.com/SafonovBR/status/2127470895534850144",
+     "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/whey-wpc-80-encarece-e-industria-brasileira-amplia-producao-de-soro-e-inovacoes-243101/",
+     "https://varejonews.com.br/artigo/oferta-de-whey-segue-restrita-em-2026-e-industria-comeca-a-trocar-a-base-proteica-dos-lanc",
+     "https://pt.worldpanelbynumerator.com/insights/suplementos-brasil-saude-glp1-creatina-proteinas",
+     "https://www.foodingredientsfirst.com/news/innova-top-ten-trends-2027-nutrient-density-protein.html",
+     "https://www.foodconnection.com.br/ingredientes/whey-caro-proteina-inteligente-blends-aminograma-alternativas/"
+    ],
+    "key_accounts": [
+     "@SafonovBR",
+     "@romarioqs1",
+     "@ofcpromo"
+    ],
+    "why_flagged": "Viral consumer-price post (sweep 12-01 item 4) on top of a documented supply cycle; Worldpanel (sweep 12-01 item 6) links GLP-1 households to protein-powder demand.",
+    "ProfileA_relevance": 75,
+    "ProfileB_relevance": 85,
+    "merged_from": [
+     "Sweep 12-01 item 4 (whey caro)",
+     "Sweep 12-01 item 6 (Worldpanel)",
+     "Sweep 12-02 ('whey é hype?')",
+     "Sweep 12-04 international (Hershey × BUILT, protein snacking consolidation — context only)"
+    ],
+    "scan_notes": "Worldpanel page read 2026-12-07 (24/11 study, PanelVoice Flash Suplementos 23/09–07/10, unweighted). Innova figures are global launch data (Jul 2025–Jun 2026). Hershey × BUILT (US$2.8bn + up to US$400m earnout, press release 03/12) kept as context, no BR prediction. Promo posts (Max Titanium R$134 with coupon, @ofcpromo 05/12) show prices vary widely. Related, not rewritten: NT-2026-09-14-07 (BR whey supply squeeze), NT-2026-10-05-03 (WPC80 ~3× US), NT-2026-11-02-06 (whey authenticity/ABCF), NT-2026-09-14-10 (non-whey proteins), NT-2026-09-09-02.",
+    "first_detected_date": "2026-11-30",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-07-03",
+    "topic": "Choque de preço do whey chega ao consumidor — @SafonovBR “pq que o whey de 1kg da growth tá 220? … n era uns 99” (30/11, ~248 mil impressões, segundo a varredura de 12-01); as respostas citam escassez de matéria-prima, whey “misturado com colágeno/soja”, troca por frango/ovo/fígado/leite proteico e potes de 450 g. Fundamentos: a Abenutri relata alta de até 120% na tonelada do WPC 80 em um ano; o Brasil importa ~70% do WPC 80/WPI que consome; WPC 80 nos EUA ~US$ 10 mil/t (início de 2025) → US$ 28 mil/t (ago/2026); novas plantas no Sul (Sooro Renner, Piracanjuba) só a partir de 2027 (MilkPoint/Aditivos Ingredientes; Varejo News 21/09; Folha Painel S.A. 31/08). Lado da demanda: Worldpanel by Numerator (24/11; >3.000 lares, sem ponderação) — lares com GLP-1 compram ~3x mais whey/proteína em pó; bebidas proteicas prontas chegam a >40% dos lares contra 20% do whey em pó. Innova (08/10), tendência 2027 “Precision Protein”: lançamentos posicionados em qualidade da proteína +90%",
+    "canonical_topic_name": "Whey a R$ 200+: como manter a meta de proteína acessível (trocas com comida, custo por 25 g de proteína), como ler blends (colágeno/soja/vegetal + whey) e aminogramas, e o que o ciclo de preço significa para 2027",
+    "source_market": "BR (nativo) com causa de oferta global",
+    "origin_community": "Consumidores no X brasileiro; Abenutri; MilkPoint/imprensa do setor lácteo; Worldpanel; Innova",
+    "origin_type": "Choque de mercado/preço + reação do consumidor",
+    "source_layer": "Propagação",
+    "stage": "Brazil Growing",
+    "velocity": "X PT whey (caro OR preço OR escassez OR “matéria prima” OR “matéria-prima”), sem RTs, dias UTC 30/11*–07/12* (primeiro bucket a partir de 12:00Z, último parcial até ~11:52Z); leitura ao vivo em 2026-12-07 ~08:52 SP: 56;76;33;49;24;37;22;9 (306/7d). Mesma consulta na varredura de 12-01: 38/54/68/115 (27/11, Black Friday)/45/21/64 (30/11) — o post viral fica abaixo do pico de volume da Black Friday",
+    "reach": "Alto no social (~248 mil impressões em um post), médio na imprensa do setor",
+    "novelty": "Baixa-média — escassez documentada desde ago/2026; o novo é o choque de preço para o consumidor e a conversa sobre blends/substituição",
+    "persistence_estimate": "Alta — a Abenutri espera oferta apertada até o fim de 2026, equilíbrio só no 2º semestre de 2027",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Sustentado (ciclos de promoção mascaram a tendência)",
+    "primary_niches": [
+     "nutrição esportiva / hipertrofia",
+     "suplementos",
+     "clínica GLP-1 (suporte proteico)"
+    ],
+    "evidence_temperature": "Média-forte — dados de preço de Abenutri/MilkPoint/StoneX/Vesper conforme publicados; a Worldpanel é painel de compra declarada sem ponderação (não extrapolável). Nota: os números do UOL de 04/12 (“~120% whey / ~90% creatina”) vêm da Scanntech, volume no varejo de jan–out/2025, não de preços de 2026",
+    "misinformation_risk": "Média — “whey é só achocolatado com proteína”, “whey blend é golpe”, “colágeno substitui whey”",
+    "audience_question_signal": "Sim (respostas) — Vale trocar o whey por frango/ovo? · Blend com colágeno é pior? · Qual whey barato é confiável?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2027-01-06): (a) ≥2 veículos brasileiros (do setor ou da imprensa geral) publicam matérias sobre alta de preço ou escassez de whey/WPC com data a partir de 2026-12-08; (b) ≥1 veículo brasileiro noticia uma marca reformulando, lançando ou reposicionando um produto proteico para blends ou bases não whey (colágeno, vegetal, carne, ovo, levedura) citando custo/oferta de whey, com data a partir de 2026-12-08; (c) a contagem no X PT (consulta acima) fica ≥150 posts na janela de 7 dias que termina em cada checkpoint (+7, +14, +30). As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://x.com/SafonovBR/status/2127470895534850144",
+     "https://www.milkpoint.com.br/noticias-e-mercado/giro-noticias/whey-wpc-80-encarece-e-industria-brasileira-amplia-producao-de-soro-e-inovacoes-243101/",
+     "https://varejonews.com.br/artigo/oferta-de-whey-segue-restrita-em-2026-e-industria-comeca-a-trocar-a-base-proteica-dos-lanc",
+     "https://pt.worldpanelbynumerator.com/insights/suplementos-brasil-saude-glp1-creatina-proteinas",
+     "https://www.foodingredientsfirst.com/news/innova-top-ten-trends-2027-nutrient-density-protein.html",
+     "https://www.foodconnection.com.br/ingredientes/whey-caro-proteina-inteligente-blends-aminograma-alternativas/"
+    ],
+    "key_accounts": [
+     "@SafonovBR",
+     "@romarioqs1",
+     "@ofcpromo"
+    ],
+    "why_flagged": "Post viral sobre preço ao consumidor (varredura 12-01, item 4) sobre um ciclo de oferta documentado; a Worldpanel (varredura 12-01, item 6) liga lares com GLP-1 à demanda por proteína em pó.",
+    "ProfileA_relevance": 75,
+    "ProfileB_relevance": 85,
+    "merged_from": [
+     "Varredura 12-01, item 4 (whey caro)",
+     "Varredura 12-01, item 6 (Worldpanel)",
+     "Varredura 12-02 (“whey é hype?”)",
+     "Varredura 12-04, internacional (Hershey × BUILT, consolidação de snacks proteicos — só contexto)"
+    ],
+    "scan_notes": "Página da Worldpanel lida em 2026-12-07 (estudo de 24/11, PanelVoice Flash Suplementos 23/09–07/10, sem ponderação). Os números da Innova são de lançamentos globais (jul/2025–jun/2026). Hershey × BUILT (US$ 2,8 bi + até US$ 400 mi de earnout, comunicado de 03/12) mantido como contexto, sem previsão para o BR. Posts de promoção (Max Titanium R$ 134 com cupom, @ofcpromo 05/12) mostram que os preços variam muito. Relacionadas, não reescritas: NT-2026-09-14-07 (aperto de oferta de whey no BR), NT-2026-10-05-03 (WPC80 ~3x nos EUA), NT-2026-11-02-06 (autenticidade do whey/ABCF), NT-2026-09-14-10 (proteínas não whey), NT-2026-09-09-02.",
+    "first_detected_date": "2026-11-30",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "translation": {
+    "translated_at": "2026-12-07T09:40:00-03:00",
+    "source_file": "trends/NT-2026-12-07-03.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-07-03",
+    "topic": "Whey price shock reaches consumers — @SafonovBR 'pq que o whey de 1kg da growth tá 220? … n era uns 99' (30/11, ~248k impressions, per sweep 12-01); replies cite raw-material scarcity, whey 'misturado com colágeno/soja', switching to chicken/eggs/liver/protein milk and 450 g packs. Fundamentals: Abenutri reports WPC 80 up to +120% per tonne in a year; Brazil imports ~70% of its WPC 80/WPI; US WPC 80 ~US$10k/t (early 2025) → US$28k/t (Aug 2026); new southern plants (Sooro Renner, Piracanjuba) only from 2027 (MilkPoint/Aditivos Ingredientes; Varejo News 21/09; Folha Painel S.A. 31/08). Demand side: Worldpanel by Numerator (24/11; >3,000 unweighted households) — GLP-1 households buy ~3× more whey/protein powder; ready-to-drink protein beverages reach >40% of households vs 20% for whey powder. Innova (08/10) 'Precision Protein' 2027 trend: protein-quality positioning launches +90%",
+    "stage_at_freeze": "Brazil Growing",
+    "prediction_freeze_date": "2026-12-07",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "next_review_date": "2026-12-14",
+    "prediction_status": "frozen",
+    "results": {},
+    "cohort_id": "cohort_012"
+   },
+   "cohort_id": "cohort_012",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-14",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-14"
+  },
+  {
+   "id": "NT-2026-12-07-04",
+   "frozen": {
+    "trend_id": "NT-2026-12-07-04",
+    "topic": "Prescription-retention rule for GLP-1 pens under review while gaps surface — an Anvisa/Cepedisa-USP report presented to the Diretoria Colegiada (O Globo 28/11; UOL 01/12; Metrópoles 02/12) found 2,089 SNGPC records of GLP-1 prescriptions for humans signed by veterinarians (1,987 industrialized + 102 compounded, Jun/2025–Jan/2026) and 21 by nursing professionals, sales of up to 50 units in one record, and (Cepedisa/Datafolha survey cited) 48% of users obtaining pens without a prescription after retention became mandatory (RDC 973/2025, in force since 23/06/2025); the effectiveness review of the rule was postponed by a pedido de vista from director Daniel Meirelles (O Globo 28/11), the same director now under PF investigation and on leave (g1/Folha 02–03/12); CFMV asked Anvisa for the data/methodology and a technical meeting (03/12); viral PT post of someone taking 'uma dose' of a partner's EMS semaglutide 'pra ver se ajuda' (@Dudu, ~141.8k impressions, 03/12)",
+    "canonical_topic_name": "Pens need a physician's prescription: what the retention rule covers, why vets/nurses cannot prescribe GLP-1 for people, the risk of 'trying a dose' from someone else's pen, and how nutritionists should respond when a patient self-sources",
+    "source_market": "BR (Native)",
+    "origin_community": "Anvisa Dicol / Cepedisa-USP; O Globo, UOL, Metrópoles; CFMV, CRF-MS; PF case coverage (g1, Folha)",
+    "origin_type": "Regulatory evaluation + enforcement gap report",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (veterinário OR veterinária OR veterinários OR \"sem receita\" OR \"retenção de receita\") × (caneta OR canetas OR mounjaro OR ozempic OR tirzepatida OR semaglutida), no RTs, UTC days 30/11*–07/12* (first bucket from 12:00Z, last partial to ~11:52Z); live read 2026-12-07 ~08:52 SP: 0;2;5;2;0;1;1;0 (11/7d). Sweep 12-02: 'veterinário × caneta' peaked at 29 on 28/11, 2–3/day after. The @Dudu post (q11) is a single viral post, not a wave (sweep 12-04: EMS semaglutide count 0–1/day)",
+    "reach": "Medium in news, low social on the rule itself",
+    "novelty": "Medium-High — first quantified look at non-physician prescriptions and no-prescription purchases after retention",
+    "persistence_estimate": "Medium — tied to the Dicol review (date Unknown) and council follow-ups",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Quiet after the 28/11–02/12 news cycle",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "pharmacy & product safety",
+     "professional ethics"
+    ],
+    "evidence_temperature": "Report figures as reported by O Globo/UOL (report not read directly); CFMV note read via search; date of the resumed Dicol review Unknown",
+    "misinformation_risk": "Medium — 'receita de veterinário vale', 'uma dose só não faz mal', 'a Anvisa vai liberar sem receita'",
+    "audience_question_signal": "Yes — Posso usar a caneta de outra pessoa? · Preciso de receita para comprar? · Quem pode prescrever?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-06): (a) the prescription-retention requirement for GLP-1 agonists (RDC 973/2025) remains in force — no revocation or suspension published in the DOU by 2027-01-06; (b) ≥1 new action on irregular GLP-1 prescribing/dispensing dated 2026-12-08 or later is made public by a council or agency (CFMV/CRMV ethics proceedings or note, CFF/CRF note, CFM statement, Anvisa measure on SNGPC/quantity limits, or a reported Anvisa–CFMV meeting outcome); (c) ≥2 tier-1 Brazilian outlets (g1, Folha, Estadão, O Globo, UOL, CNN Brasil, Valor, Veja, Exame, Metrópoles) report new facts on non-physician GLP-1 prescriptions or purchases without prescription, dated 2026-12-08 or later. All three = HIT; two = PARTIAL; one or none = MISS (revocation of retention = MISS regardless).",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://oglobo.globo.com/saude/noticia/2026/11/28/veterinarios-fizeram-2-mil-prescricoes-de-canetas-emagrecedoras-para-humanos-mostra-relatorio-da-anvisa.ghtml",
+     "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/01/veterinarios-assinam-quase-2-mil-receitas-de-canetas-emagrecedoras.ghtm",
+     "https://www.cfmv.gov.br/cfmv-solicita-esclarecimentos-a-anvisa-sobre-prescricao-de-canetas-emagrecedoras/comunicacao/noticias/2026/12/03/",
+     "https://crfms.org.br/anvisa-identifica-mais-de-2-mil-prescricoes-de-canetas-emagrecedoras-feitas-por-medicos-veterinarios-para-humanos/",
+     "https://g1.globo.com/politica/noticia/2026/12/03/diretor-da-anvisa-investigado-pela-pf-pede-ferias-e-nao-participara-de-votacao-sobre-canetas-emagrecedoras.ghtml",
+     "https://x.com/Dudu/status/2128514391771353153"
+    ],
+    "key_accounts": [
+     "@anvisa_oficial",
+     "@Metropoles",
+     "@Dudu"
+    ],
+    "why_flagged": "Carried from sweeps 12-02 (veterinarians) and 12-04 (no-prescription 'test dose' post); the pending Dicol review plus the PF case make the rule's fate a dated, checkable question.",
+    "ProfileA_relevance": 15,
+    "ProfileB_relevance": 55,
+    "merged_from": [
+     "Sweep 12-02 item 2 (vets prescribing GLP-1)",
+     "Sweep 12-02 item 1 / 12-03 / 12-04 item 1 (PF × Anvisa director — only the retention-review angle)",
+     "Sweep 12-04 item 3 (@Dudu 'uma dose')"
+    ],
+    "scan_notes": "The PF investigation itself and the compounded-input rule (Dicol 16/12) are tracked by NT-2026-11-29-01 and are not re-predicted here. Prescribing is a medical act; nutritionists orient and refer. Related, not rewritten: NT-2026-11-29-01, NT-2026-11-16-04 (compounded tirzepatide), NT-2026-11-16-01 (clandestine pens), NT-2026-11-09-03 (safe-purchase checklist), NT-2026-11-09-04 (self-started use).",
+    "first_detected_date": "2026-11-28",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-07-04",
+    "topic": "Regra de retenção de receita das canetas GLP-1 em avaliação enquanto aparecem brechas — relatório Anvisa/Cepedisa-USP apresentado à Diretoria Colegiada (O Globo 28/11; UOL 01/12; Metrópoles 02/12) encontrou 2.089 registros no SNGPC de prescrições de GLP-1 para humanos assinadas por veterinários (1.987 industrializados + 102 manipulados, jun/2025–jan/2026) e 21 por profissionais de enfermagem, vendas de até 50 unidades em um registro e (pesquisa Cepedisa/Datafolha citada) 48% dos usuários conseguindo canetas sem receita depois que a retenção ficou obrigatória (RDC 973/2025, em vigor desde 23/06/2025); a avaliação de efetividade da regra foi adiada por pedido de vista do diretor Daniel Meirelles (O Globo 28/11), o mesmo diretor agora investigado pela PF e de férias (g1/Folha 02–03/12); o CFMV pediu à Anvisa os dados/metodologia e uma reunião técnica (03/12); post viral em PT de alguém que tomou “uma dose” da semaglutida da EMS da namorada “pra ver se ajuda” (@Dudu, ~141,8 mil impressões, 03/12)",
+    "canonical_topic_name": "Caneta exige receita médica: o que a regra de retenção cobre, por que veterinários/enfermeiros não podem prescrever GLP-1 para pessoas, o risco de “testar uma dose” da caneta de outra pessoa e como o nutricionista deve agir quando o paciente consegue por conta própria",
+    "source_market": "BR (nativo)",
+    "origin_community": "Anvisa Dicol / Cepedisa-USP; O Globo, UOL, Metrópoles; CFMV, CRF-MS; cobertura do caso PF (g1, Folha)",
+    "origin_type": "Avaliação regulatória + relatório de falhas de fiscalização",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (veterinário OR veterinária OR veterinários OR “sem receita” OR “retenção de receita”) × (caneta OR canetas OR mounjaro OR ozempic OR tirzepatida OR semaglutida), sem RTs, dias UTC 30/11*–07/12* (primeiro bucket a partir de 12:00Z, último parcial até ~11:52Z); leitura ao vivo em 2026-12-07 ~08:52 SP: 0;2;5;2;0;1;1;0 (11/7d). Varredura 12-02: “veterinário × caneta” teve pico de 29 em 28/11, 2–3/dia depois. O post do @Dudu (q11) é um post viral isolado, não uma onda (varredura 12-04: contagem de semaglutida EMS 0–1/dia)",
+    "reach": "Médio no noticiário, baixo no social sobre a regra em si",
+    "novelty": "Média-alta — primeiro olhar quantificado sobre prescrições por não médicos e compras sem receita depois da retenção",
+    "persistence_estimate": "Média — ligada à avaliação na Dicol (data desconhecida) e aos desdobramentos nos conselhos",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Quieto depois do ciclo de notícias de 28/11–02/12",
+    "primary_niches": [
+     "GLP-1 / clínica de obesidade",
+     "farmácia e segurança de produtos",
+     "ética profissional"
+    ],
+    "evidence_temperature": "Números do relatório conforme O Globo/UOL (relatório não lido diretamente); nota do CFMV lida via busca; data da retomada da avaliação na Dicol desconhecida",
+    "misinformation_risk": "Média — “receita de veterinário vale”, “uma dose só não faz mal”, “a Anvisa vai liberar sem receita”",
+    "audience_question_signal": "Sim — Posso usar a caneta de outra pessoa? · Preciso de receita para comprar? · Quem pode prescrever?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-06): (a) a exigência de retenção de receita para agonistas de GLP-1 (RDC 973/2025) continua em vigor — nenhuma revogação ou suspensão publicada no DOU até 2027-01-06; (b) ≥1 nova ação sobre prescrição/dispensação irregular de GLP-1, com data a partir de 2026-12-08, é tornada pública por um conselho ou agência (processos ou nota do CFMV/CRMV, nota do CFF/CRF, posicionamento do CFM, medida da Anvisa sobre SNGPC/limite de quantidade, ou resultado divulgado de reunião Anvisa–CFMV); (c) ≥2 veículos brasileiros de primeira linha (g1, Folha, Estadão, O Globo, UOL, CNN Brasil, Valor, Veja, Exame, Metrópoles) noticiam fatos novos sobre prescrições de GLP-1 por não médicos ou compras sem receita, com data a partir de 2026-12-08. As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS (revogação da retenção = MISS em qualquer caso).",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://oglobo.globo.com/saude/noticia/2026/11/28/veterinarios-fizeram-2-mil-prescricoes-de-canetas-emagrecedoras-para-humanos-mostra-relatorio-da-anvisa.ghtml",
+     "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/01/veterinarios-assinam-quase-2-mil-receitas-de-canetas-emagrecedoras.ghtm",
+     "https://www.cfmv.gov.br/cfmv-solicita-esclarecimentos-a-anvisa-sobre-prescricao-de-canetas-emagrecedoras/comunicacao/noticias/2026/12/03/",
+     "https://crfms.org.br/anvisa-identifica-mais-de-2-mil-prescricoes-de-canetas-emagrecedoras-feitas-por-medicos-veterinarios-para-humanos/",
+     "https://g1.globo.com/politica/noticia/2026/12/03/diretor-da-anvisa-investigado-pela-pf-pede-ferias-e-nao-participara-de-votacao-sobre-canetas-emagrecedoras.ghtml",
+     "https://x.com/Dudu/status/2128514391771353153"
+    ],
+    "key_accounts": [
+     "@anvisa_oficial",
+     "@Metropoles",
+     "@Dudu"
+    ],
+    "why_flagged": "Levado das varreduras de 12-02 (veterinários) e 12-04 (post da “dose de teste” sem receita); a avaliação pendente na Dicol mais o caso PF tornam o destino da regra uma pergunta datada e verificável.",
+    "ProfileA_relevance": 15,
+    "ProfileB_relevance": 55,
+    "merged_from": [
+     "Varredura 12-02, item 2 (veterinários prescrevendo GLP-1)",
+     "Varredura 12-02, item 1 / 12-03 / 12-04, item 1 (PF × diretor da Anvisa — só o ângulo da avaliação da retenção)",
+     "Varredura 12-04, item 3 (@Dudu “uma dose”)"
+    ],
+    "scan_notes": "A investigação da PF em si e a norma de insumos de manipulados (Dicol 16/12) são acompanhadas pela NT-2026-11-29-01 e não são previstas de novo aqui. Prescrever é ato médico; o nutricionista orienta e encaminha. Relacionadas, não reescritas: NT-2026-11-29-01, NT-2026-11-16-04 (tirzepatida manipulada), NT-2026-11-16-01 (canetas clandestinas), NT-2026-11-09-03 (checklist de compra segura), NT-2026-11-09-04 (uso iniciado por conta própria).",
+    "first_detected_date": "2026-11-28",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "translation": {
+    "translated_at": "2026-12-07T09:40:00-03:00",
+    "source_file": "trends/NT-2026-12-07-04.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-07-04",
+    "topic": "Prescription-retention rule for GLP-1 pens under review while gaps surface — an Anvisa/Cepedisa-USP report presented to the Diretoria Colegiada (O Globo 28/11; UOL 01/12; Metrópoles 02/12) found 2,089 SNGPC records of GLP-1 prescriptions for humans signed by veterinarians (1,987 industrialized + 102 compounded, Jun/2025–Jan/2026) and 21 by nursing professionals, sales of up to 50 units in one record, and (Cepedisa/Datafolha survey cited) 48% of users obtaining pens without a prescription after retention became mandatory (RDC 973/2025, in force since 23/06/2025); the effectiveness review of the rule was postponed by a pedido de vista from director Daniel Meirelles (O Globo 28/11), the same director now under PF investigation and on leave (g1/Folha 02–03/12); CFMV asked Anvisa for the data/methodology and a technical meeting (03/12); viral PT post of someone taking 'uma dose' of a partner's EMS semaglutide 'pra ver se ajuda' (@Dudu, ~141.8k impressions, 03/12)",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-12-07",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "next_review_date": "2026-12-14",
+    "prediction_status": "frozen",
+    "results": {},
+    "cohort_id": "cohort_012"
+   },
+   "cohort_id": "cohort_012",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-14",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-14"
+  },
+  {
+   "id": "NT-2026-12-07-05",
+   "frozen": {
+    "trend_id": "NT-2026-12-07-05",
+    "topic": "Ultra-processed foods out of school canteens — Senate CAS approved in first round (02/12) the substitute (Emenda 5-CAS, rapporteur Dra. Eudócia) to PL 4.501/2020 (Jaques Wagner): bans sale and distribution of ultra-processed foods, fried foods and hydrogenated-fat preparations, and of products high in calories/saturated & trans fat/free sugar/salt or with added sweeteners, in canteens, cafeterias and suppliers of public and private basic-education schools; at least one healthy snack option per day; options for special diets; no added sugar (including natural juice) for children under 2; ban on promoting the barred products; 12 months to adapt; still needs a supplementary round at CAS (on the agenda of the 59th meeting, 09/12/2026) and, absent a floor appeal, goes to the Câmara. Same day in the US: HHS/USDA draft research definition of UPF and a proposed school-meal rule (more protein, limits on highly processed foods; comments due 2027-01-04)",
+    "canonical_topic_name": "UPF-free school canteens: what PL 4.501 would require (one healthy option daily, special-diet options, no sugar under 2, no marketing), what it does not change yet (PNAE meals already regulated), and how school/maternal-child nutritionists can prepare",
+    "source_market": "BR (Native) + US parallel",
+    "origin_community": "Senado (CAS, Agência Senado), g1, Exame; US HHS/USDA",
+    "origin_type": "Legislation (committee stage)",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X ultraprocessados (escola OR escolas OR cantina OR cantinas), no RTs, UTC days 30/11*–07/12* (first bucket from 12:00Z, last partial to ~11:52Z); live read 2026-12-07 ~08:52 SP: 1;3;67;31;6;1;6;0 (115/7d; 1-day spike on the first-round vote). Sweep 12-04 'ultraprocessados' lang:pt: 20–46/day → 114 (02/12) → 84 (03/12)",
+    "reach": "Medium-High in news (Agência Senado, g1, GloboNews, Jovem Pan), medium social",
+    "novelty": "Medium — first national canteen UPF ban to clear a Senate committee in this radar",
+    "persistence_estimate": "Medium — dated step on 09/12; afterwards Câmara timing Unknown",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Event-driven; next peak at the supplementary-round vote",
+    "primary_niches": [
+     "school / maternal-child nutrition",
+     "public policy & food regulation",
+     "clinical pediatrics"
+    ],
+    "evidence_temperature": "Strong for the legislative facts (Senate page and Agência Senado, read 2026-12-07); headlines saying 'Senado aprova' overstate the stage",
+    "misinformation_risk": "Medium — 'já é lei', 'vai proibir lanche de casa', 'proibiu suco natural na escola' (only for under-2s)",
+    "audience_question_signal": "Expected (parents/schools) — O que é ultraprocessado? · Vale para lancheira de casa? · Quando começa?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-06): (a) CAS approves the substitute to PL 4.501/2020 in the supplementary round on or before 2026-12-21; (b) by 2027-01-06 the Senate record shows the bill sent (remetida) to the Câmara dos Deputados, or the deadline for a floor appeal closed with no appeal; (c) ≥3 tier-1 Brazilian outlets (g1, Folha, Estadão, O Globo, UOL, CNN Brasil, Valor, Veja, Exame, Metrópoles) report the supplementary-round approval. All three = HIT; two = PARTIAL; (a) failing (vote withdrawn/postponed past 2026-12-21 or bill rejected) = MISS.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://www25.senado.leg.br/web/atividade/materias/-/materia/144610",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-ultraprocessados-nas-cantinas-escolares-e-aprovada-na-cas",
+     "https://www12.senado.leg.br/noticias/audios/2026/12/cas-proibicao-de-ultraprocessados-em-escolas-tera-votacao-em-turno-suplementar",
+     "https://x.com/g1/status/2128557377846743162",
+     "https://www.hhs.gov/press-room/hhs-usda-advance-maha-school-lunch-reforms.html",
+     "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary"
+    ],
+    "key_accounts": [
+     "@SenadoFederal",
+     "@g1",
+     "@GloboNews"
+    ],
+    "why_flagged": "Carried from sweeps 12-03 and 12-04; dated vote on 09/12 falls inside +7.",
+    "ProfileA_relevance": 10,
+    "ProfileB_relevance": 25,
+    "merged_from": [
+     "Sweep 12-03 (PL 4.501 first round; US UPF definition)",
+     "Sweep 12-04 item 2 (CAS 09/12 agenda)",
+     "Sweep 12-07 item 5"
+    ],
+    "scan_notes": "Low A/B relevance; included as a general-audience policy watch with a dated step. The Senate's year-end recess timing may delay (b) — Unknown. US definition is for research only (not a ban or label rule); not predicted separately. Related, not rewritten: NT-2026-09-09-08 (UPF discourse), NT-2026-10-12-06 (UPF crossover RCT), NT-2026-10-12-05 (WHO child obesity).",
+    "first_detected_date": "2026-12-02",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-07-05",
+    "topic": "Ultraprocessados fora das cantinas escolares — a CAS do Senado aprovou em 1º turno (02/12) o substitutivo (Emenda 5-CAS, relatora Dra. Eudócia) ao PL 4.501/2020 (Jaques Wagner): proíbe venda e distribuição de ultraprocessados, frituras e preparações com gordura hidrogenada, e de produtos com alto teor de calorias/gordura saturada e trans/açúcar livre/sal ou com adição de adoçantes, em cantinas, refeitórios e fornecedores de escolas públicas e privadas de educação básica; pelo menos uma opção de lanche saudável por dia; opções para dietas especiais; nada de açúcar (inclusive suco natural) para menores de 2 anos; proibição de divulgar os produtos vetados; 12 meses para adequação; ainda precisa de turno suplementar na CAS (na pauta da 59ª reunião, 09/12/2026) e, sem recurso ao Plenário, segue para a Câmara. No mesmo dia nos EUA: definição preliminar de UPF para pesquisa (HHS/USDA) e proposta de regra da merenda (mais proteína, limites a altamente processados; contribuições até 2027-01-04)",
+    "canonical_topic_name": "Cantinas escolares sem ultraprocessados: o que o PL 4.501 exigiria (uma opção saudável por dia, opções para dietas especiais, sem açúcar para menores de 2 anos, sem publicidade), o que ainda não muda (a merenda do PNAE já é regulada) e como nutricionistas escolares/materno-infantis podem se preparar",
+    "source_market": "BR (nativo) + paralelo nos EUA",
+    "origin_community": "Senado (CAS, Agência Senado), g1, Exame; HHS/USDA dos EUA",
+    "origin_type": "Legislação (fase de comissão)",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT ultraprocessados (escola OR escolas OR cantina OR cantinas), sem RTs, dias UTC 30/11*–07/12* (primeiro bucket a partir de 12:00Z, último parcial até ~11:52Z); leitura ao vivo em 2026-12-07 ~08:52 SP: 1;3;67;31;6;1;6;0 (115/7d; pico de 1 dia na votação do 1º turno). Varredura 12-04, “ultraprocessados” lang:pt: 20–46/dia → 114 (02/12) → 84 (03/12)",
+    "reach": "Médio-alto no noticiário (Agência Senado, g1, GloboNews, Jovem Pan), médio no social",
+    "novelty": "Média — primeira proibição nacional de UPF em cantinas a passar por comissão do Senado neste radar",
+    "persistence_estimate": "Média — passo com data em 09/12; depois, prazo na Câmara desconhecido",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Puxado por eventos; próximo pico na votação do turno suplementar",
+    "primary_niches": [
+     "nutrição escolar / materno-infantil",
+     "políticas públicas e regulação de alimentos",
+     "pediatria clínica"
+    ],
+    "evidence_temperature": "Forte para os fatos legislativos (página do Senado e Agência Senado, lidas em 2026-12-07); manchetes “Senado aprova” exageram a fase",
+    "misinformation_risk": "Média — “já é lei”, “vai proibir lanche de casa”, “proibiu suco natural na escola” (só para menores de 2 anos)",
+    "audience_question_signal": "Esperado (pais/escolas) — O que é ultraprocessado? · Vale para a lancheira de casa? · Quando começa?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-06): (a) a CAS aprova o substitutivo ao PL 4.501/2020 no turno suplementar até 2026-12-21; (b) até 2027-01-06 o registro do Senado mostra o projeto remetido à Câmara dos Deputados, ou o prazo de recurso ao Plenário encerrado sem recurso; (c) ≥3 veículos brasileiros de primeira linha (g1, Folha, Estadão, O Globo, UOL, CNN Brasil, Valor, Veja, Exame, Metrópoles) noticiam a aprovação no turno suplementar. As três = HIT; duas = PARTIAL; falha em (a) (votação retirada/adiada para depois de 2026-12-21 ou projeto rejeitado) = MISS.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://www25.senado.leg.br/web/atividade/materias/-/materia/144610",
+     "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-ultraprocessados-nas-cantinas-escolares-e-aprovada-na-cas",
+     "https://www12.senado.leg.br/noticias/audios/2026/12/cas-proibicao-de-ultraprocessados-em-escolas-tera-votacao-em-turno-suplementar",
+     "https://x.com/g1/status/2128557377846743162",
+     "https://www.hhs.gov/press-room/hhs-usda-advance-maha-school-lunch-reforms.html",
+     "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary"
+    ],
+    "key_accounts": [
+     "@SenadoFederal",
+     "@g1",
+     "@GloboNews"
+    ],
+    "why_flagged": "Levado das varreduras de 12-03 e 12-04; votação com data em 09/12 cai dentro do +7.",
+    "ProfileA_relevance": 10,
+    "ProfileB_relevance": 25,
+    "merged_from": [
+     "Varredura 12-03 (PL 4.501 1º turno; definição de UPF dos EUA)",
+     "Varredura 12-04, item 2 (pauta da CAS em 09/12)",
+     "Varredura 12-07, item 5"
+    ],
+    "scan_notes": "Relevância baixa para A/B; incluída como acompanhamento de política pública para público geral, com passo datado. O recesso de fim de ano do Senado pode atrasar (b) — desconhecido. A definição dos EUA é só para pesquisa (não é proibição nem regra de rótulo); não prevista separadamente. Relacionadas, não reescritas: NT-2026-09-09-08 (discurso sobre UPF), NT-2026-10-12-06 (RCT cruzado de UPF), NT-2026-10-12-05 (OMS obesidade infantil).",
+    "first_detected_date": "2026-12-02",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "translation": {
+    "translated_at": "2026-12-07T09:40:00-03:00",
+    "source_file": "trends/NT-2026-12-07-05.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-07-05",
+    "topic": "Ultra-processed foods out of school canteens — Senate CAS approved in first round (02/12) the substitute (Emenda 5-CAS, rapporteur Dra. Eudócia) to PL 4.501/2020 (Jaques Wagner): bans sale and distribution of ultra-processed foods, fried foods and hydrogenated-fat preparations, and of products high in calories/saturated & trans fat/free sugar/salt or with added sweeteners, in canteens, cafeterias and suppliers of public and private basic-education schools; at least one healthy snack option per day; options for special diets; no added sugar (including natural juice) for children under 2; ban on promoting the barred products; 12 months to adapt; still needs a supplementary round at CAS (on the agenda of the 59th meeting, 09/12/2026) and, absent a floor appeal, goes to the Câmara. Same day in the US: HHS/USDA draft research definition of UPF and a proposed school-meal rule (more protein, limits on highly processed foods; comments due 2027-01-04)",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-12-07",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "next_review_date": "2026-12-14",
+    "prediction_status": "frozen",
+    "results": {},
+    "cohort_id": "cohort_012"
+   },
+   "cohort_id": "cohort_012",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-14",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-14"
+  },
+  {
+   "id": "NT-2026-12-07-06",
+   "frozen": {
+    "trend_id": "NT-2026-12-07-06",
+    "topic": "'Caneta × dieta e treino' appearance debate in PT — @vlucasrocha (04/12, ~11.1M impressions): 'é muito fácil notar a diferença do processo do emagrecimento gradual com muito treino, dieta e disciplina e com o uso de canetas'; replies split between 'aspecto de doente' after pens (@lblack_e ~8.5k) and 'dá pra emagrecer bonito com caneta, o povo só não se exercita' (@dridsav ~117k); users claim one product 'não degrada a massa muscular … não dá aquele aspecto de morto' (unverified, 07/12); EN echo 'Ozempic apparently only burns muscle'; Medscape (04/12, per sweep 12-04): 25–40% of GLP-1 weight loss can be lean mass",
+    "canonical_topic_name": "Why some people look 'sick' after rapid pen-driven weight loss (speed, lean-mass and facial fat loss, low intake) and what nutrition + resistance training can and cannot change — without shaming pen users",
+    "source_market": "BR (Native) with EN echo",
+    "origin_community": "Brazilian X general public (viral comparison post and reply chains)",
+    "origin_type": "Social debate (viral)",
+    "source_layer": "Propagation",
+    "stage": "Brazil Growing",
+    "velocity": "PT X (caneta OR canetas OR mounjaro OR ozempic) × (\"aspecto de doente\" OR \"cara de doente\" OR \"rosto de ozempic\" OR \"ozempic face\" OR flacidez OR flácida OR \"emagrecer bonito\" OR \"aspecto de morto\"), no RTs, UTC days 30/11*–07/12* (first bucket from 12:00Z, last partial to ~11:52Z); live read 2026-12-07 ~08:52 SP: 0;4;2;1;3;9;0;1 (20/7d) — the phrase-level count is small even though one post reached ~11.1M impressions (most replies use other words). Stream q09 (caneta emagrecedora PT) at/near its 50-post cap 01–05/12",
+    "reach": "Very high on one post; low at phrase level",
+    "novelty": "Low-Medium — 'Ozempic face' is known; new is the scale of the PT comparison debate",
+    "persistence_estimate": "Medium — recurs with summer and celebrity weight-loss posts",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Spiky",
+    "primary_niches": [
+     "sports nutrition / body composition",
+     "GLP-1 clinic",
+     "aesthetic nutrition"
+    ],
+    "evidence_temperature": "Mixed — lean-mass share of GLP-1 weight loss is documented (range varies by study); 'aspecto de doente' is perception; product claims in replies are unverified",
+    "misinformation_risk": "High — 'caneta só queima músculo', 'remédio X não tira músculo', 'quem usa caneta fica com cara de doente sempre'",
+    "audience_question_signal": "Yes — Como emagrecer com caneta sem ficar com aspecto de doente? · Treino evita a flacidez? · Quanto de proteína preciso usando caneta?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2027-01-06): (a) ≥2 tier-1 Brazilian outlets (g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja, Exame, Metrópoles) publish pieces on appearance after pen-driven weight loss ('rosto de Ozempic'/'Ozempic face', flacidez, sagging, lean-mass loss and looks), dated 2026-12-08 or later; (b) the PT X count (query above) reaches ≥30 posts in the 7-day window ending at any checkpoint. Both = HIT; one = PARTIAL; none = MISS.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://x.com/vlucasrocha/status/2128981847397011727",
+     "https://x.com/dridsav/status/2128997943252226396",
+     "https://x.com/lblack_e/status/2128996987915943992",
+     "https://x.com/GDorslen/status/2129773153312194934"
+    ],
+    "key_accounts": [
+     "@vlucasrocha",
+     "@dridsav",
+     "@lblack_e"
+    ],
+    "why_flagged": "Largest-reach PT post in the collector this week (q09, ~11.1M impressions); sweep 12-07 carry item 2.",
+    "ProfileA_relevance": 70,
+    "ProfileB_relevance": 30,
+    "merged_from": [
+     "Sweep 12-07 carry item 2 (caneta × dieta/treino)",
+     "x_propagation 12-07 'What people are saying'"
+    ],
+    "scan_notes": "Impressions as fetched by the collector 05–07/12. Avoid stigma framing: indication and dose are medical; the nutritionist's levers are intake adequacy, protein distribution and RT referral. Related, not rewritten: NT-2026-11-16-02 (T-REx RT × tirzepatide RCT), NT-2026-11-02-05 ('40% is muscle' reframing), NT-2026-11-16-05 ('caneta para o verão'), NT-2026-09-14-09 (aesthetic concerns → collagen), NT-2026-09-14-05 (GLP-1 users who never lift).",
+    "first_detected_date": "2026-12-04",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-07-06",
+    "topic": "Debate de aparência “caneta × dieta e treino” em PT — @vlucasrocha (04/12, ~11,1 milhões de impressões): “é muito fácil notar a diferença do processo do emagrecimento gradual com muito treino, dieta e disciplina e com o uso de canetas”; as respostas se dividem entre “aspecto de doente” depois das canetas (@lblack_e ~8,5 mil) e “dá pra emagrecer bonito com caneta, o povo só não se exercita” (@dridsav ~117 mil); usuários dizem que um produto “não degrada a massa muscular … não dá aquele aspecto de morto” (não verificado, 07/12); eco em EN “Ozempic apparently only burns muscle”; Medscape (04/12, segundo a varredura de 12-04): 25–40% da perda de peso com GLP-1 pode ser massa magra",
+    "canonical_topic_name": "Por que algumas pessoas ficam com “aspecto de doente” depois de emagrecer rápido com caneta (velocidade, perda de massa magra e de gordura facial, ingestão baixa) e o que nutrição + treino resistido podem ou não mudar — sem estigmatizar quem usa caneta",
+    "source_market": "BR (nativo) com eco em EN",
+    "origin_community": "Público geral do X brasileiro (post viral de comparação e cadeias de respostas)",
+    "origin_type": "Debate social (viral)",
+    "source_layer": "Propagação",
+    "stage": "Brazil Growing",
+    "velocity": "X PT (caneta OR canetas OR mounjaro OR ozempic) × (“aspecto de doente” OR “cara de doente” OR “rosto de ozempic” OR “ozempic face” OR flacidez OR flácida OR “emagrecer bonito” OR “aspecto de morto”), sem RTs, dias UTC 30/11*–07/12* (primeiro bucket a partir de 12:00Z, último parcial até ~11:52Z); leitura ao vivo em 2026-12-07 ~08:52 SP: 0;4;2;1;3;9;0;1 (20/7d) — a contagem por frase é pequena mesmo com um post chegando a ~11,1 milhões de impressões (a maioria das respostas usa outras palavras). q09 do stream (caneta emagrecedora PT) no teto ou perto dos 50 posts em 01–05/12",
+    "reach": "Altíssimo em um post; baixo no nível de frase",
+    "novelty": "Baixa-média — o “rosto de Ozempic” é conhecido; o novo é a escala do debate de comparação em PT",
+    "persistence_estimate": "Média — volta com o verão e com posts de emagrecimento de famosos",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Em picos",
+    "primary_niches": [
+     "nutrição esportiva / composição corporal",
+     "clínica GLP-1",
+     "nutrição estética"
+    ],
+    "evidence_temperature": "Mista — a fração de massa magra na perda de peso com GLP-1 é documentada (faixa varia por estudo); “aspecto de doente” é percepção; alegações de produto nas respostas não foram verificadas",
+    "misinformation_risk": "Alta — “caneta só queima músculo”, “o remédio X não tira músculo”, “quem usa caneta fica sempre com cara de doente”",
+    "audience_question_signal": "Sim — Como emagrecer com caneta sem ficar com aspecto de doente? · Treino evita a flacidez? · Quanto de proteína preciso usando caneta?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2027-01-06): (a) ≥2 veículos brasileiros de primeira linha (g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja, Exame, Metrópoles) publicam matérias sobre a aparência depois de emagrecer com caneta (“rosto de Ozempic”/“Ozempic face”, flacidez, pele caída, perda de massa magra e aparência), com data a partir de 2026-12-08; (b) a contagem no X PT (consulta acima) chega a ≥30 posts na janela de 7 dias que termina em algum checkpoint. As duas = HIT; uma = PARTIAL; nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://x.com/vlucasrocha/status/2128981847397011727",
+     "https://x.com/dridsav/status/2128997943252226396",
+     "https://x.com/lblack_e/status/2128996987915943992",
+     "https://x.com/GDorslen/status/2129773153312194934"
+    ],
+    "key_accounts": [
+     "@vlucasrocha",
+     "@dridsav",
+     "@lblack_e"
+    ],
+    "why_flagged": "Post em PT de maior alcance no coletor nesta semana (q09, ~11,1 milhões de impressões); item 2 a levar da varredura de 12-07.",
+    "ProfileA_relevance": 70,
+    "ProfileB_relevance": 30,
+    "merged_from": [
+     "Varredura 12-07, item 2 a levar (caneta × dieta/treino)",
+     "x_propagation 12-07, “O que as pessoas estão dizendo”"
+    ],
+    "scan_notes": "Impressões conforme coletadas pelo coletor em 05–07/12. Evitar enquadramento estigmatizante: indicação e dose são atos médicos; as alavancas do nutricionista são adequação da ingestão, distribuição de proteína e encaminhamento para treino resistido. Relacionadas, não reescritas: NT-2026-11-16-02 (RCT T-REx treino resistido × tirzepatida), NT-2026-11-02-05 (reenquadramento do “40% é músculo”), NT-2026-11-16-05 (“caneta para o verão”), NT-2026-09-14-09 (preocupações estéticas → colágeno), NT-2026-09-14-05 (usuários de GLP-1 que nunca treinam).",
+    "first_detected_date": "2026-12-04",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "translation": {
+    "translated_at": "2026-12-07T09:40:00-03:00",
+    "source_file": "trends/NT-2026-12-07-06.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-07-06",
+    "topic": "'Caneta × dieta e treino' appearance debate in PT — @vlucasrocha (04/12, ~11.1M impressions): 'é muito fácil notar a diferença do processo do emagrecimento gradual com muito treino, dieta e disciplina e com o uso de canetas'; replies split between 'aspecto de doente' after pens (@lblack_e ~8.5k) and 'dá pra emagrecer bonito com caneta, o povo só não se exercita' (@dridsav ~117k); users claim one product 'não degrada a massa muscular … não dá aquele aspecto de morto' (unverified, 07/12); EN echo 'Ozempic apparently only burns muscle'; Medscape (04/12, per sweep 12-04): 25–40% of GLP-1 weight loss can be lean mass",
+    "stage_at_freeze": "Brazil Growing",
+    "prediction_freeze_date": "2026-12-07",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "next_review_date": "2026-12-14",
+    "prediction_status": "frozen",
+    "results": {},
+    "cohort_id": "cohort_012"
+   },
+   "cohort_id": "cohort_012",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-14",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-14"
+  },
+  {
+   "id": "NT-2026-12-07-07",
+   "frozen": {
+    "trend_id": "NT-2026-12-07-07",
+    "topic": "GLP-1 pens and alcohol in Brazilian coverage before the holiday season — O Globo column (Arthur Guerra, 05/12) 'As canetas emagrecedoras podem ajudar a pensar menos em bebida?' (JAMA Psychiatry 2025 phase-2 RCT, n=48, low-dose semaglutide reduced lab alcohol intake, drinks per drinking day and craving; Lancet May 2026 Danish RCT, n=108 with obesity + AUD, plus CBT; not approved for AUD); O Globo 04/11 (US survey: 44.2% of drinking GLP-1 users reported drinking less) and 12/10 (doctors starting to prescribe for alcohol use); Veja Rio column (AJP Jul 2026 oral semaglutide n=50); PT users: 'o mounjaro silencia o cérebro … zero álcool' (@osaudadedoi ~7.6k, 03/12)",
+    "canonical_topic_name": "Pens and drinking over the holidays: what trials show on craving/intake, why it is not an approved alcohol treatment, alcohol + GLP-1 tolerance (nausea, hypoglycemia risk with other drugs, dehydration), and counseling for end-of-year parties",
+    "source_market": "US/EU research → BR (Native coverage)",
+    "origin_community": "O Globo health (column + news), Veja Rio; JAMA Psychiatry, The Lancet, AJP; PT X users",
+    "origin_type": "Research + mainstream explainer",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (caneta OR canetas OR mounjaro OR ozempic OR semaglutida OR tirzepatida) × (álcool OR alcoolismo OR \"vontade de beber\" OR cerveja), no RTs, UTC days 30/11*–07/12* (first bucket from 12:00Z, last partial to ~11:52Z); live read 2026-12-07 ~08:52 SP: 3;5;3;4;1;2;6;3 (27/7d); @JornalOGlobo post of the column ~4.2k impressions (06/12)",
+    "reach": "Medium in news (O Globo repeatedly), low social",
+    "novelty": "Medium — evidence base growing (2025–2026 RCTs) but approvals absent",
+    "persistence_estimate": "Medium — seasonal (holidays/Carnival) + trial readouts",
+    "brazil_presence": "Present (coverage)",
+    "brazil_momentum": "Slow build",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "behavioral nutrition",
+     "alcohol & seasonal counseling"
+    ],
+    "evidence_temperature": "Medium — small/short RCTs with craving and intake outcomes; no AUD indication anywhere in the sources read",
+    "misinformation_risk": "Medium — 'caneta cura alcoolismo', 'com caneta posso beber sem engordar', 'caneta corta o efeito do álcool'",
+    "audience_question_signal": "Expected (seasonal) — Posso beber usando caneta? · A caneta tira a vontade de beber? · Álcool atrapalha o emagrecimento com caneta?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-06): (a) ≥2 tier-1 Brazilian outlets (g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja, Exame, Metrópoles) publish pieces on GLP-1 pens and alcohol (craving, drinking while on pens, holiday advice), dated 2026-12-08 or later; (b) the PT X count (query above) reaches ≥40 posts in the 7-day window ending at any checkpoint. Both = HIT; one = PARTIAL; none = MISS.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://oglobo.globo.com/saude/arthur-guerra/post/2026/12/as-canetas-emagrecedoras-podem-ajudar-a-pensar-menos-em-bebida.ghtml",
+     "https://oglobo.globo.com/saude/noticia/2026/11/04/quase-metade-dos-usuarios-de-canetas-emagrecedoras-diz-ter-ingerido-menos-bebidas-alcoolicas-durante-o-tratamento.ghtml",
+     "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2829811",
+     "https://vejario.abril.com.br/coluna/analice-gigliotti/as-canetas-de-emagrecimento-podem-ajudar-a-controlar-o-consumo-de-alcool/",
+     "https://x.com/osaudadedoi/status/2128633790566150221"
+    ],
+    "key_accounts": [
+     "@JornalOGlobo",
+     "@osaudadedoi"
+    ],
+    "why_flagged": "New O Globo column (05/12, sweep 12-07 x_propagation) on a topic with three O Globo pieces in two months; seasonal relevance with NT-2026-11-29-05 (sweeteners in ready-to-drink alcoholic beverages).",
+    "ProfileA_relevance": 10,
+    "ProfileB_relevance": 25,
+    "merged_from": [
+     "x_propagation 12-07 (@JornalOGlobo 06/12)",
+     "Stream q03 (@osaudadedoi 03/12)"
+    ],
+    "scan_notes": "Low-priority watch trend. Lancet (May 2026) and AJP (Jul 2026) trials are as summarized by the Veja Rio column — not read directly. The JAMA Psychiatry abstract was read 2026-12-07. Related, not rewritten: NT-2026-11-29-05 (alcoholic RTD sweeteners), NT-2026-09-28-06 (off-ramp/regain). No prior GLP-1 × alcohol trend in cohorts 001–011.",
+    "first_detected_date": "2026-12-05",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-07-07",
+    "topic": "Canetas GLP-1 e álcool na cobertura brasileira antes das festas — coluna do O Globo (Arthur Guerra, 05/12) “As canetas emagrecedoras podem ajudar a pensar menos em bebida?” (RCT de fase 2 na JAMA Psychiatry 2025, n=48: semaglutida em dose baixa reduziu o consumo de álcool em laboratório, as doses por dia de consumo e a fissura; RCT dinamarquês na Lancet, maio/2026, n=108 com obesidade + TUA, mais TCC; não aprovada para TUA); O Globo 04/11 (pesquisa nos EUA: 44,2% dos usuários de GLP-1 que bebiam relataram beber menos) e 12/10 (médicos começando a prescrever para álcool); coluna da Veja Rio (AJP jul/2026, semaglutida oral n=50); usuários em PT: “o mounjaro silencia o cérebro … zero álcool” (@osaudadedoi ~7,6 mil, 03/12)",
+    "canonical_topic_name": "Canetas e bebida nas festas: o que os ensaios mostram sobre fissura/consumo, por que não é tratamento aprovado para álcool, álcool + tolerância ao GLP-1 (náusea, risco de hipoglicemia com outros remédios, desidratação) e orientação para as festas de fim de ano",
+    "source_market": "Pesquisa EUA/UE → BR (cobertura nativa)",
+    "origin_community": "O Globo saúde (coluna + notícias), Veja Rio; JAMA Psychiatry, The Lancet, AJP; usuários do X PT",
+    "origin_type": "Pesquisa + matéria explicativa da grande imprensa",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (caneta OR canetas OR mounjaro OR ozempic OR semaglutida OR tirzepatida) × (álcool OR alcoolismo OR “vontade de beber” OR cerveja), sem RTs, dias UTC 30/11*–07/12* (primeiro bucket a partir de 12:00Z, último parcial até ~11:52Z); leitura ao vivo em 2026-12-07 ~08:52 SP: 3;5;3;4;1;2;6;3 (27/7d); post do @JornalOGlobo com a coluna ~4,2 mil impressões (06/12)",
+    "reach": "Médio no noticiário (O Globo várias vezes), baixo no social",
+    "novelty": "Média — base de evidência crescendo (RCTs de 2025–2026), mas sem aprovações",
+    "persistence_estimate": "Média — sazonal (festas/Carnaval) + resultados de ensaios",
+    "brazil_presence": "Presente (cobertura)",
+    "brazil_momentum": "Construção lenta",
+    "primary_niches": [
+     "GLP-1 / clínica de obesidade",
+     "nutrição comportamental",
+     "álcool e orientação sazonal"
+    ],
+    "evidence_temperature": "Média — RCTs pequenos/curtos com desfechos de fissura e consumo; nenhuma indicação para TUA em lugar algum nas fontes lidas",
+    "misinformation_risk": "Média — “caneta cura alcoolismo”, “com caneta posso beber sem engordar”, “caneta corta o efeito do álcool”",
+    "audience_question_signal": "Esperado (sazonal) — Posso beber usando caneta? · A caneta tira a vontade de beber? · Álcool atrapalha o emagrecimento com caneta?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-06): (a) ≥2 veículos brasileiros de primeira linha (g1, Folha, Estadão, O Globo, UOL/VivaBem, CNN Brasil, Veja, Exame, Metrópoles) publicam matérias sobre canetas GLP-1 e álcool (fissura, beber usando caneta, orientações para as festas), com data a partir de 2026-12-08; (b) a contagem no X PT (consulta acima) chega a ≥40 posts na janela de 7 dias que termina em algum checkpoint. As duas = HIT; uma = PARTIAL; nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-14 · +14 2026-12-21 · +30 2027-01-06",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://oglobo.globo.com/saude/arthur-guerra/post/2026/12/as-canetas-emagrecedoras-podem-ajudar-a-pensar-menos-em-bebida.ghtml",
+     "https://oglobo.globo.com/saude/noticia/2026/11/04/quase-metade-dos-usuarios-de-canetas-emagrecedoras-diz-ter-ingerido-menos-bebidas-alcoolicas-durante-o-tratamento.ghtml",
+     "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2829811",
+     "https://vejario.abril.com.br/coluna/analice-gigliotti/as-canetas-de-emagrecimento-podem-ajudar-a-controlar-o-consumo-de-alcool/",
+     "https://x.com/osaudadedoi/status/2128633790566150221"
+    ],
+    "key_accounts": [
+     "@JornalOGlobo",
+     "@osaudadedoi"
+    ],
+    "why_flagged": "Nova coluna do O Globo (05/12, x_propagation de 12-07) num tema com três matérias do O Globo em dois meses; relevância sazonal junto com a NT-2026-11-29-05 (edulcorantes em bebidas alcoólicas prontas).",
+    "ProfileA_relevance": 10,
+    "ProfileB_relevance": 25,
+    "merged_from": [
+     "x_propagation 12-07 (@JornalOGlobo 06/12)",
+     "q03 do stream (@osaudadedoi 03/12)"
+    ],
+    "scan_notes": "Tendência de observação de baixa prioridade. Os ensaios da Lancet (maio/2026) e do AJP (jul/2026) estão conforme o resumo da coluna da Veja Rio — não lidos diretamente. O resumo da JAMA Psychiatry foi lido em 2026-12-07. Relacionadas, não reescritas: NT-2026-11-29-05 (edulcorantes em drinks prontos), NT-2026-09-28-06 (saída/reganho). Não há tendência anterior de GLP-1 × álcool nas coortes 001–011.",
+    "first_detected_date": "2026-12-05",
+    "latest_observation_date": "2026-12-07",
+    "prediction_freeze_date": "2026-12-07",
+    "next_review_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_012"
+   },
+   "translation": {
+    "translated_at": "2026-12-07T09:40:00-03:00",
+    "source_file": "trends/NT-2026-12-07-07.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-07-07",
+    "topic": "GLP-1 pens and alcohol in Brazilian coverage before the holiday season — O Globo column (Arthur Guerra, 05/12) 'As canetas emagrecedoras podem ajudar a pensar menos em bebida?' (JAMA Psychiatry 2025 phase-2 RCT, n=48, low-dose semaglutide reduced lab alcohol intake, drinks per drinking day and craving; Lancet May 2026 Danish RCT, n=108 with obesity + AUD, plus CBT; not approved for AUD); O Globo 04/11 (US survey: 44.2% of drinking GLP-1 users reported drinking less) and 12/10 (doctors starting to prescribe for alcohol use); Veja Rio column (AJP Jul 2026 oral semaglutide n=50); PT users: 'o mounjaro silencia o cérebro … zero álcool' (@osaudadedoi ~7.6k, 03/12)",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-12-07",
+    "review_dates": {
+     "plus_7": "2026-12-14",
+     "plus_14": "2026-12-21",
+     "plus_30": "2027-01-06"
+    },
+    "next_review_date": "2026-12-14",
+    "prediction_status": "frozen",
+    "results": {},
+    "cohort_id": "cohort_012"
+   },
+   "cohort_id": "cohort_012",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-14",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-06",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-14"
   }
  ],
  "general_observations": [
@@ -41480,7 +42784,7 @@
   }
  ],
  "counts": {
-  "trends": 103,
+  "trends": 110,
   "reviews": 285,
   "observations": 340
  },
