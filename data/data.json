@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T10:09:12-03:00",
+ "generated_at": "2026-12-14T09:04:38-03:00",
  "generated_tz": "America/Sao_Paulo",
- "build_date": "2026-12-13",
+ "build_date": "2026-12-14",
  "store": {
   "path": "/workspace/nutritrend"
  },
@@ -15,9 +15,9 @@
    "HIT": 29,
    "PARTIAL": 52,
    "MISS": 7,
-   "ANALYZING": 22
+   "ANALYZING": 31
   },
-  "total": 110,
+  "total": 119,
   "hit_rate": 0.8056,
   "hit_rate_hits": 29,
   "hit_rate_denominator": 36
@@ -541,6 +541,47 @@
     "NT-2026-12-07-05",
     "NT-2026-12-07-06",
     "NT-2026-12-07-07"
+   ],
+   "final": false
+  },
+  {
+   "cohort_id": "cohort_013",
+   "cohort_date": "2026-12-14",
+   "Radar_version": "Radar v0.1",
+   "Score_version": "NutriTrend Score v0.1",
+   "review_cadence_days": [
+    7,
+    14,
+    30
+   ],
+   "_source_file": "reviews/schedule_cohort_013.json",
+   "frozen_date": "2026-12-14",
+   "next_review_date": "2026-12-21",
+   "overdue": 0,
+   "reviews_count": 0,
+   "summary": {
+    "counts": {
+     "HIT": 0,
+     "PARTIAL": 0,
+     "MISS": 0,
+     "ANALYZING": 9
+    },
+    "total": 9,
+    "hit_rate": null,
+    "hit_rate_hits": 0,
+    "hit_rate_denominator": 0
+   },
+   "latest_checkpoint": null,
+   "trend_ids": [
+    "NT-2026-12-14-01",
+    "NT-2026-12-14-02",
+    "NT-2026-12-14-03",
+    "NT-2026-12-14-04",
+    "NT-2026-12-14-05",
+    "NT-2026-12-14-06",
+    "NT-2026-12-14-07",
+    "NT-2026-12-14-08",
+    "NT-2026-12-14-09"
    ],
    "final": false
   }
@@ -44564,6 +44605,1603 @@
     }
    ],
    "next_checkpoint": "2026-12-21"
+  },
+  {
+   "id": "NT-2026-12-14-01",
+   "frozen": {
+    "trend_id": "NT-2026-12-14-01",
+    "topic": "Next-generation obesity pens reach Brazil's regulatory pipeline — Novo Nordisk (press release 08/12) submitted CagriSema (fixed-dose cagrilintide, a long-acting amylin analogue, + semaglutide, once-weekly injection) to Anvisa for adults with obesity or overweight, based on REDEFINE 1/2 (~4,600 participants): mean weight loss 23% at week 68 among adherent participants vs 2.3% placebo (20.4% vs 3.0% treatment-policy estimand); FDA filing Dec/2025 still not approved; no Anvisa timeline (g1 11/12, UOL 09/12, Veja 09/12, Olhar Digital 11/12). Same week, Lilly topline TRIUMPH-5 (07/12): retatrutide −25.7% vs tirzepatide −20.3% at 80 weeks, discontinuation for adverse events 7.9% vs 3.9% (Lilly; Fierce Biotech; AJMC), echoed in BR by O Globo/InfoMoney 12/12 ('mais efeitos colaterais que Mounjaro') while illegal retatrutide circulates in Brazil",
+    "canonical_topic_name": "Next-gen pens (amylin combos, triple agonists): what CagriSema's Anvisa filing and the retatrutide head-to-head data mean for patients — nothing approved yet, bigger and faster weight loss raises the stakes for protein, lean mass, GI tolerance and micronutrient intake, and why 'retatrutida' sold today is illegal",
+    "source_market": "BR (Native regulatory event) + global pharma pipeline",
+    "origin_community": "Novo Nordisk Brasil; Anvisa (filing); g1, UOL, Veja, Olhar Digital; Eli Lilly; O Globo, InfoMoney",
+    "origin_type": "Regulatory filing (new drug registration request) + phase 3 topline data",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (cagrisema OR cagrilintida OR retatrutida OR \"TRIUMPH-5\"), no RTs, live read 2026-12-14 ~08:55 SP (connector x get_posts_counts_recent, UTC days 07/12*–14/12*, first bucket from 12:00Z, last partial to ~11:56Z; raw: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 28;7;10;10;11;15;6;2 (89/7d; dominated by retatrutide). CagriSema-only (sweep 12-14, cagrisema/cagrilintida PT) 0/0/1/1/4/1/0/0 = 7/7d; retatrutida PT (sweep 12-14) 82/7d, peak 07/12",
+    "reach": "Medium in news (g1 post ~28.9k impressions per stream), low social for CagriSema",
+    "novelty": "Medium-High — first amylin-combination pen filed in Brazil; first head-to-head win over tirzepatide",
+    "persistence_estimate": "Medium — regulatory review is long (FDA still pending after ~12 months); peaks expected at FDA decision or Anvisa milestones",
+    "brazil_presence": "Present/Native (filing) — product not available",
+    "brazil_momentum": "Event-driven; low organic conversation",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "body composition / lean mass",
+     "patient safety (gray market)"
+    ],
+    "evidence_temperature": "Strong for the filing (company release + multiple outlets); efficacy figures are sponsor-reported (REDEFINE published phase 3; TRIUMPH-5 topline only, not peer-reviewed); Anvisa review timeline Unknown",
+    "misinformation_risk": "Medium-High — 'CagriSema já chegou', 'retatrutida é a nova caneta liberada', 'perde 25% sem dieta'",
+    "audience_question_signal": "Expected — Quando chega o CagriSema? É melhor que o Mounjaro? Retatrutida já pode? Preciso de mais proteína com essas canetas novas?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-13): (a) ≥2 Brazilian tier-1/national outlets (g1, Folha, O Globo, UOL, Estadão, CNN Brasil, Veja, Metrópoles, Exame) publish new pieces centred on CagriSema dated 2026-12-15 or later; (b) Anvisa does NOT approve CagriSema by 2027-01-13 (no registration published in DOU/Anvisa news); (c) the PT X CagriSema-only count (cagrisema OR cagrilintida) lang:pt -is:retweet stays below 100 posts in the 7-day window ending at each checkpoint (+7, +14, +30) — i.e., the filing stays a news/clinic topic, not a social wave. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://www.novonordisk.com.br/noticias-e-imprensa/busca-noticias/novo-submete-cagrisema-a-aprovacao-da-anvisa-para-o-tratamento-da-obesidade.html",
+     "https://g1.globo.com/saude/noticia/2026/12/11/dona-do-ozempic-pede-a-anvisa-registro-de-caneta-para-competir-com-o-mounjaro-pacientes-perderam-em-media-23percent-do-peso-em-estudo.ghtml",
+     "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/09/novo-nordisk-pede-a-anvisa-aprovacao-de-novo-remedio-contra-obesidade.ghtm",
+     "https://veja.abril.com.br/saude/novo-nordisk-pede-registro-de-caneta-contra-obesidade-com-potencial-de-reduzir-23-do-peso/",
+     "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+     "https://oglobo.globo.com/saude/noticia/2026/12/12/retatrutida-nova-caneta-emagrecedora-provoca-mais-efeitos-colaterais-que-mounjaro.ghtml"
+    ],
+    "key_accounts": [
+     "@g1",
+     "@JornalOGlobo",
+     "@infomoney"
+    ],
+    "why_flagged": "Radar sweep 12-14 item 2: topic new to the store (no CagriSema mention in trends/discovery); TRIUMPH-5 adds a second next-gen data point the same week.",
+    "ProfileA_relevance": 20,
+    "ProfileB_relevance": 35,
+    "merged_from": [
+     "Sweep 12-14 item 2 (CagriSema submitted to Anvisa)",
+     "Sweep 12-11 item 3 / 12-14 item 4 (retatrutide side effects, Metrópoles/O Globo)",
+     "Web search 2026-12-14 (Lilly TRIUMPH-5 topline 07/12)"
+    ],
+    "scan_notes": "Novo Nordisk BR release, g1 (11/12) and UOL (09/12) read via search snippets/pages 2026-12-14; Lilly TRIUMPH-5 figures from Lilly/Fierce/AJMC snippets (topline, efficacy estimand). Related, not rewritten: NT-2026-09-09-09 (next-gen incretins × muscle; TRIUMPH chatter), NT-2026-11-16-01 / NT-2026-10-12-03 / NT-2026-09-28-08 (illegal retatrutide), NT-2026-12-07-01 (national semaglutide obesity label). Orforglipron/Foundayo DM2 approval (FDA 11/12) kept as context only (NT-2026-10-12-08).",
+    "first_detected_date": "2026-12-08",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-14-01",
+    "topic": "Canetas de nova geração chegam ao pipeline regulatório brasileiro — a Novo Nordisk (comunicado de 08/12) submeteu à Anvisa o CagriSema (combinação em dose fixa de cagrilintida, análogo de amilina de longa ação, + semaglutida, injeção semanal) para adultos com obesidade ou sobrepeso, com base no REDEFINE 1/2 (~4.600 participantes): perda média de 23% do peso na semana 68 entre os aderentes contra 2,3% no placebo (20,4% contra 3,0% no estimando de política de tratamento); pedido na FDA de dez/2025 ainda não aprovado; sem prazo da Anvisa (g1 11/12, UOL 09/12, Veja 09/12, Olhar Digital 11/12). Na mesma semana, resultados preliminares do TRIUMPH-5 da Lilly (07/12): retatrutida −25,7% contra tirzepatida −20,3% em 80 semanas, descontinuação por eventos adversos 7,9% contra 3,9% (Lilly; Fierce Biotech; AJMC), ecoados no Brasil por O Globo/InfoMoney 12/12 (“mais efeitos colaterais que Mounjaro”) enquanto retatrutida ilegal circula no país",
+    "canonical_topic_name": "Canetas de nova geração (combinações com amilina, agonistas triplos): o que o pedido do CagriSema na Anvisa e os dados do confronto direto da retatrutida significam para os pacientes — nada aprovado ainda; perda de peso maior e mais rápida aumenta a importância de proteína, massa magra, tolerância GI e ingestão de micronutrientes; e por que a “retatrutida” vendida hoje é ilegal",
+    "source_market": "BR (evento regulatório nativo) + pipeline farmacêutico global",
+    "origin_community": "Novo Nordisk Brasil; Anvisa (pedido); g1, UOL, Veja, Olhar Digital; Eli Lilly; O Globo, InfoMoney",
+    "origin_type": "Pedido regulatório (registro de novo medicamento) + dados preliminares de fase 3",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (cagrisema OR cagrilintida OR retatrutida OR \"TRIUMPH-5\"), sem RTs, leitura ao vivo em 2026-12-14 ~08:55 SP (conector x get_posts_counts_recent, dias UTC 07/12*–14/12*, primeiro bucket a partir de 12:00Z, último parcial até ~11:56Z; bruto: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 28;7;10;10;11;15;6;2 (89/7d; dominado por retatrutida). Só CagriSema (varredura 12-14, cagrisema/cagrilintida PT) 0/0/1/1/4/1/0/0 = 7/7d; retatrutida PT (varredura 12-14) 82/7d, pico em 07/12",
+    "reach": "Médio no noticiário (post do g1 com ~28,9 mil impressões, segundo o stream), baixo no social para o CagriSema",
+    "novelty": "Média-alta — primeira caneta com combinação de amilina pedida no Brasil; primeira vitória em confronto direto contra a tirzepatida",
+    "persistence_estimate": "Média — a análise regulatória é longa (FDA ainda pendente após ~12 meses); picos esperados na decisão da FDA ou em marcos da Anvisa",
+    "brazil_presence": "Presente/nativo (pedido) — produto não disponível",
+    "brazil_momentum": "Movido a eventos; pouca conversa orgânica",
+    "primary_niches": [
+     "clínica GLP-1 / obesidade",
+     "composição corporal / massa magra",
+     "segurança do paciente (mercado cinza)"
+    ],
+    "evidence_temperature": "Forte para o pedido (comunicado da empresa + vários veículos); números de eficácia informados pelo patrocinador (REDEFINE fase 3 publicado; TRIUMPH-5 só resultado preliminar, sem revisão por pares); prazo da Anvisa desconhecido",
+    "misinformation_risk": "Média-alta — “CagriSema já chegou”, “retatrutida é a nova caneta liberada”, “perde 25% sem dieta”",
+    "audience_question_signal": "Esperado — Quando chega o CagriSema? É melhor que o Mounjaro? Retatrutida já pode? Preciso de mais proteína com essas canetas novas?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-13): (a) ≥2 veículos brasileiros tier-1/nacionais (g1, Folha, O Globo, UOL, Estadão, CNN Brasil, Veja, Metrópoles, Exame) publicam novas matérias centradas no CagriSema com data a partir de 2026-12-15; (b) a Anvisa NÃO aprova o CagriSema até 2027-01-13 (nenhum registro publicado no DOU/notícias da Anvisa); (c) a contagem no X PT só de CagriSema (cagrisema OR cagrilintida) lang:pt -is:retweet fica abaixo de 100 posts na janela de 7 dias que termina em cada checkpoint (+7, +14, +30) — ou seja, o pedido continua tema de noticiário/clínica, não onda social. As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://www.novonordisk.com.br/noticias-e-imprensa/busca-noticias/novo-submete-cagrisema-a-aprovacao-da-anvisa-para-o-tratamento-da-obesidade.html",
+     "https://g1.globo.com/saude/noticia/2026/12/11/dona-do-ozempic-pede-a-anvisa-registro-de-caneta-para-competir-com-o-mounjaro-pacientes-perderam-em-media-23percent-do-peso-em-estudo.ghtml",
+     "https://noticias.uol.com.br/saude/ultimas-noticias/redacao/2026/12/09/novo-nordisk-pede-a-anvisa-aprovacao-de-novo-remedio-contra-obesidade.ghtm",
+     "https://veja.abril.com.br/saude/novo-nordisk-pede-registro-de-caneta-contra-obesidade-com-potencial-de-reduzir-23-do-peso/",
+     "https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs",
+     "https://oglobo.globo.com/saude/noticia/2026/12/12/retatrutida-nova-caneta-emagrecedora-provoca-mais-efeitos-colaterais-que-mounjaro.ghtml"
+    ],
+    "key_accounts": [
+     "@g1",
+     "@JornalOGlobo",
+     "@infomoney"
+    ],
+    "why_flagged": "Varredura 12-14, item 2: tema novo no store (nenhuma menção a CagriSema em trends/discovery); o TRIUMPH-5 acrescenta um segundo dado de nova geração na mesma semana.",
+    "ProfileA_relevance": 20,
+    "ProfileB_relevance": 35,
+    "merged_from": [
+     "Varredura 12-14, item 2 (CagriSema submetido à Anvisa)",
+     "Varredura 12-11, item 3 / 12-14, item 4 (efeitos colaterais da retatrutida, Metrópoles/O Globo)",
+     "Busca web 2026-12-14 (resultados preliminares do TRIUMPH-5 da Lilly, 07/12)"
+    ],
+    "scan_notes": "Comunicado da Novo Nordisk BR, g1 (11/12) e UOL (09/12) lidos por trechos de busca/páginas em 2026-12-14; números do TRIUMPH-5 a partir de trechos de Lilly/Fierce/AJMC (resultado preliminar, estimando de eficácia). Relacionadas, não reescritas: NT-2026-09-09-09 (incretinas de nova geração × músculo; conversa sobre TRIUMPH), NT-2026-11-16-01 / NT-2026-10-12-03 / NT-2026-09-28-08 (retatrutida ilegal), NT-2026-12-07-01 (semaglutida nacional com obesidade em bula). Aprovação do orforglipron/Foundayo para DM2 (FDA 11/12) mantida só como contexto (NT-2026-10-12-08).",
+    "first_detected_date": "2026-12-08",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "translation": {
+    "translated_at": "2026-12-14T09:45:00-03:00",
+    "source_file": "trends/NT-2026-12-14-01.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-14-01",
+    "topic": "Next-generation obesity pens reach Brazil's regulatory pipeline — Novo Nordisk (press release 08/12) submitted CagriSema (fixed-dose cagrilintide, a long-acting amylin analogue, + semaglutide, once-weekly injection) to Anvisa for adults with obesity or overweight, based on REDEFINE 1/2 (~4,600 participants): mean weight loss 23% at week 68 among adherent participants vs 2.3% placebo (20.4% vs 3.0% treatment-policy estimand); FDA filing Dec/2025 still not approved; no Anvisa timeline (g1 11/12, UOL 09/12, Veja 09/12, Olhar Digital 11/12). Same week, Lilly topline TRIUMPH-5 (07/12): retatrutide −25.7% vs tirzepatide −20.3% at 80 weeks, discontinuation for adverse events 7.9% vs 3.9% (Lilly; Fierce Biotech; AJMC), echoed in BR by O Globo/InfoMoney 12/12 ('mais efeitos colaterais que Mounjaro') while illegal retatrutide circulates in Brazil",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "next_review_date": "2026-12-21",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_013"
+   },
+   "cohort_id": "cohort_013",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-21"
+  },
+  {
+   "id": "NT-2026-12-14-02",
+   "frozen": {
+    "trend_id": "NT-2026-12-14-02",
+    "topic": "Brazil's first sugary-drink tax is about to start — Congress concluded the vote on PL 6.155/2026 (ajuste fiscal) on 11/12 (Câmara 09/12; Senate texto-base 10/12, 47×25), incorporating MP 1.399/2026 (DOU 04/11): Imposto Seletivo ('imposto do pecado') at 2.6% on sugary drinks classified under NCM 2202.10.00, 4.2% on malt beers, 8% wines/fermented, up to 24% other spirits, from 02/02/2027 (transitional regime for 2027; Executive must send 2028+ rates by 31/05/2027); text goes to presidential sanction, vetoes possible (Agência Câmara 10/12; Retributária 11/12; Contábeis 10/12; AFABBRA 01/12). Percentages do not translate one-to-one into shelf prices",
+    "canonical_topic_name": "Imposto Seletivo on sugary drinks from February 2027: what is taxed (2.6% on NCM 2202.10.00), what is not (juices/other categories depend on classification), why 2.6% is small vs WHO-style 20% recommendations, and how nutritionists can use the moment for sugar-reduction counselling without overpromising price effects",
+    "source_market": "BR (Native)",
+    "origin_community": "Congresso Nacional (PL 6.155/2026), Ministério da Fazenda (MP 1.399/2026), AFABBRA, tax/accounting press",
+    "origin_type": "Fiscal/regulatory (health-motivated excise tax)",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (\"imposto seletivo\" OR \"imposto do pecado\") (refrigerante OR refrigerantes OR açucaradas OR açúcar OR bebidas), no RTs, live read 2026-12-14 ~08:55 SP (connector x get_posts_counts_recent, UTC days 07/12*–14/12*, first bucket from 12:00Z, last partial to ~11:56Z; raw: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 0;0;5;4;5;26;6;2 (48/7d; peak 12/12 after the Congress vote)",
+    "reach": "Medium in economic/tax press; low in health press so far",
+    "novelty": "High — first federal excise targeted at sugary drinks takes effect in 2027",
+    "persistence_estimate": "High — sanction, February start, 2028 rates bill by May 2027 keep it alive",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Event-driven (sanction → 02/02/2027 start)",
+    "primary_niches": [
+     "public health nutrition",
+     "pediatrics / school nutrition",
+     "food policy"
+    ],
+    "evidence_temperature": "Strong for the legislative steps and the 2.6% rate (MP text + Agência Câmara + trade press); sanction/vetoes pending; price impact Unknown",
+    "misinformation_risk": "Medium — 'refrigerante vai ficar 26% mais caro', 'suco natural também paga', 'imposto não muda nada'",
+    "audience_question_signal": "Expected — O refrigerante vai ficar mais caro? Refrigerante zero paga? Suco de caixinha entra?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-13): (a) PL 6.155/2026 is sanctioned and published in the DOU keeping a 2.6% Imposto Seletivo rate for NCM 2202.10.00 (no veto removing sugary drinks); (b) ≥2 Brazilian general/health outlets publish pieces dated 2026-12-15 or later framing the tax's effect on refrigerante prices or consumption/health; (c) ≥1 health organisation (e.g., ACT Promoção da Saúde, Idec, SBP, CFN/CRN, Ministério da Saúde, Opas/OMS Brasil) issues a public statement or note on the sugary-drink rate dated 2026-12-15 or later. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+     "https://retributaria.com/imposto-seletivo-2027-aliquotas-aprovadas/",
+     "https://www.contabeis.com.br/noticias/81678/imposto-seletivo-camara-incorpora-regras-para-2027/",
+     "https://afabbra.org.br/noticias/mp-do-imposto-seletivo-avanca-no-congresso-e-mantem-aliquota-de-26-para-bebidas-acucaradas-em-2027",
+     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm",
+     "https://www.ocafezinho.com/2026-12-11/senado-aprova-texto-base-com-as-regras-do-imposto-do-pecado-para-2027/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Found in today's discovery (BR policy scan); no prior mention of Imposto Seletivo in trends/ or discovery/. Health-motivated tax with a fixed start date inside the review window's horizon.",
+    "ProfileA_relevance": 5,
+    "ProfileB_relevance": 15,
+    "merged_from": [
+     "Web search 2026-12-14 (MP 1.399/2026, PL 6.155/2026)"
+    ],
+    "scan_notes": "Retributária and Contábeis pages read in full 2026-12-14; AFABBRA page read; Agência Câmara and Senate items via search snippets only. Senate vote count (47×25) from O Cafezinho snippet, not the Senate record. Retributária cites an Agência Senado headline that the bill returned to the Câmara after the Senate vote and a UOL headline that the Câmara concluded the vote; Retributária states Congress concluded on 11/12 and the text goes to sanction. Sanction date and any vetoes: Unknown. Related, not rewritten: NT-2026-11-29-05 (sweetened RTD cocktails), NT-2026-12-07-05 (UPF out of school canteens).",
+    "first_detected_date": "2026-12-14",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-14-02",
+    "topic": "O primeiro imposto sobre bebidas açucaradas do Brasil está para começar — o Congresso concluiu em 11/12 a votação do PL 6.155/2026 (ajuste fiscal) (Câmara 09/12; texto-base no Senado 10/12, 47×25), que incorpora a MP 1.399/2026 (DOU 04/11): Imposto Seletivo (“imposto do pecado”) de 2,6% sobre bebidas açucaradas classificadas na NCM 2202.10.00, 4,2% sobre cervejas de malte, 8% vinhos/fermentados, até 24% demais destilados, a partir de 02/02/2027 (regime transitório para 2027; o Executivo deve enviar as alíquotas de 2028+ até 31/05/2027); o texto segue para sanção presidencial, com possibilidade de vetos (Agência Câmara 10/12; Retributária 11/12; Contábeis 10/12; AFABBRA 01/12). Os percentuais não se traduzem um a um em preço na prateleira",
+    "canonical_topic_name": "Imposto Seletivo sobre bebidas açucaradas a partir de fevereiro de 2027: o que é tributado (2,6% na NCM 2202.10.00), o que não é (sucos/outras categorias dependem da classificação), por que 2,6% é pouco perto das recomendações de ~20% no estilo OMS, e como nutricionistas podem usar o momento para orientar redução de açúcar sem prometer efeito de preço",
+    "source_market": "BR (nativo)",
+    "origin_community": "Congresso Nacional (PL 6.155/2026), Ministério da Fazenda (MP 1.399/2026), AFABBRA, imprensa tributária/contábil",
+    "origin_type": "Fiscal/regulatório (imposto seletivo com motivação de saúde)",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (\"imposto seletivo\" OR \"imposto do pecado\") (refrigerante OR refrigerantes OR açucaradas OR açúcar OR bebidas), sem RTs, leitura ao vivo em 2026-12-14 ~08:55 SP (conector x get_posts_counts_recent, dias UTC 07/12*–14/12*, primeiro bucket a partir de 12:00Z, último parcial até ~11:56Z; bruto: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 0;0;5;4;5;26;6;2 (48/7d; pico em 12/12 após a votação no Congresso)",
+    "reach": "Médio na imprensa econômica/tributária; baixo na imprensa de saúde até agora",
+    "novelty": "Alta — primeiro imposto federal seletivo voltado a bebidas açucaradas entra em vigor em 2027",
+    "persistence_estimate": "Alta — sanção, início em fevereiro e projeto das alíquotas de 2028 até maio de 2027 mantêm o tema vivo",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Movido a eventos (sanção → início em 02/02/2027)",
+    "primary_niches": [
+     "nutrição em saúde pública",
+     "pediatria / alimentação escolar",
+     "políticas alimentares"
+    ],
+    "evidence_temperature": "Forte para as etapas legislativas e a alíquota de 2,6% (texto da MP + Agência Câmara + imprensa especializada); sanção/vetos pendentes; impacto no preço desconhecido",
+    "misinformation_risk": "Média — “refrigerante vai ficar 26% mais caro”, “suco natural também paga”, “imposto não muda nada”",
+    "audience_question_signal": "Esperado — O refrigerante vai ficar mais caro? Refrigerante zero paga? Suco de caixinha entra?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-13): (a) o PL 6.155/2026 é sancionado e publicado no DOU mantendo alíquota de 2,6% do Imposto Seletivo para a NCM 2202.10.00 (sem veto que retire as bebidas açucaradas); (b) ≥2 veículos brasileiros gerais/de saúde publicam matérias com data a partir de 2026-12-15 sobre o efeito do imposto no preço ou no consumo de refrigerante/saúde; (c) ≥1 organização de saúde (ex.: ACT Promoção da Saúde, Idec, SBP, CFN/CRN, Ministério da Saúde, Opas/OMS Brasil) divulga posicionamento ou nota pública sobre a alíquota das bebidas açucaradas com data a partir de 2026-12-15. As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://www.camara.leg.br/noticias/1328149-ajuste-fiscal-aprovado-pela-camara-incorpora-regulamentacao-do-imposto-seletivo",
+     "https://retributaria.com/imposto-seletivo-2027-aliquotas-aprovadas/",
+     "https://www.contabeis.com.br/noticias/81678/imposto-seletivo-camara-incorpora-regras-para-2027/",
+     "https://afabbra.org.br/noticias/mp-do-imposto-seletivo-avanca-no-congresso-e-mantem-aliquota-de-26-para-bebidas-acucaradas-em-2027",
+     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1399.htm",
+     "https://www.ocafezinho.com/2026-12-11/senado-aprova-texto-base-com-as-regras-do-imposto-do-pecado-para-2027/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Encontrado na descoberta de hoje (varredura de políticas BR); nenhuma menção anterior a Imposto Seletivo em trends/ ou discovery/. Imposto com motivação de saúde e data de início fixa dentro do horizonte da janela de revisão.",
+    "ProfileA_relevance": 5,
+    "ProfileB_relevance": 15,
+    "merged_from": [
+     "Busca web 2026-12-14 (MP 1.399/2026, PL 6.155/2026)"
+    ],
+    "scan_notes": "Páginas da Retributária e da Contábeis lidas na íntegra em 2026-12-14; página da AFABBRA lida; itens da Agência Câmara e do Senado só por trechos de busca. Placar no Senado (47×25) a partir de trecho do O Cafezinho, não do registro do Senado. A Retributária cita manchete da Agência Senado de que o projeto voltou à Câmara após a votação no Senado e manchete do UOL de que a Câmara concluiu a votação; a Retributária afirma que o Congresso concluiu em 11/12 e o texto segue para sanção. Data da sanção e eventuais vetos: desconhecidos. Relacionadas, não reescritas: NT-2026-11-29-05 (coquetéis prontos adoçados), NT-2026-12-07-05 (ultraprocessados fora das cantinas escolares).",
+    "first_detected_date": "2026-12-14",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "translation": {
+    "translated_at": "2026-12-14T09:45:00-03:00",
+    "source_file": "trends/NT-2026-12-14-02.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-14-02",
+    "topic": "Brazil's first sugary-drink tax is about to start — Congress concluded the vote on PL 6.155/2026 (ajuste fiscal) on 11/12 (Câmara 09/12; Senate texto-base 10/12, 47×25), incorporating MP 1.399/2026 (DOU 04/11): Imposto Seletivo ('imposto do pecado') at 2.6% on sugary drinks classified under NCM 2202.10.00, 4.2% on malt beers, 8% wines/fermented, up to 24% other spirits, from 02/02/2027 (transitional regime for 2027; Executive must send 2028+ rates by 31/05/2027); text goes to presidential sanction, vetoes possible (Agência Câmara 10/12; Retributária 11/12; Contábeis 10/12; AFABBRA 01/12). Percentages do not translate one-to-one into shelf prices",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "next_review_date": "2026-12-21",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_013"
+   },
+   "cohort_id": "cohort_013",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-21"
+  },
+  {
+   "id": "NT-2026-12-14-03",
+   "frozen": {
+    "trend_id": "NT-2026-12-14-03",
+    "topic": "'Álcool não protege o coração' — the 2026 ACC/AHA multisociety Guideline on the Primary Prevention of Cardiovascular Disease (JACC/Circulation, 10/12; replaces 2019) states alcohol 'even in small quantities, can increase blood pressure' and 'should not be considered a component of heart-healthy behaviors'; new COR 3 No Benefit: initiating alcohol at any level to improve cardiovascular health is not recommended; COR 1: counsel all adults on heavy/binge drinking risks; regular/frequent marijuana use flagged; JACC commentary (Marcus) notes it stops short of recommending abstention. BR echo: g1 12/12 'Álcool não protege o coração e maconha pode aumentar risco de infarto' — arriving right before the holiday season",
+    "canonical_topic_name": "'A taça de vinho pelo coração' is over: how to explain the new ACC/AHA prevention guideline (no heart benefit from starting to drink, BP rises even at low intake, counsel on binge/heavy drinking) in nutrition consults and holiday-season content without moralising",
+    "source_market": "US guideline → BR (Migration)",
+    "origin_community": "ACC/AHA + 7 societies (JACC, Circulation); g1; SF Chronicle, Medical Daily",
+    "origin_type": "Clinical practice guideline (international)",
+    "source_layer": "Propagation",
+    "stage": "Migration Candidate",
+    "velocity": "PT X narrow query (álcool OR alcool OR bebida OR vinho OR cerveja) (coração OR cardiologistas OR cardiovascular OR \"pressão arterial\") (diretriz OR diretrizes OR \"nenhuma dose\" OR \"não protege\"), no RTs, live read 2026-12-14 ~08:55 SP (connector x get_posts_counts_recent, UTC days 07/12*–14/12*, first bucket from 12:00Z, last partial to ~11:56Z; raw: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 0;0;0;0;0;4;4;0 (8/7d). Broad baseline (álcool OR alcool OR beber OR bebida) (coração OR cardiologia OR \"pressão alta\" OR hipertensão): 12;21;24;17;23;28;27;3 (155/7d)",
+    "reach": "Medium (g1 piece); EN stream post @rosewdc (NYT text) seen 13/12",
+    "novelty": "Medium-High — first ACC/AHA formal 'no benefit' recommendation on initiating alcohol",
+    "persistence_estimate": "Medium — holiday and January 'Dry January' pegs",
+    "brazil_presence": "Arriving (one tier-1 piece)",
+    "brazil_momentum": "Early; holiday peg could lift it",
+    "primary_niches": [
+     "cardiometabolic clinic",
+     "behavioural nutrition",
+     "public health"
+    ],
+    "evidence_temperature": "Strong — guideline text read (JACC page, recommendation table); moderate-drinking question remains open per the guideline itself and the JACC commentary",
+    "misinformation_risk": "Medium — 'agora é proibido beber', 'vinho tinto faz bem ao coração', 'uma dose por dia é remédio'",
+    "audience_question_signal": "Expected — Vinho tinto faz bem ou não? Uma taça por dia aumenta a pressão? Posso beber nas festas?",
+    "content_opportunity": "Medium-High (seasonal)",
+    "predicted_trajectory": "By +30 (2027-01-13): (a) ≥2 additional Brazilian tier-1/national outlets (beyond g1 12/12) publish pieces dated 2026-12-15 or later citing the 2026 ACC/AHA guideline's alcohol position; (b) ≥1 Brazilian medical or nutrition body (SBC, SBH, ABESO, SBEM, CFN/CRN) or the Ministério da Saúde publicly references the guideline or the 'no safe dose for the heart' message dated 2026-12-15 or later; (c) the PT X narrow query above reaches ≥30 posts in the 7-day window ending at any checkpoint (+7, +14 or +30). All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://www.jacc.org/doi/10.1016/j.jacc.2026.08.038",
+     "https://www.acc.org/About-ACC/Press-Releases/2026/12/10/21/18/Updated-ACC-AHA-Guideline-Emphasizes-Primary-Prevention",
+     "https://www.jacc.org/doi/10.1016/j.jacc.2026.08.047",
+     "https://g1.globo.com/saude/noticia/2026/12/12/alcool-nao-protege-o-coracao-e-maconha-pode-aumentar-risco-de-infarto-veja-o-que-muda-em-nova-diretriz-americana.ghtml",
+     "https://x.com/rosewdc/status/2132174388514738443"
+    ],
+    "key_accounts": [
+     "@rosewdc"
+    ],
+    "why_flagged": "Radar sweep 12-14 (international note: ACC/AHA alcohol guidance seen only via stream post) — verified today against the guideline text; g1 already localised it.",
+    "ProfileA_relevance": 10,
+    "ProfileB_relevance": 15,
+    "merged_from": [
+     "Sweep 12-14 international (ACC/AHA alcohol, stream post)",
+     "Web search 2026-12-14 (JACC guideline, ACC release, g1 12/12)"
+    ],
+    "scan_notes": "JACC guideline page and recommendation table read via search extract 2026-12-14; g1 12/12 via snippet. Definitions of heavy/binge drinking differ across sources (SF Chronicle vs guideline) — use the guideline text. Related, not rewritten: NT-2026-12-07-07 (pens and alcohol before the holidays), NT-2026-11-29-05 ('drink zero açúcar' is still alcohol). This trend is about the cardiovascular guideline, not GLP-1.",
+    "first_detected_date": "2026-12-10",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-14-03",
+    "topic": "“Álcool não protege o coração” — a diretriz multissocietária ACC/AHA 2026 de prevenção primária de doença cardiovascular (JACC/Circulation, 10/12; substitui a de 2019) afirma que o álcool, “mesmo em pequenas quantidades, pode aumentar a pressão arterial” e “não deve ser considerado um componente de comportamentos saudáveis para o coração”; nova recomendação COR 3 Sem Benefício: não se recomenda iniciar o consumo de álcool em qualquer nível para melhorar a saúde cardiovascular; COR 1: orientar todos os adultos sobre os riscos do consumo pesado/em binge; uso regular/frequente de maconha sinalizado; comentário no JACC (Marcus) observa que ela não chega a recomendar abstinência. Eco no Brasil: g1 12/12 “Álcool não protege o coração e maconha pode aumentar risco de infarto” — chegando logo antes das festas",
+    "canonical_topic_name": "Acabou a “taça de vinho pelo coração”: como explicar a nova diretriz de prevenção ACC/AHA (sem benefício cardíaco em começar a beber, pressão sobe mesmo com consumo baixo, orientar sobre binge/consumo pesado) em consultas de nutrição e conteúdo de fim de ano sem moralismo",
+    "source_market": "Diretriz dos EUA → BR (migração)",
+    "origin_community": "ACC/AHA + 7 sociedades (JACC, Circulation); g1; SF Chronicle, Medical Daily",
+    "origin_type": "Diretriz de prática clínica (internacional)",
+    "source_layer": "Propagação",
+    "stage": "Migration Candidate",
+    "velocity": "X PT, consulta restrita (álcool OR alcool OR bebida OR vinho OR cerveja) (coração OR cardiologistas OR cardiovascular OR \"pressão arterial\") (diretriz OR diretrizes OR \"nenhuma dose\" OR \"não protege\"), sem RTs, leitura ao vivo em 2026-12-14 ~08:55 SP (conector x get_posts_counts_recent, dias UTC 07/12*–14/12*, primeiro bucket a partir de 12:00Z, último parcial até ~11:56Z; bruto: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 0;0;0;0;0;4;4;0 (8/7d). Linha de base ampla (álcool OR alcool OR beber OR bebida) (coração OR cardiologia OR \"pressão alta\" OR hipertensão): 12;21;24;17;23;28;27;3 (155/7d)",
+    "reach": "Médio (matéria do g1); post EN no stream @rosewdc (texto do NYT) visto em 13/12",
+    "novelty": "Média-alta — primeira recomendação formal de “sem benefício” da ACC/AHA para iniciar o consumo de álcool",
+    "persistence_estimate": "Média — ganchos das festas e do “Janeiro Seco”",
+    "brazil_presence": "Chegando (uma matéria tier-1)",
+    "brazil_momentum": "Inicial; o gancho das festas pode impulsionar",
+    "primary_niches": [
+     "clínica cardiometabólica",
+     "nutrição comportamental",
+     "saúde pública"
+    ],
+    "evidence_temperature": "Forte — texto da diretriz lido (página do JACC, tabela de recomendações); a questão do consumo moderado segue em aberto segundo a própria diretriz e o comentário no JACC",
+    "misinformation_risk": "Média — “agora é proibido beber”, “vinho tinto faz bem ao coração”, “uma dose por dia é remédio”",
+    "audience_question_signal": "Esperado — Vinho tinto faz bem ou não? Uma taça por dia aumenta a pressão? Posso beber nas festas?",
+    "content_opportunity": "Média-alta (sazonal)",
+    "predicted_trajectory": "Até +30 (2027-01-13): (a) ≥2 veículos brasileiros tier-1/nacionais adicionais (além do g1 12/12) publicam matérias com data a partir de 2026-12-15 citando a posição da diretriz ACC/AHA 2026 sobre álcool; (b) ≥1 entidade médica ou de nutrição brasileira (SBC, SBH, ABESO, SBEM, CFN/CRN) ou o Ministério da Saúde faz referência pública à diretriz ou à mensagem “nenhuma dose é segura para o coração” com data a partir de 2026-12-15; (c) a consulta restrita no X PT acima chega a ≥30 posts na janela de 7 dias que termina em qualquer checkpoint (+7, +14 ou +30). As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://www.jacc.org/doi/10.1016/j.jacc.2026.08.038",
+     "https://www.acc.org/About-ACC/Press-Releases/2026/12/10/21/18/Updated-ACC-AHA-Guideline-Emphasizes-Primary-Prevention",
+     "https://www.jacc.org/doi/10.1016/j.jacc.2026.08.047",
+     "https://g1.globo.com/saude/noticia/2026/12/12/alcool-nao-protege-o-coracao-e-maconha-pode-aumentar-risco-de-infarto-veja-o-que-muda-em-nova-diretriz-americana.ghtml",
+     "https://x.com/rosewdc/status/2132174388514738443"
+    ],
+    "key_accounts": [
+     "@rosewdc"
+    ],
+    "why_flagged": "Varredura 12-14 (nota internacional: orientação da ACC/AHA sobre álcool vista só via post no stream) — verificada hoje no texto da diretriz; o g1 já localizou o tema.",
+    "ProfileA_relevance": 10,
+    "ProfileB_relevance": 15,
+    "merged_from": [
+     "Varredura 12-14, internacional (álcool ACC/AHA, post do stream)",
+     "Busca web 2026-12-14 (diretriz no JACC, comunicado do ACC, g1 12/12)"
+    ],
+    "scan_notes": "Página da diretriz no JACC e tabela de recomendações lidas por extrato de busca em 2026-12-14; g1 12/12 por trecho. As definições de consumo pesado/binge variam entre fontes (SF Chronicle × diretriz) — usar o texto da diretriz. Relacionadas, não reescritas: NT-2026-12-07-07 (canetas e álcool antes das festas), NT-2026-11-29-05 (“drink zero açúcar” continua sendo álcool). Esta tendência trata da diretriz cardiovascular, não de GLP-1.",
+    "first_detected_date": "2026-12-10",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "translation": {
+    "translated_at": "2026-12-14T09:45:00-03:00",
+    "source_file": "trends/NT-2026-12-14-03.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-14-03",
+    "topic": "'Álcool não protege o coração' — the 2026 ACC/AHA multisociety Guideline on the Primary Prevention of Cardiovascular Disease (JACC/Circulation, 10/12; replaces 2019) states alcohol 'even in small quantities, can increase blood pressure' and 'should not be considered a component of heart-healthy behaviors'; new COR 3 No Benefit: initiating alcohol at any level to improve cardiovascular health is not recommended; COR 1: counsel all adults on heavy/binge drinking risks; regular/frequent marijuana use flagged; JACC commentary (Marcus) notes it stops short of recommending abstention. BR echo: g1 12/12 'Álcool não protege o coração e maconha pode aumentar risco de infarto' — arriving right before the holiday season",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "next_review_date": "2026-12-21",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_013"
+   },
+   "cohort_id": "cohort_013",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-21"
+  },
+  {
+   "id": "NT-2026-12-14-04",
+   "frozen": {
+    "trend_id": "NT-2026-12-14-04",
+    "topic": "'Diet quality matters more than processing level' — Harvard T.H. Chan cohort analysis (European Heart Journal, published 13/12; >203,000 adults from NHS I/II and HPFS) found healthy plant-based diets lowered risk of CVD (−14% high-UPF version vs −18% low-UPF), type 2 diabetes (−33% vs −34%) and mortality whether or not foods were ultra-processed, and unhealthy plant-based diets raised risk either way; authors: 'advising people to universally avoid any UPFs is too blunt'. Observational, self-reported FFQs. ESC press release; EN coverage (News-Medical, MedicalXpress, PTI 13–14/12). No Brazilian coverage found as of 14/12 — in the country whose Guia Alimentar is built on the NOVA classification",
+    "canonical_topic_name": "Is 'ultra-processed' the right message? How to read the Harvard EHJ result (quality > processing within plant-based patterns) next to the Guia Alimentar/NOVA framing, what the study can and cannot show (observational, US cohorts), and practical swaps (whole-grain packaged bread, fortified plant milks) for clients",
+    "source_market": "US research → BR (Migration)",
+    "origin_community": "Harvard T.H. Chan School of Public Health; European Heart Journal; ESC",
+    "origin_type": "Research (large prospective cohorts)",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "PT X baseline ultraprocessados (ultraprocessados OR ultraprocessado OR \"ultra processados\"), no RTs, live read 2026-12-14 ~08:55 SP (connector x get_posts_counts_recent, UTC days 07/12*–14/12*, first bucket from 12:00Z, last partial to ~11:56Z; raw: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 48;73;60;56;57;51;36;17 (398/7d; stable, driven by PL 4.501/general UPF talk, not by this study). No study-specific PT query run today",
+    "reach": "Medium internationally (ESC/Harvard releases); none yet in BR",
+    "novelty": "Medium — UPF-vs-quality debate is ongoing, but this is a high-profile Harvard/EHJ result contradicting blanket UPF avoidance",
+    "persistence_estimate": "Medium — likely to resurface in UPF debates (US UPF definition, PL 4.501)",
+    "brazil_presence": "Absent (not yet covered)",
+    "brazil_momentum": "Pre-arrival",
+    "primary_niches": [
+     "clinical nutrition / cardiometabolic",
+     "public health nutrition",
+     "food industry & labelling"
+    ],
+    "evidence_temperature": "Medium — large cohorts, long follow-up, but observational and self-reported; EHJ abstract and Harvard release read",
+    "misinformation_risk": "Medium — 'Harvard liberou ultraprocessados', 'Guia Alimentar está errado'",
+    "audience_question_signal": "Expected — Então ultraprocessado não faz mal? Pão de forma integral pode? O Guia Alimentar mudou?",
+    "content_opportunity": "Medium-High",
+    "predicted_trajectory": "By +30 (2027-01-13): (a) ≥1 Brazilian tier-1/national outlet publishes a piece on this EHJ study dated 2026-12-14 or later; (b) ≥1 Brazilian researcher or institution (e.g., Nupens/USP, Idec, ACT, Ministério da Saúde, a CRN) publicly comments on or contextualises it (press quote, note or X post) dated 2026-12-14 or later; (c) the PT X query ultraprocessados (Harvard OR \"qualidade da dieta\" OR \"European Heart\") lang:pt -is:retweet reaches ≥20 posts in the 7-day window ending at any checkpoint. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://hsph.harvard.edu/news/overall-diet-quality-regardless-of-food-processing-levels-linked-with-better-health-outcomes/",
+     "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag957/9204523",
+     "https://www.escardio.org/news/press/press-releases/healthy-diet-even-with-certain-ultra-processed-foods-linked-to-lower-heart-disease/",
+     "https://www.news-medical.net/news/20261213/Diet-quality-matters-more-than-food-processing-for-heart-health.aspx"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Today's research scan: fresh (13/12) high-profile result that directly challenges the UPF framing central to Brazilian nutrition guidance; BR uptake not yet seen = measurable migration test.",
+    "ProfileA_relevance": 25,
+    "ProfileB_relevance": 30,
+    "merged_from": [
+     "Web search 2026-12-14 (Harvard/EHJ 13/12)",
+     "Sweep 12-09 international (INRAE/NutriNet-Santé additives × DM2/HAS — context, opposite direction)"
+    ],
+    "scan_notes": "Harvard release read 2026-12-14 (figures above from it). O Globo 01/12 'Estudo de Harvard com 200 mil pessoas' is a different (earlier) diet-quality study, not this EHJ paper — not counted. Related, not rewritten: NT-2026-09-09-08 (UPF guilt-by-association discourse), NT-2026-09-09-04 (processing × outcomes), NT-2026-12-07-05 (UPF out of canteens).",
+    "first_detected_date": "2026-12-13",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-14-04",
+    "topic": "“Qualidade da dieta pesa mais que o grau de processamento” — análise de coortes de Harvard T.H. Chan (European Heart Journal, publicada em 13/12; >203.000 adultos das coortes NHS I/II e HPFS) mostrou que dietas à base de plantas saudáveis reduziram o risco de DCV (−14% na versão com muitos ultraprocessados contra −18% com poucos), diabetes tipo 2 (−33% contra −34%) e mortalidade com ou sem alimentos ultraprocessados, e dietas à base de plantas não saudáveis aumentaram o risco de qualquer forma; autores: “orientar as pessoas a evitar universalmente qualquer UPF é um instrumento grosseiro demais”. Observacional, com questionários autorrelatados. Comunicado da ESC; cobertura em inglês (News-Medical, MedicalXpress, PTI 13–14/12). Nenhuma cobertura brasileira encontrada até 14/12 — no país cujo Guia Alimentar se baseia na classificação NOVA",
+    "canonical_topic_name": "“Ultraprocessado” é a mensagem certa? Como ler o resultado de Harvard no EHJ (qualidade > processamento dentro de padrões à base de plantas) ao lado do enquadramento do Guia Alimentar/NOVA, o que o estudo pode e não pode mostrar (observacional, coortes dos EUA) e trocas práticas (pão integral embalado, bebidas vegetais fortificadas) para pacientes",
+    "source_market": "Pesquisa dos EUA → BR (migração)",
+    "origin_community": "Harvard T.H. Chan School of Public Health; European Heart Journal; ESC",
+    "origin_type": "Pesquisa (grandes coortes prospectivas)",
+    "source_layer": "Descoberta",
+    "stage": "Migration Candidate",
+    "velocity": "Linha de base X PT de ultraprocessados (ultraprocessados OR ultraprocessado OR \"ultra processados\"), sem RTs, leitura ao vivo em 2026-12-14 ~08:55 SP (conector x get_posts_counts_recent, dias UTC 07/12*–14/12*, primeiro bucket a partir de 12:00Z, último parcial até ~11:56Z; bruto: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 48;73;60;56;57;51;36;17 (398/7d; estável, puxado pelo PL 4.501/conversa geral sobre UPF, não por este estudo). Nenhuma consulta específica do estudo em PT rodada hoje",
+    "reach": "Médio internacionalmente (comunicados de ESC/Harvard); nenhum ainda no BR",
+    "novelty": "Média — o debate UPF × qualidade está em curso, mas este é um resultado de alto perfil de Harvard/EHJ que contradiz a evitação generalizada de UPF",
+    "persistence_estimate": "Média — deve reaparecer nos debates sobre UPF (definição de UPF dos EUA, PL 4.501)",
+    "brazil_presence": "Ausente (ainda sem cobertura)",
+    "brazil_momentum": "Pré-chegada",
+    "primary_niches": [
+     "nutrição clínica / cardiometabólica",
+     "nutrição em saúde pública",
+     "indústria de alimentos e rotulagem"
+    ],
+    "evidence_temperature": "Média — grandes coortes e longo seguimento, mas observacional e autorrelatado; resumo no EHJ e comunicado de Harvard lidos",
+    "misinformation_risk": "Média — “Harvard liberou ultraprocessados”, “o Guia Alimentar está errado”",
+    "audience_question_signal": "Esperado — Então ultraprocessado não faz mal? Pão de forma integral pode? O Guia Alimentar mudou?",
+    "content_opportunity": "Média-alta",
+    "predicted_trajectory": "Até +30 (2027-01-13): (a) ≥1 veículo brasileiro tier-1/nacional publica matéria sobre este estudo do EHJ com data a partir de 2026-12-14; (b) ≥1 pesquisador ou instituição brasileira (ex.: Nupens/USP, Idec, ACT, Ministério da Saúde, um CRN) comenta ou contextualiza publicamente o estudo (citação na imprensa, nota ou post no X) com data a partir de 2026-12-14; (c) a consulta no X PT ultraprocessados (Harvard OR \"qualidade da dieta\" OR \"European Heart\") lang:pt -is:retweet chega a ≥20 posts na janela de 7 dias que termina em qualquer checkpoint. As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://hsph.harvard.edu/news/overall-diet-quality-regardless-of-food-processing-levels-linked-with-better-health-outcomes/",
+     "https://academic.oup.com/eurheartj/advance-article/doi/10.1093/eurheartj/ehag957/9204523",
+     "https://www.escardio.org/news/press/press-releases/healthy-diet-even-with-certain-ultra-processed-foods-linked-to-lower-heart-disease/",
+     "https://www.news-medical.net/news/20261213/Diet-quality-matters-more-than-food-processing-for-heart-health.aspx"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Varredura de pesquisa de hoje: resultado novo (13/12) e de alto perfil que desafia diretamente o enquadramento de UPF central na orientação nutricional brasileira; a adoção no BR ainda não apareceu = teste de migração mensurável.",
+    "ProfileA_relevance": 25,
+    "ProfileB_relevance": 30,
+    "merged_from": [
+     "Busca web 2026-12-14 (Harvard/EHJ 13/12)",
+     "Varredura 12-09, internacional (INRAE/NutriNet-Santé aditivos × DM2/HAS — contexto, direção oposta)"
+    ],
+    "scan_notes": "Comunicado de Harvard lido em 2026-12-14 (números acima tirados dele). A matéria do O Globo de 01/12 “Estudo de Harvard com 200 mil pessoas” é outro estudo (anterior) de qualidade da dieta, não este artigo do EHJ — não contado. Relacionadas, não reescritas: NT-2026-09-09-08 (discurso de culpa por associação dos UPF), NT-2026-09-09-04 (processamento × desfechos), NT-2026-12-07-05 (UPF fora das cantinas).",
+    "first_detected_date": "2026-12-13",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "translation": {
+    "translated_at": "2026-12-14T09:45:00-03:00",
+    "source_file": "trends/NT-2026-12-14-04.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-14-04",
+    "topic": "'Diet quality matters more than processing level' — Harvard T.H. Chan cohort analysis (European Heart Journal, published 13/12; >203,000 adults from NHS I/II and HPFS) found healthy plant-based diets lowered risk of CVD (−14% high-UPF version vs −18% low-UPF), type 2 diabetes (−33% vs −34%) and mortality whether or not foods were ultra-processed, and unhealthy plant-based diets raised risk either way; authors: 'advising people to universally avoid any UPFs is too blunt'. Observational, self-reported FFQs. ESC press release; EN coverage (News-Medical, MedicalXpress, PTI 13–14/12). No Brazilian coverage found as of 14/12 — in the country whose Guia Alimentar is built on the NOVA classification",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "next_review_date": "2026-12-21",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_013"
+   },
+   "cohort_id": "cohort_013",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-21"
+  },
+  {
+   "id": "NT-2026-12-14-05",
+   "frozen": {
+    "trend_id": "NT-2026-12-14-05",
+    "topic": "'Ceia de Natal com caneta' — Brazilian holiday-eating guidance for GLP-1 users is multiplying: O Globo 13/12 'Saiba como aproveitar a comilança das festas de fim de ano mesmo usando canetas emagrecedoras' (The Conversation republication; @JornalOGlobo post ~5k impressions), CartaCapital 'Ceia de Natal: confira cuidados para quem utiliza canetas emagrecedoras ou tem diabetes', Bem Paraná 10/12 (three alternative ceia menus), 3 Talheres 14/12 (light menus and heat care), Prensa Mercosur 04/12 'Ceia Mounjaro', g1 TV Rio Sul video 08/12 (endocrinologist on pen care during the holidays); advice converges on smaller portions, protein first, slow eating, avoiding fatty/large meals because of slower gastric emptying",
+    "canonical_topic_name": "Holiday meals on GLP-1 pens: small plates and protein first, why heavy/fatty ceia foods worsen nausea and reflux, hydration in the heat, not skipping doses to 'eat freely', and a ceia/réveillon checklist for patients",
+    "source_market": "BR (Native, seasonal)",
+    "origin_community": "O Globo/The Conversation, CartaCapital, Bem Paraná, 3 Talheres, g1 regional; nutritionists quoted (e.g., Franciele Camara)",
+    "origin_type": "Seasonal media wave (service journalism)",
+    "source_layer": "Propagation",
+    "stage": "Brazil Growing",
+    "velocity": "PT X (caneta OR canetas OR mounjaro OR ozempic OR tirzepatida OR semaglutida) (natal OR ceia OR festas OR \"fim de ano\" OR réveillon OR reveillon), no RTs, live read 2026-12-14 ~08:55 SP (connector x get_posts_counts_recent, UTC days 07/12*–14/12*, first bucket from 12:00Z, last partial to ~11:56Z; raw: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 5;28;11;15;12;18;17;4 (110/7d)",
+    "reach": "Medium (multiple outlets; modest social)",
+    "novelty": "Low-Medium — first Christmas with mass pen use after the semaglutide patent expiry",
+    "persistence_estimate": "Short (seasonal) — expected to peak before 25/12 and 31/12 and fade in January",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Rising into Christmas",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "behavioural nutrition",
+     "diabetes"
+    ],
+    "evidence_temperature": "Consensus practice advice (GI physiology of GLP-1); no new trial",
+    "misinformation_risk": "Medium — 'pula a dose da caneta pra comer à vontade na ceia', 'caneta deixa comer de tudo'",
+    "audience_question_signal": "Expected — Posso pular a dose no Natal? O que comer na ceia usando caneta? Por que passo mal depois de comer muito?",
+    "content_opportunity": "High (seasonal)",
+    "predicted_trajectory": "By +30 (2027-01-13): (a) ≥4 Brazilian outlets (any tier, at least 2 tier-1/national) publish new holiday-eating-with-pens pieces dated between 2026-12-15 and 2027-01-03; (b) the PT X query above records ≥100 posts in the 7-day window ending at +7 (2026-12-21) AND at +14 (2026-12-28); (c) at +30 the 7-day count is lower than at +14 (seasonal decay after New Year). All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "60%",
+    "key_sources": [
+     "https://oglobo.globo.com/saude/noticia/2026/12/13/saiba-como-aproveitar-a-comilanca-das-festas-de-fim-de-ano-mesmo-usando-canetas-emagrecedoras.ghtml",
+     "https://www.cartacapital.com.br/receitas/ceia-de-natal-confira-cuidados-para-quem-utiliza-canetas-emagrecedoras-ou-tem-diabetes/",
+     "https://www.bemparana.com.br/bem-estar/usa-canetinhas-emagrecedoras-ou-tem-diabetes-veja-tres-dicas-de-ceia-de-natal-alternativas/",
+     "https://3talheres.com.br/ceia-de-natal-com-caneta-emagrecedora-e-diabetes/",
+     "https://x.com/JornalOGlobo/status/2132217245933719834"
+    ],
+    "key_accounts": [
+     "@JornalOGlobo"
+    ],
+    "why_flagged": "x_propagation 12-14 flagged the O Globo holiday piece as a seasonal angle; the 12-13 review probe of NT-2026-12-07-07 found several holiday pieces; today's search confirms a multi-outlet wave on food (not alcohol).",
+    "ProfileA_relevance": 20,
+    "ProfileB_relevance": 20,
+    "merged_from": [
+     "x_propagation 12-14 (O Globo holiday post)",
+     "observations/2026-12-13 (NT-2026-12-07-07 probe: Terra 09/12, g1 TV Rio Sul 08/12)",
+     "Web search 2026-12-14 (ceia × canetas)"
+    ],
+    "scan_notes": "Pieces read via search snippets 2026-12-14; CartaCapital date shown in snippet as 2026-11-20 (borderline older). Alcohol-specific angle belongs to NT-2026-12-07-07 and is excluded here; 'eating out with smaller portions' evergreen is NT-2026-11-09-05; 'summer with a pen' is NT-2026-11-16-05. This trend tests the Christmas/New Year food wave only.",
+    "first_detected_date": "2026-12-04",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-14-05",
+    "topic": "“Ceia de Natal com caneta” — orientações brasileiras de alimentação nas festas para usuários de GLP-1 se multiplicam: O Globo 13/12 “Saiba como aproveitar a comilança das festas de fim de ano mesmo usando canetas emagrecedoras” (republicação do The Conversation; post do @JornalOGlobo ~5 mil impressões), CartaCapital “Ceia de Natal: confira cuidados para quem utiliza canetas emagrecedoras ou tem diabetes”, Bem Paraná 10/12 (três cardápios alternativos de ceia), 3 Talheres 14/12 (cardápios leves e cuidados com o calor), Prensa Mercosur 04/12 “Ceia Mounjaro”, vídeo do g1 TV Rio Sul 08/12 (endocrinologista sobre cuidados com a caneta nas festas); as orientações convergem em porções menores, proteína primeiro, comer devagar, evitar refeições gordurosas/grandes por causa do esvaziamento gástrico mais lento",
+    "canonical_topic_name": "Refeições de fim de ano com canetas GLP-1: pratos pequenos e proteína primeiro, por que pratos pesados/gordurosos da ceia pioram náusea e refluxo, hidratação no calor, não pular dose para “comer à vontade”, e um checklist de ceia/réveillon para pacientes",
+    "source_market": "BR (nativo, sazonal)",
+    "origin_community": "O Globo/The Conversation, CartaCapital, Bem Paraná, 3 Talheres, g1 regional; nutricionistas citadas (ex.: Franciele Camara)",
+    "origin_type": "Onda sazonal de mídia (jornalismo de serviço)",
+    "source_layer": "Propagação",
+    "stage": "Brazil Growing",
+    "velocity": "X PT (caneta OR canetas OR mounjaro OR ozempic OR tirzepatida OR semaglutida) (natal OR ceia OR festas OR \"fim de ano\" OR réveillon OR reveillon), sem RTs, leitura ao vivo em 2026-12-14 ~08:55 SP (conector x get_posts_counts_recent, dias UTC 07/12*–14/12*, primeiro bucket a partir de 12:00Z, último parcial até ~11:56Z; bruto: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 5;28;11;15;12;18;17;4 (110/7d)",
+    "reach": "Médio (vários veículos; social modesto)",
+    "novelty": "Baixa-média — primeiro Natal com uso massivo de canetas após o fim da patente da semaglutida",
+    "persistence_estimate": "Curta (sazonal) — pico esperado antes de 25/12 e 31/12, esfriando em janeiro",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Subindo rumo ao Natal",
+    "primary_niches": [
+     "clínica GLP-1 / obesidade",
+     "nutrição comportamental",
+     "diabetes"
+    ],
+    "evidence_temperature": "Orientação prática de consenso (fisiologia GI do GLP-1); nenhum ensaio novo",
+    "misinformation_risk": "Média — “pula a dose da caneta pra comer à vontade na ceia”, “caneta deixa comer de tudo”",
+    "audience_question_signal": "Esperado — Posso pular a dose no Natal? O que comer na ceia usando caneta? Por que passo mal depois de comer muito?",
+    "content_opportunity": "Alta (sazonal)",
+    "predicted_trajectory": "Até +30 (2027-01-13): (a) ≥4 veículos brasileiros (qualquer nível, ao menos 2 tier-1/nacionais) publicam novas matérias sobre alimentação nas festas com canetas datadas entre 2026-12-15 e 2027-01-03; (b) a consulta no X PT acima registra ≥100 posts na janela de 7 dias que termina no +7 (2026-12-21) E no +14 (2026-12-28); (c) no +30 a contagem de 7 dias é menor que no +14 (queda sazonal após o Ano-Novo). As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "60%",
+    "key_sources": [
+     "https://oglobo.globo.com/saude/noticia/2026/12/13/saiba-como-aproveitar-a-comilanca-das-festas-de-fim-de-ano-mesmo-usando-canetas-emagrecedoras.ghtml",
+     "https://www.cartacapital.com.br/receitas/ceia-de-natal-confira-cuidados-para-quem-utiliza-canetas-emagrecedoras-ou-tem-diabetes/",
+     "https://www.bemparana.com.br/bem-estar/usa-canetinhas-emagrecedoras-ou-tem-diabetes-veja-tres-dicas-de-ceia-de-natal-alternativas/",
+     "https://3talheres.com.br/ceia-de-natal-com-caneta-emagrecedora-e-diabetes/",
+     "https://x.com/JornalOGlobo/status/2132217245933719834"
+    ],
+    "key_accounts": [
+     "@JornalOGlobo"
+    ],
+    "why_flagged": "O x_propagation de 12-14 sinalizou a matéria de festas do O Globo como ângulo sazonal; a probe de revisão de 12-13 da NT-2026-12-07-07 encontrou várias matérias de festas; a busca de hoje confirma uma onda em vários veículos sobre comida (não álcool).",
+    "ProfileA_relevance": 20,
+    "ProfileB_relevance": 20,
+    "merged_from": [
+     "x_propagation 12-14 (post de festas do O Globo)",
+     "observations/2026-12-13 (probe da NT-2026-12-07-07: Terra 09/12, g1 TV Rio Sul 08/12)",
+     "Busca web 2026-12-14 (ceia × canetas)"
+    ],
+    "scan_notes": "Matérias lidas por trechos de busca em 2026-12-14; a data da CartaCapital aparece no trecho como 2026-11-20 (limítrofe, mais antiga). O ângulo específico de álcool pertence à NT-2026-12-07-07 e fica de fora aqui; o tema perene “comer fora com porções menores” é a NT-2026-11-09-05; “verão com caneta” é a NT-2026-11-16-05. Esta tendência testa só a onda de comida do Natal/Ano-Novo.",
+    "first_detected_date": "2026-12-04",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "translation": {
+    "translated_at": "2026-12-14T09:45:00-03:00",
+    "source_file": "trends/NT-2026-12-14-05.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-14-05",
+    "topic": "'Ceia de Natal com caneta' — Brazilian holiday-eating guidance for GLP-1 users is multiplying: O Globo 13/12 'Saiba como aproveitar a comilança das festas de fim de ano mesmo usando canetas emagrecedoras' (The Conversation republication; @JornalOGlobo post ~5k impressions), CartaCapital 'Ceia de Natal: confira cuidados para quem utiliza canetas emagrecedoras ou tem diabetes', Bem Paraná 10/12 (three alternative ceia menus), 3 Talheres 14/12 (light menus and heat care), Prensa Mercosur 04/12 'Ceia Mounjaro', g1 TV Rio Sul video 08/12 (endocrinologist on pen care during the holidays); advice converges on smaller portions, protein first, slow eating, avoiding fatty/large meals because of slower gastric emptying",
+    "stage_at_freeze": "Brazil Growing",
+    "prediction_freeze_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "next_review_date": "2026-12-21",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_013"
+   },
+   "cohort_id": "cohort_013",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-21"
+  },
+  {
+   "id": "NT-2026-12-14-06",
+   "frozen": {
+    "trend_id": "NT-2026-12-14-06",
+    "topic": "'As canetas estão esvaziando as academias?' — viral PT question (@ZattarRafael 11/12, ~60k impressions) and replies about pens replacing the gym, against an industry narrative that pens bring a new gym public: Force One (Guarapuava, 05/12) reports more pen users starting strength training on medical advice; Smart Fit CEO column (Veja Saúde 13/11, IQVIA: GLP-1 sales R$14.6 bn, +110% in 12 months); Panobianco projects up to 4.5 million new gym members by 2030 (O Globo 19/06); Bodytech 'GLP-1 Training' protocol in 26 units (Veja Rio 16/10); Valor (10–11/12) on pens changing apparel demand and plus-size brands; anti-pen 'natural aesthetic' posts (@Gabo_di_tutti77 ~11k)",
+    "canonical_topic_name": "Pens and the gym: why strength training is part of pen treatment (lean mass, strength, regain prevention), what gyms are building for this public, and how nutritionists can co-manage protein + training plans for pen users starting the gym in January",
+    "source_market": "BR (Native)",
+    "origin_community": "Brazilian X; gym chains (Smart Fit, Panobianco, Bodytech, Force One); Veja, O Globo, Valor, regional press",
+    "origin_type": "Social debate + industry/market adaptation",
+    "source_layer": "Propagation",
+    "stage": "Brazil Growing",
+    "velocity": "PT X (caneta OR canetas OR mounjaro OR ozempic) (academia OR academias OR maromba OR musculação), no RTs, live read 2026-12-14 ~08:55 SP (connector x get_posts_counts_recent, UTC days 07/12*–14/12*, first bucket from 12:00Z, last partial to ~11:56Z; raw: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 14;41;15;25;28;22;7;2 (154/7d). Sweep 12-14 narrower query (canetas × academia/maromba) 127/7d — no acceleration",
+    "reach": "Medium-High social (~60k on the trigger post), medium business press",
+    "novelty": "Medium — gym-industry narrative exists since mid-2026; the viral 'emptying gyms' framing and January season are new",
+    "persistence_estimate": "Medium-High — January resolutions and cheaper pens sustain it",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Stable; January peak expected",
+    "primary_niches": [
+     "sports nutrition / hypertrophy",
+     "GLP-1 / obesity clinic",
+     "fitness industry partnerships"
+    ],
+    "evidence_temperature": "Medium — company statements/projections (Panobianco/Visagio model, IQVIA via Smart Fit) not independently audited; clinical rationale supported by T-REx (NT-2026-11-16-02)",
+    "misinformation_risk": "Medium — 'com caneta não precisa treinar', 'caneta e musculação não combinam', 'academia vai acabar'",
+    "audience_question_signal": "Expected — Preciso treinar usando caneta? Musculação ou cardio? Quanto de proteína para não perder músculo?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2027-01-13): (a) ≥2 Brazilian outlets (business, general or regional) publish pieces on gyms and pen users (new members, programs, effect on the fitness market) dated 2026-12-15 or later; (b) ≥1 Brazilian gym chain or fitness company announces or expands a GLP-1/pen-user program or releases member data about pen users, reported in press or an official release dated 2026-12-15 or later; (c) the PT X query above stays ≥100 posts in the 7-day window ending at each checkpoint (+7, +14, +30). All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://x.com/ZattarRafael/status/2131479430719775040",
+     "https://gmaisnoticias.com/com-queda-no-preco-das-canetas-emagrecedoras-academias-de-guarapuava-recebem-novo-perfil-de-aluno",
+     "https://saude.abril.com.br/coluna/com-a-palavra/canetas-emagrecedoras-o-que-mudou-nas-academias-depois-delas/",
+     "https://oglobo.globo.com/blogs/capital/post/2026/06/caneta-emagrecedora-e-santo-graal-para-academias-diz-ceo-da-panobianco.ghtml",
+     "https://vejario.abril.com.br/cidade/canetas-emagrecedoras-bilhoes-servicos/",
+     "https://x.com/valoreconomico/status/2130976836293132574"
+    ],
+    "key_accounts": [
+     "@ZattarRafael",
+     "@Gabo_di_tutti77",
+     "@valoreconomico"
+    ],
+    "why_flagged": "Radar sweep 12-14 item 5 and 'levar para a cohort' item 3 (Profile A angle); gym-industry sources found today give a verifiable market dimension.",
+    "ProfileA_relevance": 80,
+    "ProfileB_relevance": 35,
+    "merged_from": [
+     "Sweep 12-14 item 5 (canetas esvaziando academias?)",
+     "Sweep 12-09 'anti-caneta/estética natural' (@Gabo_di_tutti77)",
+     "Sweep 12-11 stream (Valor: pens × apparel/plus size)",
+     "Web search 2026-12-14 (gym chains)"
+    ],
+    "scan_notes": "Force One/Guarapuava page read; Veja Saúde, O Globo (Panobianco), Veja Rio, Folha (Bodytech, 22/08) via snippets. Related, not rewritten: NT-2026-09-14-05 (many GLP-1 users never lift), NT-2026-11-16-02 (T-REx evidence), NT-2026-11-02-05 (function over DEXA), NT-2026-12-07-06 (appearance debate).",
+    "first_detected_date": "2026-12-11",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-14-06",
+    "topic": "“As canetas estão esvaziando as academias?” — pergunta viral em PT (@ZattarRafael 11/12, ~60 mil impressões) e respostas sobre canetas substituindo a academia, contra uma narrativa do setor de que as canetas trazem um novo público: a Force One (Guarapuava, 05/12) relata mais usuários de caneta começando musculação por orientação médica; coluna do CEO da Smart Fit (Veja Saúde 13/11, IQVIA: vendas de GLP-1 R$ 14,6 bi, +110% em 12 meses); a Panobianco projeta até 4,5 milhões de novos alunos até 2030 (O Globo 19/06); protocolo “GLP-1 Training” da Bodytech em 26 unidades (Veja Rio 16/10); Valor (10–11/12) sobre canetas mudando a demanda de roupas e marcas plus size; posts anti-caneta de “estética natural” (@Gabo_di_tutti77 ~11 mil)",
+    "canonical_topic_name": "Canetas e academia: por que o treino de força faz parte do tratamento com caneta (massa magra, força, prevenção de reganho), o que as academias estão criando para esse público e como nutricionistas podem coordenar planos de proteína + treino para usuários de caneta que começam a academia em janeiro",
+    "source_market": "BR (nativo)",
+    "origin_community": "X brasileiro; redes de academias (Smart Fit, Panobianco, Bodytech, Force One); Veja, O Globo, Valor, imprensa regional",
+    "origin_type": "Debate social + adaptação da indústria/mercado",
+    "source_layer": "Propagação",
+    "stage": "Brazil Growing",
+    "velocity": "X PT (caneta OR canetas OR mounjaro OR ozempic) (academia OR academias OR maromba OR musculação), sem RTs, leitura ao vivo em 2026-12-14 ~08:55 SP (conector x get_posts_counts_recent, dias UTC 07/12*–14/12*, primeiro bucket a partir de 12:00Z, último parcial até ~11:56Z; bruto: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 14;41;15;25;28;22;7;2 (154/7d). Consulta mais restrita da varredura 12-14 (canetas × academia/maromba) 127/7d — sem aceleração",
+    "reach": "Médio-alto no social (~60 mil no post gatilho), médio na imprensa de negócios",
+    "novelty": "Média — a narrativa do setor fitness existe desde meados de 2026; o enquadramento viral de “esvaziar academias” e a temporada de janeiro são novos",
+    "persistence_estimate": "Média-alta — resoluções de janeiro e canetas mais baratas sustentam o tema",
+    "brazil_presence": "Presente/nativo",
+    "brazil_momentum": "Estável; pico esperado em janeiro",
+    "primary_niches": [
+     "nutrição esportiva / hipertrofia",
+     "clínica GLP-1 / obesidade",
+     "parcerias com a indústria fitness"
+    ],
+    "evidence_temperature": "Média — declarações/projeções de empresas (modelo Panobianco/Visagio, IQVIA via Smart Fit) sem auditoria independente; racional clínico apoiado pelo T-REx (NT-2026-11-16-02)",
+    "misinformation_risk": "Média — “com caneta não precisa treinar”, “caneta e musculação não combinam”, “academia vai acabar”",
+    "audience_question_signal": "Esperado — Preciso treinar usando caneta? Musculação ou cardio? Quanto de proteína para não perder músculo?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2027-01-13): (a) ≥2 veículos brasileiros (de negócios, gerais ou regionais) publicam matérias sobre academias e usuários de caneta (novos alunos, programas, efeito no mercado fitness) com data a partir de 2026-12-15; (b) ≥1 rede de academias ou empresa fitness brasileira anuncia ou amplia um programa para usuários de GLP-1/caneta ou divulga dados de alunos usuários de caneta, noticiado na imprensa ou em comunicado oficial com data a partir de 2026-12-15; (c) a consulta no X PT acima fica ≥100 posts na janela de 7 dias que termina em cada checkpoint (+7, +14, +30). As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://x.com/ZattarRafael/status/2131479430719775040",
+     "https://gmaisnoticias.com/com-queda-no-preco-das-canetas-emagrecedoras-academias-de-guarapuava-recebem-novo-perfil-de-aluno",
+     "https://saude.abril.com.br/coluna/com-a-palavra/canetas-emagrecedoras-o-que-mudou-nas-academias-depois-delas/",
+     "https://oglobo.globo.com/blogs/capital/post/2026/06/caneta-emagrecedora-e-santo-graal-para-academias-diz-ceo-da-panobianco.ghtml",
+     "https://vejario.abril.com.br/cidade/canetas-emagrecedoras-bilhoes-servicos/",
+     "https://x.com/valoreconomico/status/2130976836293132574"
+    ],
+    "key_accounts": [
+     "@ZattarRafael",
+     "@Gabo_di_tutti77",
+     "@valoreconomico"
+    ],
+    "why_flagged": "Varredura 12-14, item 5 e item 3 de “levar para a cohort” (ângulo do Perfil A); fontes do setor de academias encontradas hoje dão uma dimensão de mercado verificável.",
+    "ProfileA_relevance": 80,
+    "ProfileB_relevance": 35,
+    "merged_from": [
+     "Varredura 12-14, item 5 (canetas esvaziando academias?)",
+     "Varredura 12-09 “anti-caneta/estética natural” (@Gabo_di_tutti77)",
+     "Varredura 12-11, stream (Valor: canetas × vestuário/plus size)",
+     "Busca web 2026-12-14 (redes de academias)"
+    ],
+    "scan_notes": "Página da Force One/Guarapuava lida; Veja Saúde, O Globo (Panobianco), Veja Rio, Folha (Bodytech, 22/08) por trechos. Relacionadas, não reescritas: NT-2026-09-14-05 (muitos usuários de GLP-1 nunca treinam força), NT-2026-11-16-02 (evidência do T-REx), NT-2026-11-02-05 (função acima do DEXA), NT-2026-12-07-06 (debate sobre aparência).",
+    "first_detected_date": "2026-12-11",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "translation": {
+    "translated_at": "2026-12-14T09:45:00-03:00",
+    "source_file": "trends/NT-2026-12-14-06.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-14-06",
+    "topic": "'As canetas estão esvaziando as academias?' — viral PT question (@ZattarRafael 11/12, ~60k impressions) and replies about pens replacing the gym, against an industry narrative that pens bring a new gym public: Force One (Guarapuava, 05/12) reports more pen users starting strength training on medical advice; Smart Fit CEO column (Veja Saúde 13/11, IQVIA: GLP-1 sales R$14.6 bn, +110% in 12 months); Panobianco projects up to 4.5 million new gym members by 2030 (O Globo 19/06); Bodytech 'GLP-1 Training' protocol in 26 units (Veja Rio 16/10); Valor (10–11/12) on pens changing apparel demand and plus-size brands; anti-pen 'natural aesthetic' posts (@Gabo_di_tutti77 ~11k)",
+    "stage_at_freeze": "Brazil Growing",
+    "prediction_freeze_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "next_review_date": "2026-12-21",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_013"
+   },
+   "cohort_id": "cohort_013",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-21"
+  },
+  {
+   "id": "NT-2026-12-14-07",
+   "frozen": {
+    "trend_id": "NT-2026-12-14-07",
+    "topic": "Statin skepticism and 'natural statins' — PT X: @omedicodotwiter (11/12, ~238k impressions, 6.7k likes) 'SEM ESTATINA HDL acima da meta…' tops the q53 (estatina × dieta da selva) stream; statin mentions in PT spiked on 11–12/12. Regulatory counterpoint: the EU banned monacolins from red yeast rice in all foods including supplements — Regulation (EU) 2026/2677 published in the Official Journal 09/12, no new products from 29/12/2026, existing stock until 29/12/2027 (Citeline 11/12); senna/rhubarb/buckthorn preparations expected next. Anvisa status of red yeast rice/monacolins as a supplement constituent: not verified today (Unknown)",
+    "canonical_topic_name": "Cholesterol without statins? Red yeast rice is a statin in disguise (monacolin K = lovastatin) and Europe just banned it in supplements; how to discuss statin refusal, carnivore-style LDL rises and 'natural' cholesterol supplements with clients and when to refer back to the physician",
+    "source_market": "EU regulatory → BR (Migration) + BR native discourse",
+    "origin_community": "Brazilian X (physicians, carnivore/'dieta da selva' community); European Commission; Citeline/HBW Insight",
+    "origin_type": "Regulatory (EU ban) + social discourse",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "PT X (estatina OR estatinas OR rosuvastatina OR atorvastatina OR sinvastatina), no RTs, live read 2026-12-14 ~08:55 SP (connector x get_posts_counts_recent, UTC days 07/12*–14/12*, first bucket from 12:00Z, last partial to ~11:56Z; raw: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 9;5;7;6;29;18;7;2 (83/7d; spike 11–12/12). Red yeast rice, all languages (\"arroz vermelho fermentado\" OR \"levedura de arroz vermelho\" OR \"levedura vermelha\" OR \"red yeast rice\" OR monacolina): 2;4;5;7;8;8;6;0 (40/7d)",
+    "reach": "High on one PT post (~238k); EU ban low social",
+    "novelty": "Medium — statin debates recur; EU-wide monacolin ban is new",
+    "persistence_estimate": "Medium",
+    "brazil_presence": "Discourse present; regulatory angle absent",
+    "brazil_momentum": "Spiky (single viral posts)",
+    "primary_niches": [
+     "supplements (safety/regulation)",
+     "cardiometabolic clinic",
+     "low-carb/carnivore counselling"
+    ],
+    "evidence_temperature": "Strong for the EU regulation (Official Journal per Citeline); BR regulatory status Unknown; X discourse anecdotal",
+    "misinformation_risk": "Medium-High — 'estatina é veneno', 'levedura de arroz é estatina natural sem efeito colateral', 'dieta da selva baixa o colesterol'",
+    "audience_question_signal": "Expected — Existe estatina natural? Posso trocar a estatina por suplemento? Dieta carnívora aumenta o LDL?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-13): (a) ≥1 Brazilian outlet (trade such as NutraIngredients-LATAM/Aditivos & Ingredientes, or general press) reports the EU red-yeast-rice monacolin ban dated 2026-12-14 or later; (b) the PT X statin query above stays ≥60 posts in the 7-day window ending at each checkpoint (+7, +14, +30); (c) ≥1 Brazilian tier-1/national outlet publishes a piece on statin refusal, 'estatina natural' or diet-instead-of-statin claims dated 2026-12-15 or later. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "35%",
+    "key_sources": [
+     "https://insights.citeline.com/hbw-insight/wellness/policy-and-regulation/eu-bans-red-yeast-rice-monacolins-laxative-botanicals-next-in-line-S6ENL326UZBKNP6SVS3LHPGRFI/",
+     "https://x.com/omedicodotwiter/status/2131471552718012840",
+     "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/suplementos-alimentares/consulte-a-lista-de-ingredientes-autorizados"
+    ],
+    "key_accounts": [
+     "@omedicodotwiter",
+     "@ferrsaad"
+    ],
+    "why_flagged": "x_propagation 12-14: largest PT reach of the weekend in q53 (statins × diet); today's supplement scan found the EU monacolin ban (published 09/12) — a Profile B safety angle with a BR evidence gap.",
+    "ProfileA_relevance": 10,
+    "ProfileB_relevance": 60,
+    "merged_from": [
+     "x_propagation 12-14 (q53 @omedicodotwiter)",
+     "Sweep 12-11 stream (@ferrsaad carnivore × CV risk)",
+     "Web search 2026-12-14 (EU Regulation 2026/2677 via Citeline)"
+    ],
+    "scan_notes": "Citeline article header/takeaways read 2026-12-14 (paywalled body). Anvisa ingredient list page found but not searched for monacolin — Unknown. Related, not rewritten: NT-2026-09-09-12 (dieta da selva × CFN/ABRAN), NT-2026-09-09-06 (berberine metabolic claims), NT-2026-11-29-02 (authorized specification/form).",
+    "first_detected_date": "2026-12-11",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-14-07",
+    "topic": "Ceticismo com estatinas e “estatinas naturais” — X PT: @omedicodotwiter (11/12, ~238 mil impressões, 6,7 mil curtidas) “SEM ESTATINA HDL acima da meta…” lidera o stream q53 (estatina × dieta da selva); menções a estatinas em PT tiveram pico em 11–12/12. Contraponto regulatório: a UE proibiu as monacolinas do arroz de levedura vermelha em todos os alimentos, incluindo suplementos — Regulamento (UE) 2026/2677 publicado no Jornal Oficial em 09/12, sem novos produtos a partir de 29/12/2026, estoque existente até 29/12/2027 (Citeline 11/12); preparações de sene/ruibarbo/frângula devem ser as próximas. Situação na Anvisa do arroz de levedura vermelha/monacolinas como constituinte de suplemento: não verificada hoje (desconhecida)",
+    "canonical_topic_name": "Colesterol sem estatina? O arroz de levedura vermelha é uma estatina disfarçada (monacolina K = lovastatina) e a Europa acabou de proibi-lo em suplementos; como conversar sobre recusa de estatina, aumento de LDL em dietas estilo carnívora e suplementos “naturais” para colesterol com pacientes, e quando encaminhar de volta ao médico",
+    "source_market": "Regulação da UE → BR (migração) + discurso nativo BR",
+    "origin_community": "X brasileiro (médicos, comunidade carnívora/“dieta da selva”); Comissão Europeia; Citeline/HBW Insight",
+    "origin_type": "Regulatório (proibição na UE) + discurso social",
+    "source_layer": "Descoberta",
+    "stage": "Migration Candidate",
+    "velocity": "X PT (estatina OR estatinas OR rosuvastatina OR atorvastatina OR sinvastatina), sem RTs, leitura ao vivo em 2026-12-14 ~08:55 SP (conector x get_posts_counts_recent, dias UTC 07/12*–14/12*, primeiro bucket a partir de 12:00Z, último parcial até ~11:56Z; bruto: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 9;5;7;6;29;18;7;2 (83/7d; pico em 11–12/12). Arroz de levedura vermelha, todos os idiomas (\"arroz vermelho fermentado\" OR \"levedura de arroz vermelho\" OR \"levedura vermelha\" OR \"red yeast rice\" OR monacolina): 2;4;5;7;8;8;6;0 (40/7d)",
+    "reach": "Alto em um post PT (~238 mil); proibição da UE com pouco social",
+    "novelty": "Média — debates sobre estatina são recorrentes; a proibição das monacolinas em toda a UE é nova",
+    "persistence_estimate": "Média",
+    "brazil_presence": "Discurso presente; ângulo regulatório ausente",
+    "brazil_momentum": "Em picos (posts virais isolados)",
+    "primary_niches": [
+     "suplementos (segurança/regulação)",
+     "clínica cardiometabólica",
+     "orientação low-carb/carnívora"
+    ],
+    "evidence_temperature": "Forte para o regulamento da UE (Jornal Oficial, segundo a Citeline); situação regulatória no BR desconhecida; discurso no X anedótico",
+    "misinformation_risk": "Média-alta — “estatina é veneno”, “levedura de arroz é estatina natural sem efeito colateral”, “dieta da selva baixa o colesterol”",
+    "audience_question_signal": "Esperado — Existe estatina natural? Posso trocar a estatina por suplemento? Dieta carnívora aumenta o LDL?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-13): (a) ≥1 veículo brasileiro (do setor, como NutraIngredients-LATAM/Aditivos & Ingredientes, ou imprensa geral) noticia a proibição na UE das monacolinas do arroz de levedura vermelha com data a partir de 2026-12-14; (b) a consulta de estatinas no X PT acima fica ≥60 posts na janela de 7 dias que termina em cada checkpoint (+7, +14, +30); (c) ≥1 veículo brasileiro tier-1/nacional publica matéria sobre recusa de estatina, “estatina natural” ou alegações de dieta no lugar de estatina com data a partir de 2026-12-15. As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "35%",
+    "key_sources": [
+     "https://insights.citeline.com/hbw-insight/wellness/policy-and-regulation/eu-bans-red-yeast-rice-monacolins-laxative-botanicals-next-in-line-S6ENL326UZBKNP6SVS3LHPGRFI/",
+     "https://x.com/omedicodotwiter/status/2131471552718012840",
+     "https://www.gov.br/anvisa/pt-br/assuntos/alimentos/suplementos-alimentares/consulte-a-lista-de-ingredientes-autorizados"
+    ],
+    "key_accounts": [
+     "@omedicodotwiter",
+     "@ferrsaad"
+    ],
+    "why_flagged": "x_propagation 12-14: maior alcance PT do fim de semana em q53 (estatinas × dieta); a varredura de suplementos de hoje encontrou a proibição das monacolinas na UE (publicada em 09/12) — ângulo de segurança do Perfil B com lacuna de evidência no BR.",
+    "ProfileA_relevance": 10,
+    "ProfileB_relevance": 60,
+    "merged_from": [
+     "x_propagation 12-14 (q53 @omedicodotwiter)",
+     "Varredura 12-11, stream (@ferrsaad carnívora × risco CV)",
+     "Busca web 2026-12-14 (Regulamento UE 2026/2677 via Citeline)"
+    ],
+    "scan_notes": "Cabeçalho/pontos-chave do artigo da Citeline lidos em 2026-12-14 (corpo com paywall). Página da lista de ingredientes da Anvisa encontrada, mas sem busca por monacolina — desconhecido. Relacionadas, não reescritas: NT-2026-09-09-12 (dieta da selva × CFN/ABRAN), NT-2026-09-09-06 (alegações metabólicas da berberina), NT-2026-11-29-02 (especificação/forma autorizada).",
+    "first_detected_date": "2026-12-11",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "translation": {
+    "translated_at": "2026-12-14T09:45:00-03:00",
+    "source_file": "trends/NT-2026-12-14-07.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-14-07",
+    "topic": "Statin skepticism and 'natural statins' — PT X: @omedicodotwiter (11/12, ~238k impressions, 6.7k likes) 'SEM ESTATINA HDL acima da meta…' tops the q53 (estatina × dieta da selva) stream; statin mentions in PT spiked on 11–12/12. Regulatory counterpoint: the EU banned monacolins from red yeast rice in all foods including supplements — Regulation (EU) 2026/2677 published in the Official Journal 09/12, no new products from 29/12/2026, existing stock until 29/12/2027 (Citeline 11/12); senna/rhubarb/buckthorn preparations expected next. Anvisa status of red yeast rice/monacolins as a supplement constituent: not verified today (Unknown)",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "next_review_date": "2026-12-21",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_013"
+   },
+   "cohort_id": "cohort_013",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-21"
+  },
+  {
+   "id": "NT-2026-12-14-08",
+   "frozen": {
+    "trend_id": "NT-2026-12-14-08",
+    "topic": "Prolonged water-only fasting and mood — JAMA Psychiatry RCT (published 02/12; University of Münster-led; two randomized studies, 60 healthy men 18–49 y, 48 h or 72 h water-only fasting vs fed sessions, neuropsychological tests + brain imaging): fasting increased cortical excitability linked to LPC–ATX–LPA lipid signalling, and after 72 h up to 85% reported more depressive and anxiety symptoms (O Globo 13/12 'O que acontece no cérebro durante um jejum prolongado?'; JAMA media release; Portal Viver Mais). Lands as 'detox'/New-Year fasting content circulates",
+    "canonical_topic_name": "Prolonged fasting (48–72 h) is not a harmless detox: new RCT evidence of transient anxiety/depressive symptoms, who should avoid it (eating-disorder history, diabetes on medication, GLP-1 users, pregnancy), and safer alternatives to New-Year 'reset' fasts",
+    "source_market": "EU research → BR (Migration)",
+    "origin_community": "University of Münster; JAMA Psychiatry; O Globo; BR health portals",
+    "origin_type": "Research (randomized clinical trial)",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (\"jejum prolongado\" OR \"jejum de 72\" OR \"jejum de 48\" OR \"jejum de 3 dias\" OR \"jejum de três dias\"), no RTs, live read 2026-12-14 ~08:55 SP (connector x get_posts_counts_recent, UTC days 07/12*–14/12*, first bucket from 12:00Z, last partial to ~11:56Z; raw: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 1;5;5;0;4;0;4;1 (20/7d)",
+    "reach": "Low-Medium (one tier-1 piece)",
+    "novelty": "Medium-High — first RCT-level human evidence linking prolonged fasting to induced affective symptoms",
+    "persistence_estimate": "Low-Medium — may resurface with January 'detox' content",
+    "brazil_presence": "Arriving",
+    "brazil_momentum": "Low",
+    "primary_niches": [
+     "behavioural nutrition / eating disorders",
+     "clinical nutrition",
+     "fasting / IF counselling"
+    ],
+    "evidence_temperature": "Medium — randomized but small, men only, short-term, mechanistic endpoints; not about time-restricted eating",
+    "misinformation_risk": "Medium — 'jejum intermitente causa depressão' (overgeneralisation from 72 h fasts), 'jejum de 3 dias limpa o cérebro'",
+    "audience_question_signal": "Expected — Jejum intermitente faz mal para a cabeça? Jejum de 3 dias desintoxica? Quem não pode jejuar?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-13): (a) ≥2 additional Brazilian outlets (beyond O Globo 13/12) cover this JAMA Psychiatry fasting/mood study dated 2026-12-14 or later; (b) the PT X query above reaches ≥30 posts in the 7-day window ending at any checkpoint (+7, +14 or +30); (c) ≥1 Brazilian tier-1/national outlet or health/nutrition body publishes a piece on risks of prolonged or 'detox' fasting dated 2026-12-15 or later (any trigger). All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "35%",
+    "key_sources": [
+     "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2857239",
+     "https://media.jamanetwork.com/media-releases/10.1001/jamapsychiatry.2026.4020",
+     "https://oglobo.globo.com/saude/noticia/2026/12/13/o-que-acontece-no-cerebro-durante-um-jejum-prolongado-estudo-encontra-possiveis-efeitos.ghtml",
+     "https://www.medizin.uni-muenster.de/fakultaet/news/symptome-wie-bei-psychischen-krankheiten-studie-zeigt-wie-fasten-sich-auf-das-gehirn-auswirken-kann.html"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Today's BR news scan (O Globo 13/12) + verified primary source (JAMA Psychiatry 02/12); fasting is not covered as its own trend in the store.",
+    "ProfileA_relevance": 30,
+    "ProfileB_relevance": 10,
+    "merged_from": [
+     "Web search 2026-12-14 (O Globo 13/12; JAMA Psychiatry 02/12)"
+    ],
+    "scan_notes": "Study details from JAMA key points/media release and O Globo/Portal Viver Mais snippets read 2026-12-14 (n=60 per Portal Viver Mais; O Globo: two studies of 30 men each). Full text not read. Related, not rewritten: NT-2026-11-09-02 (ED triage with pens).",
+    "first_detected_date": "2026-12-02",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-14-08",
+    "topic": "Jejum prolongado só com água e humor — ECR na JAMA Psychiatry (publicado em 02/12; liderado pela Universidade de Münster; dois estudos randomizados, 60 homens saudáveis de 18–49 anos, jejum só com água de 48 h ou 72 h contra sessões alimentadas, testes neuropsicológicos + imagem cerebral): o jejum aumentou a excitabilidade cortical ligada à sinalização lipídica LPC–ATX–LPA e, após 72 h, até 85% relataram mais sintomas depressivos e de ansiedade (O Globo 13/12 “O que acontece no cérebro durante um jejum prolongado?”; comunicado da JAMA; Portal Viver Mais). Chega enquanto circulam conteúdos de jejum “detox”/de Ano-Novo",
+    "canonical_topic_name": "Jejum prolongado (48–72 h) não é detox inofensivo: nova evidência de ECR de sintomas transitórios de ansiedade/depressão, quem deve evitar (histórico de transtorno alimentar, diabetes com medicação, usuários de GLP-1, gestação) e alternativas mais seguras aos jejuns de “reset” de Ano-Novo",
+    "source_market": "Pesquisa da Europa → BR (migração)",
+    "origin_community": "Universidade de Münster; JAMA Psychiatry; O Globo; portais de saúde BR",
+    "origin_type": "Pesquisa (ensaio clínico randomizado)",
+    "source_layer": "Descoberta",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (\"jejum prolongado\" OR \"jejum de 72\" OR \"jejum de 48\" OR \"jejum de 3 dias\" OR \"jejum de três dias\"), sem RTs, leitura ao vivo em 2026-12-14 ~08:55 SP (conector x get_posts_counts_recent, dias UTC 07/12*–14/12*, primeiro bucket a partir de 12:00Z, último parcial até ~11:56Z; bruto: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 1;5;5;0;4;0;4;1 (20/7d)",
+    "reach": "Baixo-médio (uma matéria tier-1)",
+    "novelty": "Média-alta — primeira evidência humana em nível de ECR ligando jejum prolongado a sintomas afetivos induzidos",
+    "persistence_estimate": "Baixa-média — pode reaparecer com conteúdo “detox” de janeiro",
+    "brazil_presence": "Chegando",
+    "brazil_momentum": "Baixo",
+    "primary_niches": [
+     "nutrição comportamental / transtornos alimentares",
+     "nutrição clínica",
+     "orientação sobre jejum / JI"
+    ],
+    "evidence_temperature": "Média — randomizado, mas pequeno, só homens, curto prazo, desfechos mecanísticos; não trata de alimentação com restrição de horário",
+    "misinformation_risk": "Média — “jejum intermitente causa depressão” (generalização a partir de jejuns de 72 h), “jejum de 3 dias limpa o cérebro”",
+    "audience_question_signal": "Esperado — Jejum intermitente faz mal para a cabeça? Jejum de 3 dias desintoxica? Quem não pode jejuar?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-13): (a) ≥2 veículos brasileiros adicionais (além do O Globo 13/12) cobrem este estudo da JAMA Psychiatry sobre jejum/humor com data a partir de 2026-12-14; (b) a consulta no X PT acima chega a ≥30 posts na janela de 7 dias que termina em qualquer checkpoint (+7, +14 ou +30); (c) ≥1 veículo brasileiro tier-1/nacional ou entidade de saúde/nutrição publica matéria sobre riscos do jejum prolongado ou “detox” com data a partir de 2026-12-15 (qualquer gatilho). As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "35%",
+    "key_sources": [
+     "https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2857239",
+     "https://media.jamanetwork.com/media-releases/10.1001/jamapsychiatry.2026.4020",
+     "https://oglobo.globo.com/saude/noticia/2026/12/13/o-que-acontece-no-cerebro-durante-um-jejum-prolongado-estudo-encontra-possiveis-efeitos.ghtml",
+     "https://www.medizin.uni-muenster.de/fakultaet/news/symptome-wie-bei-psychischen-krankheiten-studie-zeigt-wie-fasten-sich-auf-das-gehirn-auswirken-kann.html"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Varredura de notícias BR de hoje (O Globo 13/12) + fonte primária verificada (JAMA Psychiatry 02/12); jejum não é coberto como tendência própria no store.",
+    "ProfileA_relevance": 30,
+    "ProfileB_relevance": 10,
+    "merged_from": [
+     "Busca web 2026-12-14 (O Globo 13/12; JAMA Psychiatry 02/12)"
+    ],
+    "scan_notes": "Detalhes do estudo a partir dos pontos-chave/comunicado da JAMA e de trechos do O Globo/Portal Viver Mais lidos em 2026-12-14 (n=60 segundo o Portal Viver Mais; O Globo: dois estudos com 30 homens cada). Texto completo não lido. Relacionadas, não reescritas: NT-2026-11-09-02 (triagem de TA com canetas).",
+    "first_detected_date": "2026-12-02",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "translation": {
+    "translated_at": "2026-12-14T09:45:00-03:00",
+    "source_file": "trends/NT-2026-12-14-08.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-14-08",
+    "topic": "Prolonged water-only fasting and mood — JAMA Psychiatry RCT (published 02/12; University of Münster-led; two randomized studies, 60 healthy men 18–49 y, 48 h or 72 h water-only fasting vs fed sessions, neuropsychological tests + brain imaging): fasting increased cortical excitability linked to LPC–ATX–LPA lipid signalling, and after 72 h up to 85% reported more depressive and anxiety symptoms (O Globo 13/12 'O que acontece no cérebro durante um jejum prolongado?'; JAMA media release; Portal Viver Mais). Lands as 'detox'/New-Year fasting content circulates",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "next_review_date": "2026-12-21",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_013"
+   },
+   "cohort_id": "cohort_013",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-21"
+  },
+  {
+   "id": "NT-2026-12-14-09",
+   "frozen": {
+    "trend_id": "NT-2026-12-14-09",
+    "topic": "Age limits for muscle-building supplements — California AB 2030 (signed 28/09/2026, Chapter 720) bars selling dietary supplements 'labeled, marketed, or otherwise represented' for weight loss or muscle building (creatine and protein products marketed for muscle are widely read as in scope) to under-18s, with age verification in stores and e-commerce; commentators expect it to take effect 01/01/2027 (no operative date in the text; CRN, Benesch Law 16/11, AHPA 11/12 urging industry readiness). It went viral as an EN political meme in November (sweep 11-10: @alx ~142.8k impressions). No Brazilian equivalent; PT conversation on teens and creatine/whey is near zero this week",
+    "canonical_topic_name": "Teens and creatine/whey: what California's under-18 ban (from January 2027) does and does not say about safety, what the evidence shows for adolescent athletes, and how Brazilian nutritionists should answer parents (food first, supervised use, label quality) given no equivalent Brazilian rule",
+    "source_market": "US (California) → BR (Migration watch)",
+    "origin_community": "California Legislature; CRN, AHPA, Benesch Law; EN X",
+    "origin_type": "Regulatory (US state law)",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "PT X (creatina OR whey OR suplemento OR suplementos) (adolescente OR adolescentes OR \"menor de idade\" OR \"menores de 18\" OR \"anos de idade\"), no RTs, live read 2026-12-14 ~08:55 SP (connector x get_posts_counts_recent, UTC days 07/12*–14/12*, first bucket from 12:00Z, last partial to ~11:56Z; raw: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 1;0;0;1;0;0;0;0 (2/7d)",
+    "reach": "Low in BR; EN meme spike in November",
+    "novelty": "Medium — first US state age restriction on muscle-building supplements; effective date falls inside the review window",
+    "persistence_estimate": "Low-Medium in BR",
+    "brazil_presence": "Absent",
+    "brazil_momentum": "None yet",
+    "primary_niches": [
+     "sports nutrition (adolescents)",
+     "supplements regulation",
+     "pediatrics"
+    ],
+    "evidence_temperature": "Strong for the law (bill text, governor's office, CRN); scope for creatine/protein depends on marketing language; operative date 'likely' 01/01/2027 per counsel",
+    "misinformation_risk": "Medium — 'creatina foi proibida para menores nos EUA porque faz mal', 'adolescente não pode tomar whey'",
+    "audience_question_signal": "Expected — Adolescente pode tomar creatina? Whey faz mal para menor de idade? Nos EUA foi proibido?",
+    "content_opportunity": "Medium (Profile A/B FAQ)",
+    "predicted_trajectory": "By +30 (2027-01-13): (a) ≥1 Brazilian outlet (trade or general) reports California AB 2030 / the under-18 supplement restriction dated 2026-12-14 or later; (b) the PT X query above reaches ≥30 posts in the 7-day window ending at any checkpoint (+7, +14 or +30); (c) AB 2030 is reported in force from January 2027 with no court injunction or delay reported by 2027-01-13. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "30%",
+    "key_sources": [
+     "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2030",
+     "https://lowenthal.asmdc.org/press-releases/20260928-newsom-signs-lowenthal-bill-banning-unprescribed-diet-pills-kids",
+     "https://crnusa.org/Need-to-Know/Sept-2026-Extra",
+     "https://www.beneschlaw.com/insight/whey-too-young-californias-ab-2030-brings-age-checks-to-supplement-aisles/",
+     "https://www.nutraingredients.com/Article/2026/12/11/ahpa-on-whats-ahead-for-dietary-supplements-and-herbal-products/"
+    ],
+    "key_accounts": [
+     "@alx",
+     "@paulsaladinomd"
+    ],
+    "why_flagged": "Carried since sweep 11-10 as a Profile A talking point ('creatina e adolescentes') but never frozen; AHPA (11/12) renewed attention and the 01/01/2027 start falls inside this cohort's window — a clean migration test (expected low BR uptake).",
+    "ProfileA_relevance": 55,
+    "ProfileB_relevance": 65,
+    "merged_from": [
+     "Sweep 11-10 / 11-11 (AB 2030 EN meme)",
+     "Web search 2026-12-14 (AHPA 11/12, CRN, Benesch Law)"
+    ],
+    "scan_notes": "AHPA article read in full 2026-12-14; bill text/CRN/Benesch via snippets. Effective date: Benesch says 'likely January 1, 2027' (no urgency clause); CRN says 'beginning January 1, 2027'. Related, not rewritten: NT-2026-09-09-05 (creatine life-stage), NT-2026-10-19-08 (BR creatine X volume), NT-2026-11-29-03 (creatine for women).",
+    "first_detected_date": "2026-11-10",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-14-09",
+    "topic": "Limite de idade para suplementos de ganho muscular — a lei californiana AB 2030 (sancionada em 28/09/2026, Capítulo 720) proíbe vender a menores de 18 anos suplementos “rotulados, comercializados ou apresentados de outra forma” para perda de peso ou ganho muscular (creatina e produtos proteicos vendidos para músculo são amplamente lidos como incluídos), com verificação de idade em lojas e no e-commerce; comentaristas esperam vigência em 01/01/2027 (sem data operativa no texto; CRN, Benesch Law 16/11, AHPA 11/12 pedindo preparo da indústria). Viralizou como meme político em inglês em novembro (varredura 11-10: @alx ~142,8 mil impressões). Sem equivalente brasileiro; a conversa em PT sobre adolescentes e creatina/whey está perto de zero nesta semana",
+    "canonical_topic_name": "Adolescentes e creatina/whey: o que a proibição californiana para menores de 18 (a partir de janeiro de 2027) diz e não diz sobre segurança, o que a evidência mostra para atletas adolescentes e como nutricionistas brasileiros devem responder aos pais (comida primeiro, uso supervisionado, qualidade do rótulo), dado que não há regra equivalente no Brasil",
+    "source_market": "EUA (Califórnia) → BR (observação de migração)",
+    "origin_community": "Legislativo da Califórnia; CRN, AHPA, Benesch Law; X em inglês",
+    "origin_type": "Regulatório (lei estadual dos EUA)",
+    "source_layer": "Descoberta",
+    "stage": "Migration Candidate",
+    "velocity": "X PT (creatina OR whey OR suplemento OR suplementos) (adolescente OR adolescentes OR \"menor de idade\" OR \"menores de 18\" OR \"anos de idade\"), sem RTs, leitura ao vivo em 2026-12-14 ~08:55 SP (conector x get_posts_counts_recent, dias UTC 07/12*–14/12*, primeiro bucket a partir de 12:00Z, último parcial até ~11:56Z; bruto: x_stream/_raw_2026-12-14/counts_recent_2026-12-14_cohort.json): 1;0;0;1;0;0;0;0 (2/7d)",
+    "reach": "Baixo no BR; pico de meme em inglês em novembro",
+    "novelty": "Média — primeira restrição etária estadual dos EUA a suplementos de ganho muscular; a data de vigência cai dentro da janela de revisão",
+    "persistence_estimate": "Baixa-média no BR",
+    "brazil_presence": "Ausente",
+    "brazil_momentum": "Nenhum ainda",
+    "primary_niches": [
+     "nutrição esportiva (adolescentes)",
+     "regulação de suplementos",
+     "pediatria"
+    ],
+    "evidence_temperature": "Forte para a lei (texto do projeto, gabinete do governador, CRN); a inclusão de creatina/proteína depende da linguagem de marketing; data operativa “provavelmente” 01/01/2027 segundo advogados",
+    "misinformation_risk": "Média — “creatina foi proibida para menores nos EUA porque faz mal”, “adolescente não pode tomar whey”",
+    "audience_question_signal": "Esperado — Adolescente pode tomar creatina? Whey faz mal para menor de idade? Nos EUA foi proibido?",
+    "content_opportunity": "Média (FAQ dos Perfis A/B)",
+    "predicted_trajectory": "Até +30 (2027-01-13): (a) ≥1 veículo brasileiro (do setor ou geral) noticia a AB 2030 da Califórnia / a restrição de suplementos para menores de 18 anos com data a partir de 2026-12-14; (b) a consulta no X PT acima chega a ≥30 posts na janela de 7 dias que termina em qualquer checkpoint (+7, +14 ou +30); (c) a AB 2030 é noticiada em vigor desde janeiro de 2027 sem liminar judicial ou adiamento noticiado até 2027-01-13. As três = HIT; duas = PARTIAL; uma ou nenhuma = MISS.",
+    "prediction_timeframe": "+7 2026-12-21 · +14 2026-12-28 · +30 2027-01-13",
+    "prediction_confidence": "30%",
+    "key_sources": [
+     "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2030",
+     "https://lowenthal.asmdc.org/press-releases/20260928-newsom-signs-lowenthal-bill-banning-unprescribed-diet-pills-kids",
+     "https://crnusa.org/Need-to-Know/Sept-2026-Extra",
+     "https://www.beneschlaw.com/insight/whey-too-young-californias-ab-2030-brings-age-checks-to-supplement-aisles/",
+     "https://www.nutraingredients.com/Article/2026/12/11/ahpa-on-whats-ahead-for-dietary-supplements-and-herbal-products/"
+    ],
+    "key_accounts": [
+     "@alx",
+     "@paulsaladinomd"
+    ],
+    "why_flagged": "Carregada desde a varredura 11-10 como ponto de conversa do Perfil A (“creatina e adolescentes”), mas nunca congelada; a AHPA (11/12) renovou a atenção e o início em 01/01/2027 cai dentro da janela desta coorte — um teste limpo de migração (adoção baixa esperada no BR).",
+    "ProfileA_relevance": 55,
+    "ProfileB_relevance": 65,
+    "merged_from": [
+     "Varredura 11-10 / 11-11 (meme da AB 2030 em inglês)",
+     "Busca web 2026-12-14 (AHPA 11/12, CRN, Benesch Law)"
+    ],
+    "scan_notes": "Artigo da AHPA lido na íntegra em 2026-12-14; texto do projeto/CRN/Benesch por trechos. Data de vigência: a Benesch diz “provavelmente 1º de janeiro de 2027” (sem cláusula de urgência); a CRN diz “a partir de 1º de janeiro de 2027”. Relacionadas, não reescritas: NT-2026-09-09-05 (creatina por fase da vida), NT-2026-10-19-08 (volume de creatina no X BR), NT-2026-11-29-03 (creatina para mulheres).",
+    "first_detected_date": "2026-11-10",
+    "latest_observation_date": "2026-12-14",
+    "prediction_freeze_date": "2026-12-14",
+    "next_review_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_013"
+   },
+   "translation": {
+    "translated_at": "2026-12-14T09:45:00-03:00",
+    "source_file": "trends/NT-2026-12-14-09.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-14-09",
+    "topic": "Age limits for muscle-building supplements — California AB 2030 (signed 28/09/2026, Chapter 720) bars selling dietary supplements 'labeled, marketed, or otherwise represented' for weight loss or muscle building (creatine and protein products marketed for muscle are widely read as in scope) to under-18s, with age verification in stores and e-commerce; commentators expect it to take effect 01/01/2027 (no operative date in the text; CRN, Benesch Law 16/11, AHPA 11/12 urging industry readiness). It went viral as an EN political meme in November (sweep 11-10: @alx ~142.8k impressions). No Brazilian equivalent; PT conversation on teens and creatine/whey is near zero this week",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-12-14",
+    "review_dates": {
+     "plus_7": "2026-12-21",
+     "plus_14": "2026-12-28",
+     "plus_30": "2027-01-13"
+    },
+    "next_review_date": "2026-12-21",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_013"
+   },
+   "cohort_id": "cohort_013",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-21",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-13",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-21"
   }
  ],
  "general_observations": [
@@ -44736,7 +46374,7 @@
   }
  ],
  "counts": {
-  "trends": 110,
+  "trends": 119,
   "reviews": 304,
   "observations": 359
  },
