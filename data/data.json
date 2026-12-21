@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T10:08:03-03:00",
+ "generated_at": "2026-12-21T09:01:54-03:00",
  "generated_tz": "America/Sao_Paulo",
- "build_date": "2026-12-20",
+ "build_date": "2026-12-21",
  "store": {
   "path": "/workspace/nutritrend"
  },
@@ -15,9 +15,9 @@
    "HIT": 32,
    "PARTIAL": 56,
    "MISS": 9,
-   "ANALYZING": 22
+   "ANALYZING": 32
   },
-  "total": 119,
+  "total": 129,
   "hit_rate": 0.7805,
   "hit_rate_hits": 32,
   "hit_rate_denominator": 41
@@ -583,6 +583,48 @@
     "NT-2026-12-14-07",
     "NT-2026-12-14-08",
     "NT-2026-12-14-09"
+   ],
+   "final": false
+  },
+  {
+   "cohort_id": "cohort_014",
+   "cohort_date": "2026-12-21",
+   "Radar_version": "Radar v0.1",
+   "Score_version": "NutriTrend Score v0.1",
+   "review_cadence_days": [
+    7,
+    14,
+    30
+   ],
+   "_source_file": "reviews/schedule_cohort_014.json",
+   "frozen_date": "2026-12-21",
+   "next_review_date": "2026-12-28",
+   "overdue": 0,
+   "reviews_count": 0,
+   "summary": {
+    "counts": {
+     "HIT": 0,
+     "PARTIAL": 0,
+     "MISS": 0,
+     "ANALYZING": 10
+    },
+    "total": 10,
+    "hit_rate": null,
+    "hit_rate_hits": 0,
+    "hit_rate_denominator": 0
+   },
+   "latest_checkpoint": null,
+   "trend_ids": [
+    "NT-2026-12-21-01",
+    "NT-2026-12-21-02",
+    "NT-2026-12-21-03",
+    "NT-2026-12-21-04",
+    "NT-2026-12-21-05",
+    "NT-2026-12-21-06",
+    "NT-2026-12-21-07",
+    "NT-2026-12-21-08",
+    "NT-2026-12-21-09",
+    "NT-2026-12-21-10"
    ],
    "final": false
   }
@@ -48717,6 +48759,1714 @@
     }
    ],
    "next_checkpoint": "2026-12-28"
+  },
+  {
+   "id": "NT-2026-12-21-01",
+   "frozen": {
+    "trend_id": "NT-2026-12-21-01",
+    "topic": "Brazil's dietary-supplement legal framework passes the Câmara plenary and heads to the Senate — on 16/12/2026, the Câmara dos Deputados approved rapporteur Felipe Carreras's (PSB-PE) substitute to PL 5.229/2025 (author Pedro Paulo, PSD-RJ), regulating production, labelling, advertising, online marketplace sales, and inspection of dietary supplements (whey, creatine, etc.). Key rules: Anvisa authorization + state sanitary license; Good Manufacturing Practice (CBPF) certification with mandatory final-product testing of every batch; only pre-authorized ingredients; excludes fortified foods and individualized compounded preparations from licensed pharmacies; raises penalties for counterfeiting/adulteration from 4–8 years to 10–20 years in prison (+1/3 serious injury, +1/2 death — up to 30 years, heinous crime) and bars convicted operators from returning to the sector (Agência Brasil 16/12; g1 16/12; Portal da Câmara 16/12; Máquina do Esporte 17/12)",
+    "canonical_topic_name": "Supplement legal framework (PL 5.229/2025) clears the Câmara and enters the Senate: what mandatory lot-by-lot testing, marketplace rules and 10–20 year adulteration penalties could mean for Brazilian supplement quality — and why nothing changes on shelves until Senate approval and presidential sanction",
+    "source_market": "BR (Native legislative event)",
+    "origin_community": "Câmara dos Deputados; Agência Brasil, g1, Máquina do Esporte; supplement industry & nutrition professionals",
+    "origin_type": "Legislative plenary approval (moving to Senate)",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (\"PL 5229\" OR \"PL 5.229\" OR (\"marco regulatório\" suplementos) OR (suplementos \"20 anos\" prisão)) lang:pt -is:retweet, live read 2026-12-21 ~08:53 SP (connectors/x get_posts_counts_recent, UTC days 14/12*–21/12*): 0;0;3;4;0;0;0;0 (7/7d). Morning sweep 12-18 noted 10 posts on 16/12 and 8 on 17/12 with broader query; cooled to 0 on 19–21/12.",
+    "reach": "Medium in national press (g1, Agência Brasil, Portal da Câmara, Máquina do Esporte); low social volume so far (@camaradeputados 349 imp; @o_antagonista ~3.2k imp per 12-18 sweep)",
+    "novelty": "High — first comprehensive statutory framework for dietary supplements in Brazil to clear a house of Congress, with heinous-crime penalties and mandatory batch testing",
+    "persistence_estimate": "High — Senate committee/plenary path in 2027 guarantees recurring waves of industry lobbying, CFN/ABIAD/Brasnutri positioning, and media coverage",
+    "brazil_presence": "Present/Native (approved in Câmara, pending Senate)",
+    "brazil_momentum": "Event-driven peak on 16–17/12, cooling into holiday recess; poised to reignite when Senate resumes in Feb 2027",
+    "primary_niches": [
+     "supplements",
+     "sports nutrition / hypertrophy",
+     "regulatory / consumer safety"
+    ],
+    "evidence_temperature": "Strong for the Câmara approval and core provisions (Portal da Câmara, Agência Brasil, g1 all align); exact Senate committee assignment, timeline, and potential amendments Unknown",
+    "misinformation_risk": "Medium — 'suplemento vai ficar proibido/caríssimo amanhã', 'manipulado entrou na mesma lei' (individualized compounded formulas are explicitly excluded), 'já virou lei'",
+    "audience_question_signal": "Expected — A lei já está valendo? Whey e creatina vão ficar mais caros ou mais seguros? Manipulado entra nessa regra? Como saber se uma marca é confiável hoje?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2027-01-20): (a) PL 5.229/2025 is NOT approved by the Senate plenary or sanctioned into law (Congress recess runs Dec–Jan); (b) ≥2 new public statements, analyses, or articles by Brazilian industry/professional bodies (CFN, CRN, ABIAD, Brasnutri, Abenutri) or national/trade press citing PL 5.229/2025 dated 2026-12-22 or later; (c) PT X volume (query above) stays below 50 posts/7d at each checkpoint (+7, +14, +30) during recess. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-regras-para-producao-e-venda-de-suplementos-alimentares",
+     "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-regras-mais-rigidas-para-suplementos-adulteracao-pode-levar-a-20-anos-de-prisao.ghtml",
+     "https://www.camara.leg.br/noticias/1330490-camara-aprova-projeto-que-regulamenta-producao-e-venda-de-suplementos-alimentares",
+     "https://maquinadoesporte.com.br/mercado/camara-aprova-marco-regulatorio-dos-suplementos-alimentares-que-movimentam-r-76-bilhoes-no-pais/"
+    ],
+    "key_accounts": [
+     "@camaradeputados",
+     "@o_antagonista",
+     "@politicalizan"
+    ],
+    "why_flagged": "Radar sweep 12-18 item 1: landmark legislative milestone for Profile B (Supplements) and Profile A (Sports/Hypertrophy), moving PL 5.229/2025 from stalled bill to Senate-bound framework.",
+    "ProfileA_relevance": 75,
+    "ProfileB_relevance": 95,
+    "merged_from": [
+     "Sweep 12-18 item 1 (PL 5.229/2025 Câmara plenary approval)",
+     "Live X search 2026-12-21"
+    ],
+    "scan_notes": "Follows closed trend NT-2026-11-16-03 (+30 ended 2026-12-16, which tracked the pre-vote stalled status and CFN advocacy); NT-2026-11-16-03 is frozen and untouched. This Cohort 014 record tracks the post-plenary Senate phase and market/professional reception. Related, not rewritten: NT-2026-10-19-04, NT-2026-11-09-07, NT-2026-11-29-02 (Anvisa supplement recalls).",
+    "first_detected_date": "2026-12-16",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-21-01",
+    "topic": "Marco regulatório dos suplementos alimentares no Brasil é aprovado no plenário da Câmara e segue para o Senado — em 16/12/2026, a Câmara dos Deputados aprovou o substitutivo do relator Felipe Carreras (PSB-PE) ao PL 5.229/2025 (autor Pedro Paulo, PSD-RJ), regulamentando produção, rotulagem, publicidade, vendas em marketplaces digitais e fiscalização de suplementos alimentares (whey, creatina etc.). Regras principais: autorização da Anvisa + licença sanitária estadual; Certificação de Boas Práticas de Fabricação (CBPF) com teste obrigatório no produto final de cada lote; apenas ingredientes previamente autorizados; exclui alimentos fortificados e preparações magistrais individualizadas de farmácias de manipulação licenciadas; eleva penas para falsificação/adulteração de 4–8 anos para 10–20 anos de prisão (+1/3 lesão grave, +1/2 morte — até 30 anos, crime hediondo) e proíbe condenados de voltar ao setor (Agência Brasil 16/12; g1 16/12; Portal da Câmara 16/12; Máquina do Esporte 17/12)",
+    "canonical_topic_name": "Marco legal dos suplementos (PL 5.229/2025) passa na Câmara e vai ao Senado: o que testes lote a lote, regras para marketplaces e penas de 10–20 anos por adulteração significam para a qualidade dos suplementos no Brasil — e por que nada muda nas prateleiras até a aprovação no Senado e sanção presidencial",
+    "source_market": "BR (evento legislativo nativo)",
+    "origin_community": "Câmara dos Deputados; Agência Brasil, g1, Máquina do Esporte; indústria de suplementos e profissionais de nutrição",
+    "origin_type": "Aprovação em plenário legislativo (enviado ao Senado)",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (\"PL 5229\" OR \"PL 5.229\" OR (\"marco regulatório\" suplementos) OR (suplementos \"20 anos\" prisão)) lang:pt -is:retweet, leitura ao vivo 2026-12-21 ~08:53 SP (connectors/x get_posts_counts_recent, dias UTC 14/12*–21/12*): 0;0;3;4;0;0;0;0 (7/7d). Varredura de 18/12 registrou 10 posts em 16/12 e 8 em 17/12 com consulta mais ampla; esfriou para 0 em 19–21/12.",
+    "reach": "Médio na imprensa nacional (g1, Agência Brasil, Portal da Câmara, Máquina do Esporte); volume social baixo até agora (@camaradeputados 349 imp; @o_antagonista ~3,2k imp segundo varredura de 18/12)",
+    "novelty": "Alta — primeiro marco legal abrangente para suplementos alimentares no Brasil a passar por uma casa do Congresso, com pena de crime hediondo e teste obrigatório por lote",
+    "persistence_estimate": "Alta — tramitação em comissões e plenário do Senado em 2027 garante novas ondas de lobby setorial, posicionamentos de CFN/ABIAD/Brasnutri e cobertura de imprensa",
+    "brazil_presence": "Presente/Nativo (aprovado na Câmara, pendente no Senado)",
+    "brazil_momentum": "Pico pontual em 16–17/12 esfriando no recesso parlamentar; tende a reacender com a retomada do Senado em fev/2027",
+    "primary_niches": [
+     "suplementos",
+     "nutrição esportiva / hipertrofia",
+     "regulação / segurança do consumidor"
+    ],
+    "evidence_temperature": "Forte para a aprovação na Câmara e dispositivos centrais (Portal da Câmara, Agência Brasil e g1 convergem); comissão de destino no Senado, prazo e eventuais emendas são desconhecidos",
+    "misinformation_risk": "Médio — “suplemento vai ficar proibido/caríssimo amanhã”, “manipulado entrou na mesma lei” (preparações magistrais individualizadas foram explicitamente excluídas), “já virou lei”",
+    "audience_question_signal": "Esperado — A lei já está valendo? Whey e creatina vão ficar mais caros ou mais seguros? Manipulado entra nessa regra? Como saber se uma marca é confiável hoje?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2027-01-20): (a) o PL 5.229/2025 NÃO é aprovado no plenário do Senado nem sancionado em lei (recesso do Congresso em dez–jan); (b) ≥2 novas notas públicas, análises ou matérias de entidades brasileiras (CFN, CRN, ABIAD, Brasnutri, Abenutri) ou imprensa nacional/especializada citam o PL 5.229/2025 com data a partir de 2026-12-22; (c) o volume no X PT (consulta acima) permanece abaixo de 50 posts/7d em cada checkpoint (+7, +14, +30) durante o recesso. Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-regras-para-producao-e-venda-de-suplementos-alimentares",
+     "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-regras-mais-rigidas-para-suplementos-adulteracao-pode-levar-a-20-anos-de-prisao.ghtml",
+     "https://www.camara.leg.br/noticias/1330490-camara-aprova-projeto-que-regulamenta-producao-e-venda-de-suplementos-alimentares",
+     "https://maquinadoesporte.com.br/mercado/camara-aprova-marco-regulatorio-dos-suplementos-alimentares-que-movimentam-r-76-bilhoes-no-pais/"
+    ],
+    "key_accounts": [
+     "@camaradeputados",
+     "@o_antagonista",
+     "@politicalizan"
+    ],
+    "why_flagged": "Varredura 18/12 item 1: marco legislativo central para o Perfil B (Suplementos) e Perfil A (Esporte/Hipertrofia), tirando o PL 5.229/2025 da gaveta rumo ao Senado.",
+    "ProfileA_relevance": 75,
+    "ProfileB_relevance": 95,
+    "merged_from": [
+     "Varredura 18/12 item 1 (aprovação do PL 5.229/2025 no plenário da Câmara)",
+     "Busca ao vivo no X 2026-12-21"
+    ],
+    "scan_notes": "Sucede a tendência encerrada NT-2026-11-16-03 (+30 finalizado em 2026-12-16, que acompanhou o projeto parado pré-votação e a atuação do CFN); NT-2026-11-16-03 segue congelada e intocada. Este registro da Coorte 014 acompanha a fase pós-plenário no Senado e a repercussão no mercado/categoria. Relacionadas, não reescritas: NT-2026-10-19-04, NT-2026-11-09-07, NT-2026-11-29-02 (recolhimentos de suplementos pela Anvisa).",
+    "first_detected_date": "2026-12-16",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "translation": {
+    "translated_at": "2026-12-21T09:00:00-03:00",
+    "source_file": "trends/NT-2026-12-21-01.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-21-01",
+    "topic": "Brazil's dietary-supplement legal framework passes the Câmara plenary and heads to the Senate — on 16/12/2026, the Câmara dos Deputados approved rapporteur Felipe Carreras's (PSB-PE) substitute to PL 5.229/2025 (author Pedro Paulo, PSD-RJ), regulating production, labelling, advertising, online marketplace sales, and inspection of dietary supplements (whey, creatine, etc.). Key rules: Anvisa authorization + state sanitary license; Good Manufacturing Practice (CBPF) certification with mandatory final-product testing of every batch; only pre-authorized ingredients; excludes fortified foods and individualized compounded preparations from licensed pharmacies; raises penalties for counterfeiting/adulteration from 4–8 years to 10–20 years in prison (+1/3 serious injury, +1/2 death — up to 30 years, heinous crime) and bars convicted operators from returning to the sector (Agência Brasil 16/12; g1 16/12; Portal da Câmara 16/12; Máquina do Esporte 17/12)",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "next_review_date": "2026-12-28",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_014"
+   },
+   "cohort_id": "cohort_014",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-20",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-28"
+  },
+  {
+   "id": "NT-2026-12-21-02",
+   "frozen": {
+    "trend_id": "NT-2026-12-21-02",
+    "topic": "Brazilian Diabetes Society (SBD) publishes technical-scientific guidance on nutritional management for patients using GLP-1 analogues and other incretins — published 17/12/2026 by SBD's Nutrition Department (Gestão 2026–2027, coord. Daniela Lopes Gomes & Letícia Fuganti Campos). Sets concrete clinical benchmarks for Brazilian dietitians: 20–30 g protein per meal; fiber 21–35 g/day (women) and 30–38 g/day (men) in a 50/50 soluble/insoluble split; hydration 2.3–3 L/day (35–40 mL/kg) monitored via 2–3 day logs; practical GI-symptom protocols (nausea, vomiting, diarrhea, constipation — occurring in up to 70% of users); deficiency screening (vitamin D, iron, calcium; heightened risk below 1,200 kcal/d women / 1,800 kcal/d men); and longitudinal body-composition tracking using a single standardized method (25–39% of weight loss can be fat-free mass)",
+    "canonical_topic_name": "SBD's new Brazilian clinical nutrition guidance for GLP-1/incretin users: concrete targets for protein distribution, fiber, hydration, GI symptoms, micronutrient screening, and standardized lean-mass monitoring",
+    "source_market": "BR (Native clinical society publication)",
+    "origin_community": "Sociedade Brasileira de Diabetes (SBD) — Departamento de Nutrição",
+    "origin_type": "Medical/nutrition society technical-scientific contribution",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (\"Sociedade Brasileira de Diabetes\" OR SBD) (GLP-1 OR incretinas OR \"manejo nutricional\" OR semaglutida) lang:pt -is:retweet, live read 2026-12-21 ~08:53 SP (UTC days 14/12*–21/12*): 0;0;0;0;2;0;0;0 (2/7d). Early clinical diffusion; not yet echoed in mainstream press.",
+    "reach": "Low social reach so far; high institutional authority among Brazilian nutritionists, endocrinologists, and diabetes educators",
+    "novelty": "High — first detailed Brazilian society technical document dedicated specifically to nutritionist workflows on GLP-1/incretin therapies with quantified local targets",
+    "persistence_estimate": "High — reference document likely to be cited across courses, CRN/CFN discussions, and clinical protocols throughout 2027",
+    "brazil_presence": "Present/Native (published on diabetes.org.br)",
+    "brazil_momentum": "Just published (17/12); pre-diffusion among practicing clinicians",
+    "primary_niches": [
+     "GLP-1 / obesity clinic",
+     "clinical nutrition / diabetes",
+     "body composition / lean mass"
+    ],
+    "evidence_temperature": "Strong institutional guidance synthesizing 2025–2026 literature (cites 41-RCT systematic review showing only 2 trials measured dietary intake, 461k-patient cohort with 22.4% deficiency incidence at 12 months, and 2026 review of >480k adults); some nutrient targets remain expert consensus due to limited RCT dietary data",
+    "misinformation_risk": "Low-Medium — risk of oversimplifying targets ('todo mundo em caneta precisa de suplemento X') rather than individualized dietary recall and lab screening",
+    "audience_question_signal": "Expected — Quanta proteína por refeição na caneta? Quais exames pedir para evitar deficiência? Como lidar com constipação e náusea sem largar o tratamento?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2027-01-20): (a) ≥2 Brazilian clinical/nutrition portals, medical-society newsletters, or national health outlets cite or summarize SBD's GLP-1 nutritional management guidance (dated 2026-12-22 or later); (b) PT X mentions of SBD + GLP-1/manejo nutricional remain a niche professional conversation (<30 posts/7d at each checkpoint); (c) the document remains publicly available on diabetes.org.br without retraction. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://diabetes.org.br/contribuicao-tecnico-cientifica-sobre-manejo-nutricional-empacientes-em-uso-de-analogos-de-glp-1-e-demais-incretinas/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Web discovery 2026-12-21: native Brazilian clinical society guidance published 17/12/2026 giving nutritionists an authoritative local reference for GLP-1 care.",
+    "ProfileA_relevance": 40,
+    "ProfileB_relevance": 50,
+    "merged_from": [
+     "Web discovery 2026-12-21 (SBD GLP-1 nutritional management contribution)"
+    ],
+    "scan_notes": "Full document fetched and verified on diabetes.org.br on 2026-12-21 (search index date 2026-12-17). Related, not rewritten: NT-2026-09-28-07 (micronutrient adequacy on GLP-1 — US/RD checklist), NT-2026-11-02-01 (Anvisa vs GLP-1 lean-mass supplement claims).",
+    "first_detected_date": "2026-12-17",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-21-02",
+    "topic": "Sociedade Brasileira de Diabetes (SBD) publica Contribuição Técnico-Científica sobre Manejo Nutricional em Pacientes em Uso de Análogos de GLP-1 e Demais Incretinas — publicada em 17/12/2026 pelo Departamento de Nutrição da SBD (Gestão 2026–2027, coord. Daniela Lopes Gomes e Letícia Fuganti Campos). Estabelece metas clínicas concretas para nutricionistas brasileiros: 20–30 g de proteína por refeição; fibras de 21–35 g/dia (mulheres) e 30–38 g/dia (homens) na proporção 50/50 solúveis/insolúveis; hidratação de 2,3–3 L/dia (35–40 mL/kg) monitorada por registro de 2–3 dias; condutas práticas para sintomas gastrointestinais (náuseas, vômitos, diarreia, constipação — presentes em até 70% dos usuários); rastreamento de deficiências (vitamina D, ferro, cálcio; risco aumentado abaixo de 1.200 kcal/d em mulheres e 1.800 kcal/d em homens); e acompanhamento longitudinal da composição corporal com método padronizado único (25–39% da perda ponderal pode ser massa livre de gordura)",
+    "canonical_topic_name": "Nova orientação clínica brasileira da SBD para manejo nutricional com GLP-1/incretinas: metas concretas de distribuição proteica, fibras, hidratação, sintomas GI, rastreamento de micronutrientes e monitoramento padronizado de massa magra",
+    "source_market": "BR (publicação nativa de sociedade clínica)",
+    "origin_community": "Sociedade Brasileira de Diabetes (SBD) — Departamento de Nutrição",
+    "origin_type": "Contribuição técnico-científica de sociedade médica/nutricional",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (\"Sociedade Brasileira de Diabetes\" OR SBD) (GLP-1 OR incretinas OR \"manejo nutricional\" OR semaglutida) lang:pt -is:retweet, leitura ao vivo 2026-12-21 ~08:53 SP (dias UTC 14/12*–21/12*): 0;0;0;0;2;0;0;0 (2/7d). Difusão clínica inicial; ainda sem eco na imprensa geral.",
+    "reach": "Alcance social baixo até o momento; alta autoridade institucional entre nutricionistas, endocrinologistas e educadores em diabetes no Brasil",
+    "novelty": "Alta — primeiro documento técnico detalhado de uma sociedade brasileira dedicado especificamente ao fluxo do nutricionista em terapias GLP-1/incretínicas com metas locais quantificadas",
+    "persistence_estimate": "Alta — documento de referência com forte potencial de citação em cursos, discussões do CRN/CFN e protocolos clínicos ao longo de 2027",
+    "brazil_presence": "Presente/Nativo (publicado em diabetes.org.br)",
+    "brazil_momentum": "Recém-publicado (17/12); em fase de pré-difusão entre clínicos",
+    "primary_niches": [
+     "GLP-1 / clínica de obesidade",
+     "nutrição clínica / diabetes",
+     "composição corporal / massa magra"
+    ],
+    "evidence_temperature": "Orientação institucional forte sintetizando literatura de 2025–2026 (cita revisão sistemática de 41 ECRs em que apenas 2 avaliaram ingestão alimentar, coorte de 461 mil pacientes com 22,4% de deficiências em 12 meses e revisão de 2026 com >480 mil adultos); algumas metas seguem consenso de especialistas pela escassez de dados dietéticos em ECRs",
+    "misinformation_risk": "Baixo-Médio — risco de simplificação excessiva (“todo mundo na caneta precisa de suplemento X”) em vez de recordatório individualizado e rastreamento laboratorial",
+    "audience_question_signal": "Esperado — Quanta proteína por refeição na caneta? Quais exames pedir para evitar deficiência? Como lidar com constipação e náusea sem largar o tratamento?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2027-01-20): (a) ≥2 portais clínicos/de nutrição brasileiros, boletins de sociedades médicas ou veículos nacionais de saúde citam ou resumem a orientação da SBD sobre manejo nutricional em GLP-1 (com data a partir de 2026-12-22); (b) menções no X PT a SBD + GLP-1/manejo nutricional permanecem conversa técnica de nicho (<30 posts/7d em cada checkpoint); (c) o documento segue publicado em diabetes.org.br sem retratação. Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://diabetes.org.br/contribuicao-tecnico-cientifica-sobre-manejo-nutricional-empacientes-em-uso-de-analogos-de-glp-1-e-demais-incretinas/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Descoberta web 2026-12-21: orientação clínica nativa brasileira publicada em 17/12/2026 oferecendo aos nutricionistas uma referência local de peso para o atendimento de pacientes em GLP-1.",
+    "ProfileA_relevance": 40,
+    "ProfileB_relevance": 50,
+    "merged_from": [
+     "Descoberta web 2026-12-21 (Contribuição Técnico-Científica SBD — manejo nutricional GLP-1)"
+    ],
+    "scan_notes": "Documento completo acessado e verificado em diabetes.org.br em 2026-12-21 (data de indexação 2026-12-17). Relacionadas, não reescritas: NT-2026-09-28-07 (adequação de micronutrientes em GLP-1 — checklist RD EUA), NT-2026-11-02-01 (Anvisa vs alegações de massa magra para GLP-1 em suplementos).",
+    "first_detected_date": "2026-12-17",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "translation": {
+    "translated_at": "2026-12-21T09:00:00-03:00",
+    "source_file": "trends/NT-2026-12-21-02.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-21-02",
+    "topic": "Brazilian Diabetes Society (SBD) publishes technical-scientific guidance on nutritional management for patients using GLP-1 analogues and other incretins — published 17/12/2026 by SBD's Nutrition Department (Gestão 2026–2027, coord. Daniela Lopes Gomes & Letícia Fuganti Campos). Sets concrete clinical benchmarks for Brazilian dietitians: 20–30 g protein per meal; fiber 21–35 g/day (women) and 30–38 g/day (men) in a 50/50 soluble/insoluble split; hydration 2.3–3 L/day (35–40 mL/kg) monitored via 2–3 day logs; practical GI-symptom protocols (nausea, vomiting, diarrhea, constipation — occurring in up to 70% of users); deficiency screening (vitamin D, iron, calcium; heightened risk below 1,200 kcal/d women / 1,800 kcal/d men); and longitudinal body-composition tracking using a single standardized method (25–39% of weight loss can be fat-free mass)",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "next_review_date": "2026-12-28",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_014"
+   },
+   "cohort_id": "cohort_014",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-20",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-28"
+  },
+  {
+   "id": "NT-2026-12-21-03",
+   "frozen": {
+    "trend_id": "NT-2026-12-21-03",
+    "topic": "Brazilian supplement contract manufacturing pivots to 'GLP-1 compact formats' as pens reach 7.5% of Brazilian households (4.5M+ homes) — reported 14/12/2026: contract manufacturer Pronutrition announced factory-line adjustments for GLP-1 consumers facing reduced meal volume, launching compact nutrient-dense formats such as 'Fibras em Gel' (5.8 g fiber in a 20 g sachet, developed with Ocean Drop). Market benchmarks cited: Worldpanel by Numerator shows GLP-1 household penetration tripled from 2.4% (Mar/2026) to 7.5% (Sep–Oct/2026, >4.5M homes); GLP-1 households buy 5.4 supplement categories on average vs 3.5 nationally (+54%) and 43% routinely inspect nutrition facts/ingredient lists vs 30% overall; Galunion reports 51% of current/past users cut portion sizes (Brasil Inovador 14/12)",
+    "canonical_topic_name": "Compact 'GLP-1 companion' supplements in Brazil: contract manufacturers pivot to gels and high-density sachets as GLP-1 households buy 54% more supplement categories — how nutritionists evaluate necessity vs opportunistic packaging",
+    "source_market": "BR (Native B2B supplement industry shift)",
+    "origin_community": "Pronutrition, Ocean Drop, Worldpanel by Numerator, Galunion; Brazilian supplement trade press",
+    "origin_type": "Industry B2B product-line pivot + consumer panel data",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X (Pronutrition OR (\"4,5 milhões\" lares GLP-1) OR (\"Fibras em Gel\" \"Ocean Drop\") OR (suplementos \"GLP-1\" lares)) lang:pt -is:retweet, live read 2026-12-21 ~08:53 SP (UTC days 14/12*–21/12*): 0;0;0;0;0;0;0;0 (0/7d). Pure B2B/trade-press signal not yet on X.",
+    "reach": "Low social reach; high commercial significance for Brazilian supplement brands and clinical prescribers",
+    "novelty": "Medium-High — first Brazilian contract-manufacturer (CDMO) pivot to compact gel/sachet GLP-1 formats backed by fresh 7.5% / 4.5M-household Worldpanel data",
+    "persistence_estimate": "High — structural market expansion as national generic pens lower prices (Scanntech 31% share in Nov/2026)",
+    "brazil_presence": "Present/Native (B2B launches underway in Brazil)",
+    "brazil_momentum": "Early commercial wave; consumer awareness still building",
+    "primary_niches": [
+     "supplements",
+     "GLP-1 / obesity clinic",
+     "consumer behavior / label literacy"
+    ],
+    "evidence_temperature": "Medium — commercial/panel figures (Worldpanel, Galunion, Pronutrition) are industry-reported and not independently audited; clinical need for gel-format fibers depends on individual intake and GI tolerance",
+    "misinformation_risk": "Medium-High — 'quem usa caneta precisa de suplemento específico para GLP-1', potential Anvisa claim-compliance pitfalls if brands imply therapeutic/lean-mass protection",
+    "audience_question_signal": "Expected — Preciso comprar fibra em gel ou suplemento 'para GLP-1'? Vale o preço por grama de fibra/proteína? Como evitar gastar à toa com 5–6 suplementos?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2027-01-20): (a) ≥2 Brazilian supplement or functional-food brands/trade outlets announce or cover compact/high-density 'GLP-1 companion' formats (gels, shots, sachets, mini-RTDs) or cite the 4.5M-household / 5.4-category benchmark (dated 2026-12-22 or later); (b) no new Anvisa formal category specifically named 'suplemento para GLP-1' is created; (c) PT X mentions of Pronutrition/Fibras em Gel/GLP-1 compact supplements stay <20 posts/7d (B2B/Instagram-led, not X-led). All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://brasilinovador.com.br/pronutrition-ajusta-suplementos-apos-glp-1-atingir-45-mi-de-lares-no-brasil/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Web discovery 2026-12-21: high-signal Profile B (Supplements) commercial pivot showing B2B Brazilian supplement factories building compact formats for 4.5M GLP-1 households.",
+    "ProfileA_relevance": 30,
+    "ProfileB_relevance": 85,
+    "merged_from": [
+     "Web discovery 2026-12-21 (Pronutrition / Worldpanel 4.5M GLP-1 households)"
+    ],
+    "scan_notes": "Article fetched 2026-12-21. Distinct from closed NT-2026-09-21-03 (Nestlé Nutren Control ONS) and active/closed NT-2026-11-02-01 (Equaliv Anvisa claim recall): tracks the B2B contract-manufacturing wave into compact gels/sachets and the new 7.5% / 5.4-category supplement consumption data.",
+    "first_detected_date": "2026-12-14",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-21-03",
+    "topic": "Terceirização brasileira de suplementos migra para “formatos compactos GLP-1” com canetas atingindo 7,5% dos lares no Brasil (4,5 milhões+) — noticiado em 14/12/2026: a fabricante terceirista Pronutrition anunciou readequação fabril para atender usuários de GLP-1 com redução no volume das refeições, lançando formatos compactos de alta densidade nutricional como “Fibras em Gel” (5,8 g de fibras em sachê de 20 g, em parceria com a Ocean Drop). Dados de mercado citados: Worldpanel by Numerator mostra que a penetração domiciliar de GLP-1 triplicou de 2,4% (mar/2026) para 7,5% (set–out/2026, >4,5 milhões de lares); lares com GLP-1 consomem 5,4 categorias de suplementos em média contra 3,5 na média nacional (+54%) e 43% checam rótulos/ingredientes rotineiramente contra 30% no geral; a Galunion aponta que 51% dos usuários atuais ou passados reduziram porções (Brasil Inovador 14/12)",
+    "canonical_topic_name": "Suplementos compactos “companheiros de GLP-1” no Brasil: indústrias terceiristas migram para géis e sachês de alta densidade enquanto lares com GLP-1 compram 54% mais categorias de suplementos — como o nutricionista avalia necessidade vs embalagem oportunista",
+    "source_market": "BR (movimento B2B nativo da indústria de suplementos)",
+    "origin_community": "Pronutrition, Ocean Drop, Worldpanel by Numerator, Galunion; imprensa especializada de suplementos no Brasil",
+    "origin_type": "Readequação de linha fabril B2B + dados de painel de consumo",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT (Pronutrition OR (\"4,5 milhões\" lares GLP-1) OR (\"Fibras em Gel\" \"Ocean Drop\") OR (suplementos \"GLP-1\" lares)) lang:pt -is:retweet, leitura ao vivo 2026-12-21 ~08:53 SP (dias UTC 14/12*–21/12*): 0;0;0;0;0;0;0;0 (0/7d). Sinal estritamente B2B/imprensa setorial, ainda fora do X.",
+    "reach": "Alcance social baixo; alta relevância comercial para marcas brasileiras de suplementos e prescritores clínicos",
+    "novelty": "Média-Alta — primeira readequação declarada de uma terceirista brasileira (CDMO) para formatos compactos em gel/sachê voltados a GLP-1, ancorada em dado inédito de 7,5% / 4,5 milhões de lares da Worldpanel",
+    "persistence_estimate": "Alta — expansão estrutural de mercado à medida que canetas nacionais reduzem preços (Scanntech: 31% de participação em nov/2026)",
+    "brazil_presence": "Presente/Nativo (lançamentos B2B em andamento no Brasil)",
+    "brazil_momentum": "Onda comercial inicial; percepção do consumidor ainda em formação",
+    "primary_niches": [
+     "suplementos",
+     "GLP-1 / clínica de obesidade",
+     "comportamento de consumo / leitura de rótulos"
+    ],
+    "evidence_temperature": "Média — números comerciais/de painel (Worldpanel, Galunion, Pronutrition) são reportados pela indústria e não auditados de forma independente; necessidade clínica de fibras em gel depende da ingestão e tolerância GI individual",
+    "misinformation_risk": "Médio-Alto — “quem usa caneta precisa de suplemento específico para GLP-1”, além de risco regulatório na Anvisa caso marcas sugiram alegações terapêuticas ou de preservação de massa magra",
+    "audience_question_signal": "Esperado — Preciso comprar fibra em gel ou suplemento “para GLP-1”? Vale o preço por grama de fibra/proteína? Como evitar gastar à toa com 5–6 suplementos?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2027-01-20): (a) ≥2 marcas brasileiras de suplementos/alimentos funcionais ou veículos setoriais anunciam ou cobrem formatos compactos/alta densidade voltados a usuários de GLP-1 (géis, shots, sachês, mini-RTDs) ou citam o marco de 4,5 milhões de lares / 5,4 categorias (a partir de 2026-12-22); (b) a Anvisa NÃO cria categoria formal chamada “suplemento para GLP-1”; (c) menções no X PT a Pronutrition/Fibras em Gel/suplementos compactos GLP-1 seguem <20 posts/7d (puxado por B2B/Instagram, não X). Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://brasilinovador.com.br/pronutrition-ajusta-suplementos-apos-glp-1-atingir-45-mi-de-lares-no-brasil/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Descoberta web 2026-12-21: sinal comercial de alta relevância para o Perfil B (Suplementos = 85), mostrando fábricas terceiristas no Brasil criando formatos compactos para 4,5 milhões de lares com GLP-1.",
+    "ProfileA_relevance": 30,
+    "ProfileB_relevance": 85,
+    "merged_from": [
+     "Descoberta web 2026-12-21 (Pronutrition / Worldpanel 4,5 milhões de lares GLP-1)"
+    ],
+    "scan_notes": "Matéria lida na íntegra em 2026-12-21. Distinta da encerrada NT-2026-09-21-03 (Nestlé Nutren Control SNO) e de NT-2026-11-02-01 (Equaliv/Anvisa): acompanha a onda de terceirização B2B para géis/sachês compactos e o novo dado de 7,5% / 5,4 categorias de suplementos.",
+    "first_detected_date": "2026-12-14",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "translation": {
+    "translated_at": "2026-12-21T09:00:00-03:00",
+    "source_file": "trends/NT-2026-12-21-03.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-21-03",
+    "topic": "Brazilian supplement contract manufacturing pivots to 'GLP-1 compact formats' as pens reach 7.5% of Brazilian households (4.5M+ homes) — reported 14/12/2026: contract manufacturer Pronutrition announced factory-line adjustments for GLP-1 consumers facing reduced meal volume, launching compact nutrient-dense formats such as 'Fibras em Gel' (5.8 g fiber in a 20 g sachet, developed with Ocean Drop). Market benchmarks cited: Worldpanel by Numerator shows GLP-1 household penetration tripled from 2.4% (Mar/2026) to 7.5% (Sep–Oct/2026, >4.5M homes); GLP-1 households buy 5.4 supplement categories on average vs 3.5 nationally (+54%) and 43% routinely inspect nutrition facts/ingredient lists vs 30% overall; Galunion reports 51% of current/past users cut portion sizes (Brasil Inovador 14/12)",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "next_review_date": "2026-12-28",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_014"
+   },
+   "cohort_id": "cohort_014",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-20",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-28"
+  },
+  {
+   "id": "NT-2026-12-21-04",
+   "frozen": {
+    "trend_id": "NT-2026-12-21-04",
+    "topic": "ADA Standards of Care in Diabetes — 2027 released (14/12/2026): broadens continuous glucose monitor (CGM) recommendations (including consideration at diabetes onset and based on background glucose-lowering therapy), introduces CGM-derived Glucose Management Indicator (GMI) as an A1C proxy when A1C is unreliable, updates cardiovascular/lipid guidance (PREVENT equations, Lp(a), ApoB), and expands early SGLT2i/GLP-1 and CGM/AID guidance in CKD — sparking viral EN clinical chatter around 'metformin is no longer the automatic first-line drug' (ADA Press Release 14/12; Diabetes Care Vol. 50 Suppl. 1; Medscape)",
+    "canonical_topic_name": "ADA Standards of Care 2027: expanded CGM access, GMI, ApoB/Lp(a), and why 'metformin lost first-line status' is an oversimplification — what Brazilian nutritionists need to know for diabetes counseling",
+    "source_market": "US / Global clinical guideline",
+    "origin_community": "American Diabetes Association (ADA); Diabetes Care; Medscape; international endocrinology X",
+    "origin_type": "Annual flagship clinical practice guideline",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "EN X (\"ADA\" OR \"American Diabetes Association\") (\"Standards of Care\" \"2027\" OR \"2027 Standards\") -is:retweet, live read 2026-12-21 ~08:53 SP (UTC days 14/12*–21/12*): 15;27;19;13;13;15;18;4 (124/7d; sustained 13–27/day). PT X (\"ADA 2027\" OR \"Standards of Care 2027\" OR (\"diretriz\" ADA 2027 diabetes)) lang:pt -is:retweet: 0;0;0;0;0;1;1;0 (2/7d). Morning sweep broader EN query hit 176/7d.",
+    "reach": "High in EN clinical X (@DrAmbrishMithal 6.2k imp, @Aiwithjaxon 1.4k imp, @somasview52 678 imp); minimal in PT so far",
+    "novelty": "Medium-High — annual guideline, but 2027 edition carries high-visibility CGM-at-onset, ApoB/Lp(a), and pharmacologic hierarchy headlines",
+    "persistence_estimate": "High — ADA Standards set the clinical agenda for 12 months and heavily influence Brazilian medical/nutrition congresses and SBD updates",
+    "brazil_presence": "Minimal (2 PT posts/7d; not yet covered by Brazilian mainstream media)",
+    "brazil_momentum": "Pre-migration; expected to enter PT clinical/nutrition feeds in late Dec 2026 and Jan 2027",
+    "primary_niches": [
+     "clinical nutrition / diabetes",
+     "cardiometabolic / lipids",
+     "glucose monitoring (CGM)"
+    ],
+    "evidence_temperature": "Very Strong — flagship peer-reviewed guideline (Diabetes Care Vol. 50, Suppl. 1); viral social framing ('metformin is dead') exaggerates individualized cardiorenal-risk stratification",
+    "misinformation_risk": "Medium — 'metformina não presta mais', 'todo diabético tipo 2 tem que usar sensor CGM caro', patients self-adjusting medication",
+    "audience_question_signal": "Expected — Posso parar a metformina? Vale a pena colocar sensor de glicose mesmo no início do diabetes? O que é ApoB e Lp(a) no meu exame?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2027-01-20): (a) ≥3 Brazilian medical, nutrition, or health-news portals/societies (e.g., SBD, Medscape PT, PEBMED, Afya, Portal Hospitais, Veja Saúde, Folha) publish PT-BR summaries of the ADA 2027 Standards of Care dated 2026-12-22 or later; (b) PT X mentions of ADA 2027 rise above the 2/7d baseline (≥10 posts in at least one 7-day window by +30); (c) EN X discussion remains active (>30 posts/7d at +7). All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027",
+     "https://diabetesjournals.org/care/article/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment",
+     "https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes",
+     "https://www.medscape.com/viewarticle/ada-2027-standards-care-expand-cgm-sglt2i-and-glp-1-guidance-2026a1001cdi"
+    ],
+    "key_accounts": [
+     "@DrAmbrishMithal",
+     "@Aiwithjaxon",
+     "@somasview52"
+    ],
+    "why_flagged": "Radar sweep 12-21 item 4 + live X verification: sustained EN clinical wave (124–176/7d) with near-zero PT propagation (2/7d) — classic Migration Candidate.",
+    "ProfileA_relevance": 20,
+    "ProfileB_relevance": 25,
+    "merged_from": [
+     "Sweep 12-21 item 4 (ADA Standards of Care 2027)",
+     "Live X search 2026-12-21"
+    ],
+    "scan_notes": "ADA press release verified directly 2026-12-21. No prior ADA Standards trend in store (0 matches across 119 trends).",
+    "first_detected_date": "2026-12-14",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-21-04",
+    "topic": "ADA Standards of Care in Diabetes — 2027 divulgada (14/12/2026): amplia recomendações de monitoramento contínuo de glicose (CGM, incluindo considerar no início do diabetes e conforme a terapia de base), introduz o Indicador de Manejo Glicêmico (GMI) derivado do CGM como proxy de HbA1c quando esta não é confiável, atualiza diretrizes cardiovasculares e lipídicas (equações PREVENT, Lp(a), ApoB) e expande o uso precoce de iSGLT2/GLP-1 e CGM/AID na doença renal crônica — gerando debate viral no X em inglês com a narrativa “metformina não é mais a 1ª linha automática” (comunicado ADA 14/12; Diabetes Care Vol. 50 Supl. 1; Medscape)",
+    "canonical_topic_name": "ADA Standards of Care 2027: expansão do CGM, GMI, ApoB/Lp(a) e por que dizer que “a metformina perdeu a 1ª linha” é uma simplificação — o que nutricionistas brasileiros precisam saber no manejo do diabetes",
+    "source_market": "EUA / diretriz clínica global",
+    "origin_community": "American Diabetes Association (ADA); Diabetes Care; Medscape; X internacional de endocrinologia",
+    "origin_type": "Diretriz anual de referência em prática clínica",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "X EN (\"ADA\" OR \"American Diabetes Association\") (\"Standards of Care\" \"2027\" OR \"2027 Standards\") -is:retweet, leitura ao vivo 2026-12-21 ~08:53 SP (dias UTC 14/12*–21/12*): 15;27;19;13;13;15;18;4 (124/7d; sustentado em 13–27/dia). X PT (\"ADA 2027\" OR \"Standards of Care 2027\" OR (\"diretriz\" ADA 2027 diabetes)) lang:pt -is:retweet: 0;0;0;0;0;1;1;0 (2/7d). Consulta EN mais ampla na varredura matinal chegou a 176/7d.",
+    "reach": "Alto no X clínico em inglês (@DrAmbrishMithal 6,2k imp, @Aiwithjaxon 1,4k imp, @somasview52 678 imp); mínimo em português até agora",
+    "novelty": "Média-Alta — diretriz anual, mas a edição 2027 traz manchetes de alta visibilidade sobre CGM no início do quadro, ApoB/Lp(a) e hierarquia farmacológica",
+    "persistence_estimate": "Alta — os Standards da ADA pautam a clínica por 12 meses e influenciam fortemente congressos brasileiros e atualizações da SBD",
+    "brazil_presence": "Mínima (2 posts PT/7d; ainda fora da grande imprensa brasileira)",
+    "brazil_momentum": "Pré-migração; esperado em feeds clínicos e de nutrição em PT no fim de dez/2026 e jan/2027",
+    "primary_niches": [
+     "nutrição clínica / diabetes",
+     "cardiometabólico / lipídios",
+     "monitoramento de glicose (CGM)"
+    ],
+    "evidence_temperature": "Muito forte — diretriz revisada por pares de referência mundial (Diabetes Care Vol. 50, Supl. 1); o enquadramento viral (“metformina morreu”) exagera a estratificação individualizada de risco cardiorrenal",
+    "misinformation_risk": "Médio — “metformina não presta mais”, “todo diabético tipo 2 tem que usar sensor CGM caro”, pacientes ajustando medicação por conta própria",
+    "audience_question_signal": "Esperado — Posso parar a metformina? Vale a pena colocar sensor de glicose mesmo no início do diabetes? O que é ApoB e Lp(a) no meu exame?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2027-01-20): (a) ≥3 portais brasileiros médicos, de nutrição ou de saúde/sociedades (ex.: SBD, Medscape PT, PEBMED, Afya, Portal Hospitais, Veja Saúde, Folha) publicam resumos em PT-BR dos ADA 2027 Standards of Care com data a partir de 2026-12-22; (b) menções em PT no X a ADA 2027 superam a linha de base de 2/7d (≥10 posts em ao menos uma janela de 7 dias até +30); (c) a discussão no X EN segue ativa (>30 posts/7d em +7). Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "55%",
+    "key_sources": [
+     "https://diabetes.org/newsroom/press-releases/american-diabetes-association-releases-standards-care-diabetes-2027",
+     "https://diabetesjournals.org/care/article/50/Supplement_1/S209/173038/9-Pharmacologic-Approaches-to-Glycemic-Treatment",
+     "https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes",
+     "https://www.medscape.com/viewarticle/ada-2027-standards-care-expand-cgm-sglt2i-and-glp-1-guidance-2026a1001cdi"
+    ],
+    "key_accounts": [
+     "@DrAmbrishMithal",
+     "@Aiwithjaxon",
+     "@somasview52"
+    ],
+    "why_flagged": "Varredura 21/12 item 4 + verificação ao vivo no X: onda clínica sustentada em EN (124–176/7d) com propagação quase zero em PT (2/7d) — Migration Candidate clássico.",
+    "ProfileA_relevance": 20,
+    "ProfileB_relevance": 25,
+    "merged_from": [
+     "Varredura 21/12 item 4 (ADA Standards of Care 2027)",
+     "Busca ao vivo no X 2026-12-21"
+    ],
+    "scan_notes": "Comunicado oficial da ADA verificado diretamente em 2026-12-21. Nenhuma tendência anterior sobre ADA Standards no repositório (0 correspondências em 119 tendências).",
+    "first_detected_date": "2026-12-14",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "translation": {
+    "translated_at": "2026-12-21T09:00:00-03:00",
+    "source_file": "trends/NT-2026-12-21-04.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-21-04",
+    "topic": "ADA Standards of Care in Diabetes — 2027 released (14/12/2026): broadens continuous glucose monitor (CGM) recommendations (including consideration at diabetes onset and based on background glucose-lowering therapy), introduces CGM-derived Glucose Management Indicator (GMI) as an A1C proxy when A1C is unreliable, updates cardiovascular/lipid guidance (PREVENT equations, Lp(a), ApoB), and expands early SGLT2i/GLP-1 and CGM/AID guidance in CKD — sparking viral EN clinical chatter around 'metformin is no longer the automatic first-line drug' (ADA Press Release 14/12; Diabetes Care Vol. 50 Suppl. 1; Medscape)",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "next_review_date": "2026-12-28",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_014"
+   },
+   "cohort_id": "cohort_014",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-20",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-28"
+  },
+  {
+   "id": "NT-2026-12-21-05",
+   "frozen": {
+    "trend_id": "NT-2026-12-21-05",
+    "topic": "Pharmacological vs nutritional lean-mass preservation on GLP-1 — Phase 2 COURAGE trial published in The Lancet (19/12/2026, n=975, Regeneron-sponsored): trevogrumab (anti-GDF8/myostatin) ± garetosmab (anti-activin A) combined with semaglutide reduced lean-mass loss by ~50% vs semaglutide + placebo (first presented at EASD Sep/2026; full Lancet publication Dec 2026). Simultaneously, a real-world cohort (MDPI JCM 2026) went viral on EN X (@superpower, 15.0k imp, 229 likes) claiming 'no significant difference in muscle loss between diet and semaglutide' — sharpening the clinical debate over whether GLP-1 muscle loss needs future antibodies or simply resistance training + adequate protein today",
+    "canonical_topic_name": "Anti-myostatin antibodies (COURAGE / Lancet) vs 'GLP-1 doesn't cause extra muscle loss': why pharmacological muscle preservation is years away and resistance training + protein remain the clinical standard",
+    "source_market": "US / EU pharma-clinical research",
+    "origin_community": "The Lancet; Regeneron; EASD; Medscape; EN longevity & sports-medicine X",
+    "origin_type": "Phase 2 RCT publication (The Lancet) + viral observational counterpoint",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "EN X (trevogrumab OR (\"COURAGE\" semaglutide) OR (\"anti-myostatin\" semaglutide) OR (garetosmab semaglutide)) -is:retweet, live read 2026-12-21 ~08:53 SP (UTC days 14/12*–21/12*): 1;4;5;0;4;1;2;2 (19/7d). Broader EN muscle-loss × diet query: 3;1;0;2;6;0;0;0 (12/7d; plus @superpower 15.0k imp).",
+    "reach": "Medium in EN clinical/longevity X (@drdarshanpatel 2.8k imp, @TheWarEnglish 2.1k imp, @superpower 15.0k imp); minimal in PT so far",
+    "novelty": "High — full Lancet publication of a 975-participant phase 2 anti-myostatin combo with semaglutide, juxtaposed with real-world diet-comparison pushback",
+    "persistence_estimate": "High — muscle quality on GLP-1 is one of the defining themes of 2026–2027 obesity and sports nutrition",
+    "brazil_presence": "Absent/Minimal for COURAGE/trevogrumab; high baseline interest in GLP-1 muscle loss",
+    "brazil_momentum": "Pre-migration; strong fit for Brazilian sports nutritionists and obesity clinics",
+    "primary_niches": [
+     "sports nutrition / hypertrophy",
+     "GLP-1 / obesity clinic",
+     "body composition / lean mass"
+    ],
+    "evidence_temperature": "Strong for Phase 2 efficacy signal (Lancet RCT, n=975, sponsor-funded; no non-GLP-1 control arm; long-term safety/functional strength outcomes still needed in Phase 3); JCM diet-vs-semaglutide study is observational",
+    "misinformation_risk": "Medium-High — 'já existe vacina/anticorpo para não perder músculo no Ozempic' or conversely 'caneta não faz perder músculo, não precisa treinar'",
+    "audience_question_signal": "Expected — Caneta faz perder mais músculo do que dieta normal? Já existe remédio para segurar massa magra? Treino de força e proteína resolvem?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2027-01-20): (a) ≥2 Brazilian health/medical/fitness outlets or prominent PT clinician accounts cover the Lancet COURAGE trial (trevogrumab/anti-myostatin + semaglutide) or the JCM 'diet vs semaglutide muscle loss' debate dated 2026-12-22 or later; (b) neither trevogrumab nor garetosmab receives FDA or Anvisa approval (still pre-Phase 3); (c) EN X mentions of trevogrumab/COURAGE stay below 100 posts/7d (specialist/medical audience, not mass viral). All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01953-7/abstract",
+     "https://www.eurekalert.org/news-releases/1145876",
+     "https://www.medscape.com/viewarticle/trevogrumab-curbs-muscle-loss-glp-1-aids-regain-after-2026a10011r8",
+     "https://www.mdpi.com/2077-0383/15/24/9907"
+    ],
+    "key_accounts": [
+     "@drdarshanpatel",
+     "@TheWarEnglish",
+     "@superpower"
+    ],
+    "why_flagged": "Radar sweep 12-21 item 4 + live X verification: premier Profile A (Sports/Hypertrophy) + GLP-1 signal combining a brand-new Lancet Phase 2 trial (n=975) with a viral diet-vs-GLP-1 muscle-loss debate.",
+    "ProfileA_relevance": 85,
+    "ProfileB_relevance": 40,
+    "merged_from": [
+     "Sweep 12-21 item 4 (COURAGE Lancet + JCM muscle loss)",
+     "Live X search 2026-12-21"
+    ],
+    "scan_notes": "Lancet abstract page timed out on direct fetch; verified via search snippet (975 participants, published 2026-12-19), EurekAlert EASD/Lancet release, and live X clinician summaries. Zero prior matches in 119 trends.",
+    "first_detected_date": "2026-12-18",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-21-05",
+    "topic": "Preservação farmacológica vs nutricional de massa magra com GLP-1 — ensaio de fase 2 COURAGE publicado no The Lancet (19/12/2026, n=975, patrocinado pela Regeneron): trevogrumab (anti-GDF8/miostatina) ± garetosmab (anti-activina A) combinado à semaglutida reduziu a perda de massa magra em ~50% frente a semaglutida + placebo (apresentado no EASD set/2026; publicação completa no Lancet em dez/2026). Em paralelo, estudo de coorte de mundo real (MDPI JCM 2026) viralizou no X em inglês (@superpower, 15,0k imp, 229 likes) afirmando “sem diferença significativa na perda muscular entre dieta e semaglutida” — acirrando o debate clínico sobre se a perda muscular no GLP-1 exige futuros anticorpos ou treino de força + proteína adequada hoje",
+    "canonical_topic_name": "Anticorpos anti-miostatina (COURAGE / Lancet) vs “GLP-1 não faz perder mais músculo que dieta”: por que a preservação farmacológica ainda está longe e treino resistido + proteína seguem como padrão clínico",
+    "source_market": "EUA / UE pesquisa clínico-farmacêutica",
+    "origin_community": "The Lancet; Regeneron; EASD; Medscape; X internacional de longevidade e medicina esportiva",
+    "origin_type": "Publicação de ECR de fase 2 (The Lancet) + contraponto observacional viral",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "X EN (trevogrumab OR (\"COURAGE\" semaglutide) OR (\"anti-myostatin\" semaglutide) OR (garetosmab semaglutide)) -is:retweet, leitura ao vivo 2026-12-21 ~08:53 SP (dias UTC 14/12*–21/12*): 1;4;5;0;4;1;2;2 (19/7d). Consulta mais ampla EN perda muscular × dieta: 3;1;0;2;6;0;0;0 (12/7d; além de @superpower 15,0k imp).",
+    "reach": "Médio no X clínico/longevidade em EN (@drdarshanpatel 2,8k imp, @TheWarEnglish 2,1k imp, @superpower 15,0k imp); mínimo em PT até agora",
+    "novelty": "Alta — publicação completa no Lancet de ensaio fase 2 (n=975) com anti-miostatina associada à semaglutida, justaposta ao contraponto de coorte real-world comparando dieta vs caneta",
+    "persistence_estimate": "Alta — qualidade da perda de peso com GLP-1 é um dos temas centrais da obesidade e nutrição esportiva em 2026–2027",
+    "brazil_presence": "Ausente/Mínima para COURAGE/trevogrumab; alto interesse basal em perda muscular com GLP-1",
+    "brazil_momentum": "Pré-migração; forte encaixe para nutricionistas esportivos e clínicas de obesidade no Brasil",
+    "primary_niches": [
+     "nutrição esportiva / hipertrofia",
+     "GLP-1 / clínica de obesidade",
+     "composição corporal / massa magra"
+    ],
+    "evidence_temperature": "Forte para o sinal de eficácia de fase 2 (ECR no Lancet, n=975, patrocinado pelo fabricante; sem braço controle sem GLP-1; desfechos de força funcional e segurança de longo prazo ainda dependem de fase 3); estudo JCM dieta vs semaglutida é observacional",
+    "misinformation_risk": "Médio-Alto — “já existe vacina/anticorpo para não perder músculo no Ozempic” ou, no oposto, “caneta não faz perder músculo, não precisa treinar”",
+    "audience_question_signal": "Esperado — Caneta faz perder mais músculo do que dieta normal? Já existe remédio para segurar massa magra? Treino de força e proteína resolvem?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2027-01-20): (a) ≥2 veículos brasileiros de saúde/medicina/fitness ou contas clínicas relevantes em PT cobrem o ensaio COURAGE do Lancet (trevogrumab/anti-miostatina + semaglutida) ou o debate JCM “dieta vs semaglutida na perda muscular” com data a partir de 2026-12-22; (b) nem trevogrumab nem garetosmab recebem aprovação da FDA ou Anvisa (ainda pré-fase 3); (c) menções EN no X a trevogrumab/COURAGE permanecem abaixo de 100 posts/7d (público médico/especialista, sem viralização de massa). Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "50%",
+    "key_sources": [
+     "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)01953-7/abstract",
+     "https://www.eurekalert.org/news-releases/1145876",
+     "https://www.medscape.com/viewarticle/trevogrumab-curbs-muscle-loss-glp-1-aids-regain-after-2026a10011r8",
+     "https://www.mdpi.com/2077-0383/15/24/9907"
+    ],
+    "key_accounts": [
+     "@drdarshanpatel",
+     "@TheWarEnglish",
+     "@superpower"
+    ],
+    "why_flagged": "Varredura 21/12 item 4 + verificação ao vivo no X: sinal de primeira linha para o Perfil A (Esporte/Hipertrofia = 85) + GLP-1, unindo um novo fase 2 no Lancet (n=975) a um debate viral sobre perda muscular dieta vs caneta.",
+    "ProfileA_relevance": 85,
+    "ProfileB_relevance": 40,
+    "merged_from": [
+     "Varredura 21/12 item 4 (COURAGE Lancet + perda muscular JCM)",
+     "Busca ao vivo no X 2026-12-21"
+    ],
+    "scan_notes": "Página do abstract do Lancet deu timeout na leitura direta; verificado por trechos de busca (975 participantes, publicado em 2026-12-19), comunicado EurekAlert EASD/Lancet e resumos clínicos ao vivo no X. Zero correspondências anteriores nas 119 tendências.",
+    "first_detected_date": "2026-12-18",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "translation": {
+    "translated_at": "2026-12-21T09:00:00-03:00",
+    "source_file": "trends/NT-2026-12-21-05.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-21-05",
+    "topic": "Pharmacological vs nutritional lean-mass preservation on GLP-1 — Phase 2 COURAGE trial published in The Lancet (19/12/2026, n=975, Regeneron-sponsored): trevogrumab (anti-GDF8/myostatin) ± garetosmab (anti-activin A) combined with semaglutide reduced lean-mass loss by ~50% vs semaglutide + placebo (first presented at EASD Sep/2026; full Lancet publication Dec 2026). Simultaneously, a real-world cohort (MDPI JCM 2026) went viral on EN X (@superpower, 15.0k imp, 229 likes) claiming 'no significant difference in muscle loss between diet and semaglutide' — sharpening the clinical debate over whether GLP-1 muscle loss needs future antibodies or simply resistance training + adequate protein today",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "next_review_date": "2026-12-28",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_014"
+   },
+   "cohort_id": "cohort_014",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-20",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-28"
+  },
+  {
+   "id": "NT-2026-12-21-06",
+   "frozen": {
+    "trend_id": "NT-2026-12-21-06",
+    "topic": "Protein sources and acute post-workout muscle protein synthesis (MPS): systematic review with standard and dose-response network meta-analyses of 51 muscle-biopsy tracer trials (PubMed 42862730, indexed late 2026) — in healthy adults performing resistance training followed by a single protein bolus, native whey (P-score 0.81), pea protein (0.77), whole egg (0.72), mycoprotein (0.66), and standard whey (0.58) ranked highest for estimated hourly MPS at doses of 18–25 g, YET only standard whey achieved a statistically significant effect (MD 0.02% [0.01; 0.04], low-to-moderate certainty); authors warn that sources backed by few trials should be interpreted with caution",
+    "canonical_topic_name": "Whey vs pea, whole egg & mycoprotein for post-workout MPS (51-trial biopsy NMA): why P-score rankings look close at 18–25 g, why only whey reached statistical significance, and how to counsel athletes during Brazil's whey price shock",
+    "source_market": "Global sports-nutrition research (PubMed)",
+    "origin_community": "Sports nutrition / exercise physiology literature (PubMed 42862730)",
+    "origin_type": "Systematic review + dose-response network meta-analysis (51 biopsy trials)",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "EN X ((\"muscle protein synthesis\" \"network meta-analysis\") OR (\"native whey\" \"pea protein\" MPS)) -is:retweet, live read 2026-12-21 ~08:55 SP (UTC days 14/12*–21/12*): 0;0;0;1;0;0;0;0 (1/7d). Very early academic discovery; not yet picked up by fitness influencers.",
+    "reach": "Very low social reach so far (academic stage); high potential pickup by evidence-based sports nutrition accounts",
+    "novelty": "Medium-High — largest tracer-biopsy NMA (n=51) comparing single-bolus animal and plant protein sources with dose-response curves",
+    "persistence_estimate": "Medium-High — perennial hypertrophy/supplement question, amplified in Brazil by high whey prices (NT-2026-12-07-03)",
+    "brazil_presence": "Absent (not yet cited in BR media or PT X)",
+    "brazil_momentum": "Pre-migration; high relevance to Brazilian sports nutritionists facing whey-vs-plant substitution questions",
+    "primary_niches": [
+     "sports nutrition / hypertrophy",
+     "supplements",
+     "plant-based / alternative proteins"
+    ],
+    "evidence_temperature": "Strong synthesis of acute mechanistic outcomes (51 biopsy RCTs, tracer MPS), but acute MPS ≠ long-term hypertrophy, certainty is low-to-moderate, and non-whey sources had wide confidence intervals crossing zero",
+    "misinformation_risk": "Medium — cherry-picking P-scores ('proteína de ervilha bate o whey') while ignoring that only whey reached statistical significance, or dismissing plant proteins entirely",
+    "audience_question_signal": "Expected — Proteína de ervilha ou ovo inteiro constroem músculo igual ao whey? Preciso de mais de 25 g por dose pós-treino? Whey nativo vale a pena?",
+    "content_opportunity": "High",
+    "predicted_trajectory": "By +30 (2027-01-20): (a) ≥1 evidence-based sports-nutrition educator, research review, or EN/PT podcast/newsletter highlights PubMed 42862730 (or the 51-trial protein-source MPS NMA); (b) no Brazilian mainstream tier-1 outlet covers it (stays in specialist/sports-nutrition channels); (c) EN X direct mentions (query above) remain below 30 posts/7d. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/42862730/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "PubMed discovery 2026-12-21: top Profile A (90) + Profile B (85) evidence synthesis directly informing protein-supplement counseling during Brazil's whey price pressure.",
+    "ProfileA_relevance": 90,
+    "ProfileB_relevance": 85,
+    "merged_from": [
+     "PubMed discovery 2026-12-21 (PMID 42862730)"
+    ],
+    "scan_notes": "Full PubMed BioC abstract fetched and verified 2026-12-21 (date field 20261116, Dec 2026 issue/search hit). Distinct from closed NT-2026-09-09-10 (collagen vs whey NMA) and active NT-2026-12-07-03 (BR whey price shock).",
+    "first_detected_date": "2026-12-21",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-21-06",
+    "topic": "Fontes proteicas e síntese proteica muscular aguda (MPS) pós-treino: revisão sistemática com network meta-analysis padrão e dose-resposta de 51 ensaios com biópsia muscular e traçadores (PubMed 42862730, indexado no fim de 2026) — em adultos saudáveis realizando treino resistido seguido de bolus único de proteína, whey nativo (P-score 0,81), proteína de ervilha (0,77), ovo inteiro (0,72), micoproteína (0,66) e whey convencional (0,58) lideraram o ranking estimado de MPS horária em doses de 18–25 g, MAS apenas o whey convencional alcançou significância estatística (DM 0,02% [0,01; 0,04], certeza baixa a moderada); os autores alertam que fontes representadas por poucos estudos devem ser interpretadas com cautela",
+    "canonical_topic_name": "Whey vs ervilha, ovo inteiro e micoproteína na MPS pós-treino (NMA de 51 ensaios com biópsia): por que os P-scores parecem próximos em 18–25 g, por que só o whey teve significância estatística e como orientar praticantes diante da alta do whey no Brasil",
+    "source_market": "Pesquisa global em nutrição esportiva (PubMed)",
+    "origin_community": "Literatura de nutrição esportiva / fisiologia do exercício (PubMed 42862730)",
+    "origin_type": "Revisão sistemática + network meta-analysis dose-resposta (51 ensaios com biópsia)",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "X EN ((\"muscle protein synthesis\" \"network meta-analysis\") OR (\"native whey\" \"pea protein\" MPS)) -is:retweet, leitura ao vivo 2026-12-21 ~08:55 SP (dias UTC 14/12*–21/12*): 0;0;0;1;0;0;0;0 (1/7d). Descoberta acadêmica muito precoce; ainda não capturada por influenciadores fitness.",
+    "reach": "Alcance social muito baixo até agora (estágio acadêmico); alto potencial de repercussão por contas de nutrição esportiva baseada em evidências",
+    "novelty": "Média-Alta — maior NMA com biópsia muscular e traçadores (n=51) comparando fontes proteicas animais e vegetais em bolus único com curvas dose-resposta",
+    "persistence_estimate": "Média-Alta — dúvida perene em hipertrofia/suplementação, amplificada no Brasil pelo choque de preço do whey (NT-2026-12-07-03)",
+    "brazil_presence": "Ausente (ainda não citada na mídia BR nem no X PT)",
+    "brazil_momentum": "Pré-migração; alta utilidade para nutricionistas esportivos lidando com substituição de whey por proteína vegetal ou ovo",
+    "primary_niches": [
+     "nutrição esportiva / hipertrofia",
+     "suplementos",
+     "proteínas vegetais / alternativas"
+    ],
+    "evidence_temperature": "Síntese forte de desfechos mecanísticos agudos (51 ECRs com biópsia e MPS por traçador), mas MPS aguda ≠ hipertrofia de longo prazo, certeza é baixa a moderada e fontes não-whey tiveram intervalos de confiança amplos cruzando zero",
+    "misinformation_risk": "Médio — pinçar P-scores (“proteína de ervilha bate o whey”) ignorando que só o whey atingiu significância estatística, ou descartar proteínas vegetais por completo",
+    "audience_question_signal": "Esperado — Proteína de ervilha ou ovo inteiro constroem músculo igual ao whey? Preciso de mais de 25 g por dose pós-treino? Whey nativo vale a pena?",
+    "content_opportunity": "Alta",
+    "predicted_trajectory": "Até +30 (2027-01-20): (a) ≥1 educador de nutrição esportiva baseada em evidências, research review ou podcast/newsletter em EN ou PT destaca o PubMed 42862730 (ou a NMA de 51 ensaios sobre fontes proteicas e MPS); (b) nenhum veículo brasileiro de massa tier-1 cobre o estudo (fica em canais especializados/esportivos); (c) menções diretas no X EN (consulta acima) permanecem abaixo de 30 posts/7d. Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/42862730/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Descoberta PubMed 2026-12-21: síntese de evidência de topo para Perfil A (90) + Perfil B (85), apoiando diretamente a prescrição de proteínas durante a alta de preços do whey no Brasil.",
+    "ProfileA_relevance": 90,
+    "ProfileB_relevance": 85,
+    "merged_from": [
+     "Descoberta PubMed 2026-12-21 (PMID 42862730)"
+    ],
+    "scan_notes": "Abstract completo BioC do PubMed lido e verificado em 2026-12-21 (campo data 20261116, edição/busca de dez/2026). Distinta da encerrada NT-2026-09-09-10 (NMA colágeno vs whey) e da ativa NT-2026-12-07-03 (choque de preço do whey no BR).",
+    "first_detected_date": "2026-12-21",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "translation": {
+    "translated_at": "2026-12-21T09:00:00-03:00",
+    "source_file": "trends/NT-2026-12-21-06.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-21-06",
+    "topic": "Protein sources and acute post-workout muscle protein synthesis (MPS): systematic review with standard and dose-response network meta-analyses of 51 muscle-biopsy tracer trials (PubMed 42862730, indexed late 2026) — in healthy adults performing resistance training followed by a single protein bolus, native whey (P-score 0.81), pea protein (0.77), whole egg (0.72), mycoprotein (0.66), and standard whey (0.58) ranked highest for estimated hourly MPS at doses of 18–25 g, YET only standard whey achieved a statistically significant effect (MD 0.02% [0.01; 0.04], low-to-moderate certainty); authors warn that sources backed by few trials should be interpreted with caution",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "next_review_date": "2026-12-28",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_014"
+   },
+   "cohort_id": "cohort_014",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-20",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-28"
+  },
+  {
+   "id": "NT-2026-12-21-07",
+   "frozen": {
+    "trend_id": "NT-2026-12-21-07",
+    "topic": "2025 EAT–Lancet Planetary Health Diet linked to 40% lower stroke risk in 364,745 European adults — prospective cohort published in The Lancet Regional Health – Europe (covered 14/12/2026 by News-Medical & @LancetRH_Europe): highest vs lowest adherence to PHD-2025 was associated with a 40% lower risk of stroke, alongside lower greenhouse gas emissions and land use; researchers found NO clear association with overall coronary heart disease (only an 11% lower CHD risk among adults under 60 at enrollment)",
+    "canonical_topic_name": "EAT–Lancet Planetary Health Diet 2025 and 40% lower stroke risk (n=364,745): translating plant-forward cardiometabolic data to Brazil without overclaiming causality",
+    "source_market": "EU / Global nutrition epidemiology",
+    "origin_community": "The Lancet Regional Health – Europe; UMC Utrecht; News-Medical",
+    "origin_type": "Large prospective cohort study (n=364,745)",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "EN X ((\"Planetary Health Diet\" stroke) OR (\"EAT-Lancet\" stroke \"40%\")) -is:retweet, live read 2026-12-21 ~08:53 SP (UTC days 14/12*–21/12*): 2;0;0;1;0;0;0;0 (3/7d). Early journal/science-press stage.",
+    "reach": "Low-Medium (journal account @LancetRH_Europe + News-Medical); not yet picked up by BR press",
+    "novelty": "Medium-High — first major 364k-adult European cohort evaluating the updated 2025 EAT–Lancet Planetary Health Diet score against stroke and CHD",
+    "persistence_estimate": "Medium — sustainable/plant-forward diet debates recur steadily in clinical and public-health nutrition",
+    "brazil_presence": "Absent (0 PT coverage found on 2026-12-21)",
+    "brazil_momentum": "Pre-migration",
+    "primary_niches": [
+     "cardiometabolic / preventive nutrition",
+     "plant-forward / sustainable diets",
+     "public health"
+    ],
+    "evidence_temperature": "Medium — very large prospective cohort (n=364,745) in a Lancet-family journal, but observational (residual confounding possible; no overall CHD association; European population)",
+    "misinformation_risk": "Medium — 'dieta planetária reduz AVC em 40% garantido' (relative risk from observational data) or polarizing 'agenda anti-carne' backlash",
+    "audience_question_signal": "Possible — A dieta planetária funciona mesmo para prevenir AVC? Preciso cortar toda carne? Como adaptar isso ao prato brasileiro (arroz, feijão, legumes)?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-20): (a) ≥1 Brazilian health/science outlet (g1, Folha, UOL, Veja Saúde, Estadão, Agência Einstein, Medscape PT) covers the Lancet Regional Health Europe PHD-2025 stroke study dated 2026-12-22 or later; (b) EN X volume (query above) stays below 40 posts/7d (no viral breakout); (c) no correction or retraction is issued on the study. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://www.thelancet.com/journals/lanepe/article/PIIS2666-7762(26)00373-X/fulltext",
+     "https://www.news-medical.net/news/20261214/People-who-followed-the-Planetary-Health-Diet-most-closely-had-a-4025-lower-stroke-risk.aspx"
+    ],
+    "key_accounts": [
+     "@LancetRH_Europe"
+    ],
+    "why_flagged": "Journal discovery 2026-12-21: headline-grabbing 40% stroke reduction in 364k adults testing the updated 2025 EAT–Lancet diet — zero prior store coverage.",
+    "ProfileA_relevance": 15,
+    "ProfileB_relevance": 10,
+    "merged_from": [
+     "Web discovery 2026-12-21 (Lancet Regional Health Europe PHD-2025)"
+    ],
+    "scan_notes": "News-Medical summary fetched 2026-12-21; Lancet link confirmed via @LancetRH_Europe search result. Zero prior Planetary Health / EAT-Lancet trends in 119 store records.",
+    "first_detected_date": "2026-12-14",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-21-07",
+    "topic": "Dieta de Saúde Planetária EAT–Lancet 2025 associada a risco 40% menor de AVC em 364.745 adultos europeus — coorte prospectiva publicada no The Lancet Regional Health – Europe (coberta em 14/12/2026 pelo News-Medical e @LancetRH_Europe): a maior adesão versus a menor adesão à PHD-2025 associou-se a risco 40% menor de AVC, junto a menores emissões de gases de efeito estufa e uso da terra; os pesquisadores NÃO encontraram associação clara com doença coronariana geral (apenas redução de 11% entre adultos com menos de 60 anos no início do estudo)",
+    "canonical_topic_name": "Dieta de Saúde Planetária EAT–Lancet 2025 e risco 40% menor de AVC (n=364.745): como traduzir dados cardiometabólicos plant-forward para o prato brasileiro sem exagerar causalidade",
+    "source_market": "UE / epidemiologia nutricional global",
+    "origin_community": "The Lancet Regional Health – Europe; UMC Utrecht; News-Medical",
+    "origin_type": "Grande estudo de coorte prospectiva (n=364.745)",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "X EN ((\"Planetary Health Diet\" stroke) OR (\"EAT-Lancet\" stroke \"40%\")) -is:retweet, leitura ao vivo 2026-12-21 ~08:53 SP (dias UTC 14/12*–21/12*): 2;0;0;1;0;0;0;0 (3/7d). Fase inicial de revista científica e imprensa especializada.",
+    "reach": "Baixo-Médio (conta do periódico @LancetRH_Europe + News-Medical); ainda não repercutido pela imprensa brasileira",
+    "novelty": "Média-Alta — primeira grande coorte europeia (364 mil adultos) avaliando o escore atualizado de 2025 da Dieta de Saúde Planetária EAT–Lancet contra AVC e doença coronariana",
+    "persistence_estimate": "Média — debates sobre dietas sustentáveis e plant-forward retornam com regularidade na nutrição clínica e de saúde pública",
+    "brazil_presence": "Ausente (0 coberturas em PT encontradas em 2026-12-21)",
+    "brazil_momentum": "Pré-migração",
+    "primary_niches": [
+     "cardiometabólico / nutrição preventiva",
+     "dietas plant-forward / sustentáveis",
+     "saúde pública"
+    ],
+    "evidence_temperature": "Média — coorte prospectiva muito grande (n=364.745) em periódico do grupo Lancet, mas observacional (possível confusão residual; sem associação clara com doença coronariana geral; população europeia)",
+    "misinformation_risk": "Médio — “dieta planetária reduz AVC em 40% garantido” (risco relativo em dado observacional) ou reação polarizada de “agenda anti-carne”",
+    "audience_question_signal": "Possível — A dieta planetária funciona mesmo para prevenir AVC? Preciso cortar toda carne? Como adaptar isso ao prato brasileiro (arroz, feijão, legumes)?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-20): (a) ≥1 veículo brasileiro de saúde/ciência (g1, Folha, UOL, Veja Saúde, Estadão, Agência Einstein, Medscape PT) cobre o estudo do Lancet Regional Health Europe sobre PHD-2025 e AVC com data a partir de 2026-12-22; (b) volume no X EN (consulta acima) permanece abaixo de 40 posts/7d (sem estouro viral); (c) nenhuma correção ou retratação é emitida para o estudo. Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "40%",
+    "key_sources": [
+     "https://www.thelancet.com/journals/lanepe/article/PIIS2666-7762(26)00373-X/fulltext",
+     "https://www.news-medical.net/news/20261214/People-who-followed-the-Planetary-Health-Diet-most-closely-had-a-4025-lower-stroke-risk.aspx"
+    ],
+    "key_accounts": [
+     "@LancetRH_Europe"
+    ],
+    "why_flagged": "Descoberta em periódicos 2026-12-21: manchete forte de redução de 40% em AVC em 364 mil adultos testando a dieta EAT–Lancet 2025 — zero cobertura anterior no repositório.",
+    "ProfileA_relevance": 15,
+    "ProfileB_relevance": 10,
+    "merged_from": [
+     "Descoberta web 2026-12-21 (Lancet Regional Health Europe PHD-2025)"
+    ],
+    "scan_notes": "Resumo do News-Medical lido em 2026-12-21; link do Lancet confirmado via resultado de busca @LancetRH_Europe. Zero tendências anteriores de Planetary Health / EAT-Lancet nos 119 registros.",
+    "first_detected_date": "2026-12-14",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "translation": {
+    "translated_at": "2026-12-21T09:00:00-03:00",
+    "source_file": "trends/NT-2026-12-21-07.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-21-07",
+    "topic": "2025 EAT–Lancet Planetary Health Diet linked to 40% lower stroke risk in 364,745 European adults — prospective cohort published in The Lancet Regional Health – Europe (covered 14/12/2026 by News-Medical & @LancetRH_Europe): highest vs lowest adherence to PHD-2025 was associated with a 40% lower risk of stroke, alongside lower greenhouse gas emissions and land use; researchers found NO clear association with overall coronary heart disease (only an 11% lower CHD risk among adults under 60 at enrollment)",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "next_review_date": "2026-12-28",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_014"
+   },
+   "cohort_id": "cohort_014",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-20",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-28"
+  },
+  {
+   "id": "NT-2026-12-21-08",
+   "frozen": {
+    "trend_id": "NT-2026-12-21-08",
+    "topic": "Two weeks of ultra-processed food (81% vs 0% UPF) and brain reward response to a milkshake in emerging adults (PubMed 43050100; Newsweek, Neuroscience News, ScienceNewsToday, Futurity Dec 2026) — in a randomized controlled crossover fMRI feeding trial (ages 18–25, two 2-week periods), researchers found NO differences between UPF and non-UPF diets in the entire cohort; an exploratory subgroup analysis found orbitofrontal cortex response to milkshake decreased after the UPF diet and increased after the non-UPF diet in late adolescents (18–21y), but not young adults (22–25y) — yet media headlines trumpet 'UPFs may change young adults' brains in just two weeks'",
+    "canonical_topic_name": "'Two weeks of ultra-processed food changes young brains' (fMRI milkshake trial): why the overall trial was null and the 18–21 subgroup finding was exploratory — a media-literacy case for nutritionists",
+    "source_market": "US nutrition neuroscience / science press",
+    "origin_community": "PubMed 43050100; Newsweek, Neuroscience News, ScienceNewsToday, Futurity",
+    "origin_type": "Controlled crossover fMRI feeding trial + science-press wave",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "EN X (((\"ultraprocessed\" OR \"ultra-processed\") milkshake brain) OR (\"orbitofrontal\" \"ultraprocessed\")) -is:retweet, live read 2026-12-21 ~08:53 SP (UTC days 14/12*–21/12*): 0;0;0;0;0;0;0;0 (0/7d). Picked up by EN science/news outlets (Newsweek, Neuroscience News, Futurity, ScienceNewsToday) without X breakout.",
+    "reach": "Medium in EN science/news media (Newsweek, Neuroscience News); low on X; absent in BR",
+    "novelty": "Medium-High — controlled feeding fMRI crossover on UPFs (81% vs 0% energy) with classic headline-vs-abstract divergence",
+    "persistence_estimate": "Medium — UPF neurobiology and youth diet headlines recur regularly in Brazil's Guia Alimentar ecosystem",
+    "brazil_presence": "Absent (no PT coverage found 2026-12-21)",
+    "brazil_momentum": "Pre-migration",
+    "primary_niches": [
+     "ultra-processed foods / public health",
+     "eating behavior / neuroscience",
+     "evidence literacy"
+    ],
+    "evidence_temperature": "Mixed — rigorous controlled crossover design (2×2 weeks, fMRI), BUT null primary result in the full 18–25 cohort; 18–21 orbitofrontal finding is exploratory and needs replication",
+    "misinformation_risk": "High — 'ultraprocessado muda o cérebro em 14 dias' without disclosing the null full-cohort result and extreme 81% vs 0% UPF contrast",
+    "audience_question_signal": "Possible — Ultraprocessado vicia ou altera o cérebro em duas semanas mesmo? Isso vale para adultos ou só adolescentes?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-20): (a) ≥1 Brazilian science/health portal or nutritionist educator covers the '2 weeks of UPF / milkshake / brain' study dated 2026-12-22 or later; (b) EN X volume (query above) remains below 30 posts/7d; (c) the PubMed record (PMID 43050100) remains published without correction. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "35%",
+    "key_sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/43050100/",
+     "https://www.newsweek.com/ultra-processed-foods-change-young-adults-brains-12790341",
+     "https://neurosciencenews.com/ultraprocessed-foods-reward-brain-32427/",
+     "https://www.sciencenewstoday.org/after-two-weeks-of-ultraprocessed-food-a-milkshake-drew-a-weaker-response-in-one-brain-area-of-18-to-21-year-olds"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Radar sweep 12-18 item 4 + PubMed abstract verification 2026-12-21: textbook headline-vs-abstract gap on ultra-processed foods across 4 EN media outlets.",
+    "ProfileA_relevance": 15,
+    "ProfileB_relevance": 10,
+    "merged_from": [
+     "Sweep 12-18 item 4 (UPF 2-week milkshake brain study)",
+     "PubMed abstract check 2026-12-21"
+    ],
+    "scan_notes": "PubMed BioC abstract (PMID 43050100, date 20261204) verified directly 2026-12-21 confirming null overall cohort result and exploratory 18–21y orbitofrontal finding. Zero prior matches in 119 trends.",
+    "first_detected_date": "2026-12-18",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-21-08",
+    "topic": "Duas semanas de dieta ultraprocessada (81% vs 0% UPF) e resposta cerebral de recompensa a milkshake em adultos emergentes (PubMed 43050100; Newsweek, Neuroscience News, ScienceNewsToday, Futurity dez/2026) — em ensaio cruzado randomizado controlado com ressonância magnética funcional (18–25 anos, dois períodos de 2 semanas), NÃO houve diferença entre as dietas UPF e não-UPF na coorte inteira; uma análise exploratória de subgrupo mostrou redução da resposta do córtex orbitofrontal ao milkshake após a dieta UPF e aumento após a não-UPF em adolescentes tardios (18–21 anos), mas não em jovens adultos (22–25 anos) — ainda assim, manchetes anunciam que “ultraprocessados podem mudar o cérebro de jovens em duas semanas”",
+    "canonical_topic_name": "“Duas semanas de ultraprocessados mudam o cérebro jovem” (ensaio fMRI com milkshake): por que o resultado geral foi nulo e o achado em 18–21 anos foi exploratório — estudo de caso de leitura crítica para nutricionistas",
+    "source_market": "EUA neurociência nutricional / imprensa científica",
+    "origin_community": "PubMed 43050100; Newsweek, Neuroscience News, ScienceNewsToday, Futurity",
+    "origin_type": "Ensaio alimentar cruzado controlado com fMRI + onda na imprensa científica",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "X EN (((\"ultraprocessed\" OR \"ultra-processed\") milkshake brain) OR (\"orbitofrontal\" \"ultraprocessed\")) -is:retweet, leitura ao vivo 2026-12-21 ~08:53 SP (dias UTC 14/12*–21/12*): 0;0;0;0;0;0;0;0 (0/7d). Repercutido por veículos científicos/noticiosos em EN (Newsweek, Neuroscience News, Futurity, ScienceNewsToday) sem estouro no X.",
+    "reach": "Médio na mídia científica/noticiosa em EN (Newsweek, Neuroscience News); baixo no X; ausente no Brasil",
+    "novelty": "Média-Alta — ensaio alimentar controlado cruzado com fMRI em UPFs (81% vs 0% da energia) com divergência clássica entre manchete e abstract",
+    "persistence_estimate": "Média — manchetes sobre neurobiologia de ultraprocessados e dieta de jovens voltam com frequência no ecossistema brasileiro do Guia Alimentar",
+    "brazil_presence": "Ausente (sem cobertura em PT encontrada em 2026-12-21)",
+    "brazil_momentum": "Pré-migração",
+    "primary_niches": [
+     "ultraprocessados / saúde pública",
+     "comportamento alimentar / neurociência",
+     "letramento em evidências"
+    ],
+    "evidence_temperature": "Mista — desenho cruzado controlado rigoroso (2×2 semanas, fMRI), MAS desfecho primário nulo na coorte completa (18–25 anos); o achado orbitofrontal em 18–21 anos é exploratório e exige replicação",
+    "misinformation_risk": "Alto — “ultraprocessado muda o cérebro em 14 dias” sem informar o resultado nulo na coorte geral nem o contraste extremo de 81% vs 0% de UPF",
+    "audience_question_signal": "Possível — Ultraprocessado vicia ou altera o cérebro em duas semanas mesmo? Isso vale para adultos ou só adolescentes?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-20): (a) ≥1 portal brasileiro de ciência/saúde ou nutricionista educador cobre o estudo de “2 semanas de UPF / milkshake / cérebro” com data a partir de 2026-12-22; (b) volume no X EN (consulta acima) permanece abaixo de 30 posts/7d; (c) o registro no PubMed (PMID 43050100) segue publicado sem correção. Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "35%",
+    "key_sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/43050100/",
+     "https://www.newsweek.com/ultra-processed-foods-change-young-adults-brains-12790341",
+     "https://neurosciencenews.com/ultraprocessed-foods-reward-brain-32427/",
+     "https://www.sciencenewstoday.org/after-two-weeks-of-ultraprocessed-food-a-milkshake-drew-a-weaker-response-in-one-brain-area-of-18-to-21-year-olds"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Varredura 18/12 item 4 + verificação do abstract no PubMed em 2026-12-21: caso clássico de descompasso entre manchete e abstract sobre ultraprocessados em 4 veículos em EN.",
+    "ProfileA_relevance": 15,
+    "ProfileB_relevance": 10,
+    "merged_from": [
+     "Varredura 18/12 item 4 (estudo de 2 semanas UPF/milkshake no cérebro)",
+     "Checagem do abstract no PubMed 2026-12-21"
+    ],
+    "scan_notes": "Abstract BioC do PubMed (PMID 43050100, data 20261204) verificado diretamente em 2026-12-21 confirmando resultado nulo na coorte completa e achado exploratório no córtex orbitofrontal em 18–21 anos. Zero correspondências nas 119 tendências.",
+    "first_detected_date": "2026-12-18",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "translation": {
+    "translated_at": "2026-12-21T09:00:00-03:00",
+    "source_file": "trends/NT-2026-12-21-08.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-21-08",
+    "topic": "Two weeks of ultra-processed food (81% vs 0% UPF) and brain reward response to a milkshake in emerging adults (PubMed 43050100; Newsweek, Neuroscience News, ScienceNewsToday, Futurity Dec 2026) — in a randomized controlled crossover fMRI feeding trial (ages 18–25, two 2-week periods), researchers found NO differences between UPF and non-UPF diets in the entire cohort; an exploratory subgroup analysis found orbitofrontal cortex response to milkshake decreased after the UPF diet and increased after the non-UPF diet in late adolescents (18–21y), but not young adults (22–25y) — yet media headlines trumpet 'UPFs may change young adults' brains in just two weeks'",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "next_review_date": "2026-12-28",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_014"
+   },
+   "cohort_id": "cohort_014",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-20",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-28"
+  },
+  {
+   "id": "NT-2026-12-21-09",
+   "frozen": {
+    "trend_id": "NT-2026-12-21-09",
+    "topic": "'AREDS3' vs AREDS/AREDS2 ocular-supplement marketing warning — JAMA Ophthalmology Viewpoint (Kondapalli, Demetrescu & Hatcher, published online 10/12/2026, doi:10.1001/jamaophthalmol.2026.5620) calls for clearer marketing of 'AREDS3' vitamin supplements, noting their formulations differ from the National Eye Institute (NEI) formulations actually evaluated in the landmark AREDS and AREDS2 clinical trials for age-related macular degeneration",
+    "canonical_topic_name": "'AREDS3' ocular supplements and trial-name halo marketing (JAMA Ophthalmology): how brands borrow clinical-trial names for untested formulas — a supplement label-literacy lesson for Profile B",
+    "source_market": "US clinical ophthalmology / supplement market",
+    "origin_community": "JAMA Ophthalmology; clinical nutrition & supplement watchdogs",
+    "origin_type": "Peer-reviewed medical journal Viewpoint",
+    "source_layer": "Discovery",
+    "stage": "Emerging",
+    "velocity": "EN X ((AREDS3 OR \"AREDS 3\") (supplement OR JAMA OR AREDS2 OR macular)) -is:retweet, live read 2026-12-21 ~08:55 SP (UTC days 14/12*–21/12*): 0;0;0;0;0;0;0;1 (1/7d). Early specialist signal.",
+    "reach": "Low social reach; high credibility venue (JAMA Ophthalmology)",
+    "novelty": "Medium-High — exposes a subtle, replicable supplement-marketing tactic ('version-number inflation' beyond validated trial formulas)",
+    "persistence_estimate": "Medium — relevant across ocular, longevity, and senior-health supplement counseling",
+    "brazil_presence": "Absent (not yet discussed in BR nutrition/ophthalmology media; AREDS2-labeled eye vitamins are widely sold in Brazil)",
+    "brazil_momentum": "Pre-migration",
+    "primary_niches": [
+     "supplements",
+     "healthy aging / ocular nutrition",
+     "evidence literacy"
+    ],
+    "evidence_temperature": "Strong for the clinical distinction (AREDS and AREDS2 are validated NEI trials; no NEI 'AREDS3' trial validates commercial 'AREDS3' formulas); full Viewpoint text behind JAMA paywall (verified via JAMA Network listing/summary)",
+    "misinformation_risk": "Medium — consumers assuming 'AREDS3' is a newer, clinically superior official update to AREDS2",
+    "audience_question_signal": "Possible — Suplemento 'AREDS3' é melhor que AREDS2 para a visão? Como checar se a fórmula do rótulo bate com a dose do estudo clínico?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-20): (a) ≥1 medical/ophthalmology/supplement-industry outlet (EN or PT, e.g., Medscape, NutraIngredients, Ophthalmology Times, or BR clinical portal) covers the JAMA Ophthalmology AREDS3 Viewpoint dated 2026-12-22 or later; (b) no official NEI 'AREDS3' randomized clinical trial is launched; (c) EN X mentions (query above) stay below 25 posts/7d. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "35%",
+    "key_sources": [
+     "https://jamanetwork.com/journals/jamaophthalmology/newonline",
+     "https://jamanetwork.com/collections/5788/nutrition"
+    ],
+    "key_accounts": [],
+    "why_flagged": "JAMA Network Nutrition collection scan 2026-12-21: high-fit Profile B (Supplements = 75) case study of supplement marketing stretching clinical-trial branding.",
+    "ProfileA_relevance": 5,
+    "ProfileB_relevance": 75,
+    "merged_from": [
+     "JAMA Network discovery 2026-12-21 (JAMA Ophthalmology AREDS3 Viewpoint)"
+    ],
+    "scan_notes": "Verified title, authors, publication date (10/12/2026), DOI (10.1001/jamaophthalmol.2026.5620), and summary via JAMA Network listings on 2026-12-21; full text paywalled. Zero prior AREDS trends in 119 store records.",
+    "first_detected_date": "2026-12-10",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-21-09",
+    "topic": "Alerta sobre marketing de suplementos oculares “AREDS3” vs AREDS/AREDS2 — Viewpoint no JAMA Ophthalmology (Kondapalli, Demetrescu & Hatcher, publicado online em 10/12/2026, doi:10.1001/jamaophthalmol.2026.5620) pede maior clareza no marketing de suplementos vitamínicos “AREDS3”, destacando que suas formulações diferem das avaliadas pelo National Eye Institute (NEI) nos ensaios clínicos de referência AREDS e AREDS2 para degeneração macular relacionada à idade",
+    "canonical_topic_name": "Suplementos oculares “AREDS3” e o efeito halo de nomes de ensaios clínicos (JAMA Ophthalmology): como marcas usam o prestígio de estudos clássicos em fórmulas não testadas — lição de leitura de rótulos para o Perfil B",
+    "source_market": "EUA oftalmologia clínica / mercado de suplementos",
+    "origin_community": "JAMA Ophthalmology; nutrição clínica e observadores de suplementos",
+    "origin_type": "Viewpoint em periódico médico revisado por pares",
+    "source_layer": "Discovery",
+    "stage": "Emerging",
+    "velocity": "X EN ((AREDS3 OR \"AREDS 3\") (supplement OR JAMA OR AREDS2 OR macular)) -is:retweet, leitura ao vivo 2026-12-21 ~08:55 SP (dias UTC 14/12*–21/12*): 0;0;0;0;0;0;0;1 (1/7d). Sinal especializado inicial.",
+    "reach": "Baixo alcance social; veículo de alta credibilidade (JAMA Ophthalmology)",
+    "novelty": "Média-Alta — expõe uma tática sutil e replicável de marketing em suplementos (“inflação de versão” além das fórmulas validadas em ensaios clínicos)",
+    "persistence_estimate": "Média — útil em orientações de suplementação ocular, longevidade e saúde do idoso",
+    "brazil_presence": "Ausente (ainda sem debate na mídia brasileira de nutrição/oftalmologia; vitaminas oculares com rótulo AREDS2 são amplamente vendidas no Brasil)",
+    "brazil_momentum": "Pré-migração",
+    "primary_niches": [
+     "suplementos",
+     "envelhecimento saudável / nutrição ocular",
+     "letramento em evidências"
+    ],
+    "evidence_temperature": "Forte para a distinção clínica (AREDS e AREDS2 são ensaios validados do NEI; não há ensaio AREDS3 do NEI validando fórmulas comerciais “AREDS3”); texto completo do Viewpoint com paywall no JAMA (verificado pela listagem/resumo oficial do JAMA Network)",
+    "misinformation_risk": "Médio — consumidores presumindo que “AREDS3” é uma atualização oficial mais moderna e superior ao AREDS2",
+    "audience_question_signal": "Possível — Suplemento “AREDS3” é melhor que AREDS2 para a visão? Como checar se a fórmula do rótulo bate com a dose do estudo clínico?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-20): (a) ≥1 veículo médico, de oftalmologia ou da indústria de suplementos (EN ou PT, ex.: Medscape, NutraIngredients, Ophthalmology Times ou portal clínico BR) cobre o Viewpoint do JAMA Ophthalmology sobre AREDS3 com data a partir de 2026-12-22; (b) nenhum ensaio clínico randomizado oficial “AREDS3” do NEI é lançado; (c) menções no X EN (consulta acima) permanecem abaixo de 25 posts/7d. Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "35%",
+    "key_sources": [
+     "https://jamanetwork.com/journals/jamaophthalmology/newonline",
+     "https://jamanetwork.com/collections/5788/nutrition"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Varredura da coleção Nutrition do JAMA Network em 2026-12-21: estudo de caso de alto encaixe para o Perfil B (Suplementos = 75) sobre marketing de suplementos esticando marcas de ensaios clínicos.",
+    "ProfileA_relevance": 5,
+    "ProfileB_relevance": 75,
+    "merged_from": [
+     "Descoberta JAMA Network 2026-12-21 (Viewpoint JAMA Ophthalmology AREDS3)"
+    ],
+    "scan_notes": "Título, autores, data de publicação (10/12/2026), DOI (10.1001/jamaophthalmol.2026.5620) e resumo verificados nas listagens do JAMA Network em 2026-12-21; texto completo sob paywall. Zero tendências anteriores sobre AREDS nos 119 registros.",
+    "first_detected_date": "2026-12-10",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "translation": {
+    "translated_at": "2026-12-21T09:00:00-03:00",
+    "source_file": "trends/NT-2026-12-21-09.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-21-09",
+    "topic": "'AREDS3' vs AREDS/AREDS2 ocular-supplement marketing warning — JAMA Ophthalmology Viewpoint (Kondapalli, Demetrescu & Hatcher, published online 10/12/2026, doi:10.1001/jamaophthalmol.2026.5620) calls for clearer marketing of 'AREDS3' vitamin supplements, noting their formulations differ from the National Eye Institute (NEI) formulations actually evaluated in the landmark AREDS and AREDS2 clinical trials for age-related macular degeneration",
+    "stage_at_freeze": "Emerging",
+    "prediction_freeze_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "next_review_date": "2026-12-28",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_014"
+   },
+   "cohort_id": "cohort_014",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-20",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-28"
+  },
+  {
+   "id": "NT-2026-12-21-10",
+   "frozen": {
+    "trend_id": "NT-2026-12-21-10",
+    "topic": "Global food-policy convergence on ultra-processed foods & labelling — HHS and USDA opened 30-day public comment periods (announced Dec 2026; HHS release 09/12; JAMA News 18/12) on two federal initiatives: (1) proposed U.S. school-meal reforms ('real food', higher protein, return of whole milk, aligning with 2025–2030 Dietary Guidelines) and (2) the first U.S. draft federal research definition of ultra-processed foods (UPFs). In parallel, the WHO's 'Nutrition labelling policies: WHO guideline' is queued in IRIS under embargo until 28/12/2026 17:59 GMT-5 — setting up a late-December / early-January international policy wave directly contrasting with Brazil's NOVA-based school-canteen UPF bill (NT-2026-12-07-05)",
+    "canonical_topic_name": "U.S. draft federal UPF definition & school-meal overhaul (HHS/USDA) + upcoming WHO nutrition labelling guideline (embargo 28/12): how global UPF and labelling definitions compare with Brazil's Guia Alimentar and Anvisa front-of-pack rules",
+    "source_market": "US / Global public-health policy (HHS, USDA, WHO)",
+    "origin_community": "HHS, USDA, JAMA, WHO IRIS; international nutrition-policy & food-law press",
+    "origin_type": "Federal rulemaking / public comment + embargoed WHO guideline",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "EN X ((\"USDA\" OR \"HHS\" OR \"RFK\") (\"school lunch\" OR \"school meals\" OR \"whole milk\") (\"real food\" OR \"ultra-processed\" OR \"ultraprocessed\")) -is:retweet, live read 2026-12-21 ~08:55 SP (UTC days 14/12*–21/12*): 5;1;0;0;1;0;1;0 (8/7d). WHO labelling guideline query: 0/7d (under embargo until 28/12).",
+    "reach": "Medium-High in US policy/medical press (HHS.gov, JAMA News 18/12, Holland & Knight, Fox News; @HighWireTalk ~28k imp per 12-15 sweep); WHO guideline still embargoed",
+    "novelty": "High — first U.S. federal draft definition of UPFs alongside a major WHO global nutrition-labelling guideline releasing 28/12",
+    "persistence_estimate": "High — 30-day U.S. comment window runs into Jan 2027 and WHO guideline release on 28/12 will trigger international public-health coverage",
+    "brazil_presence": "Minimal (Brazilian outlets have not yet tied HHS/USDA's draft UPF definition or the embargoed WHO labelling guideline to local policy)",
+    "brazil_momentum": "Pre-migration; expected to surface in BR public-health and nutritionist feeds after WHO's 28/12 embargo lifts",
+    "primary_niches": [
+     "public health / food policy",
+     "ultra-processed foods",
+     "food labelling"
+    ],
+    "evidence_temperature": "Strong for the official proposals and WHO IRIS record (HHS.gov press release verified; JAMA 18/12 listing verified; WHO IRIS embargo 28/12 confirmed via 12-18 sweep); final U.S. rules and exact WHO guideline recommendations Unknown until comment close / embargo lift",
+    "misinformation_risk": "Medium — conflating U.S. school-milk/protein rules with Brazilian policy, or claiming 'EUA adotaram a classificação NOVA' before the draft federal UPF definition is finalized",
+    "audience_question_signal": "Expected — Os EUA estão definindo o que é ultraprocessado igual ao Brasil? O que muda com a nova diretriz de rotulagem da OMS? Leite integral volta a ser recomendado?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-20): (a) WHO's 'Nutrition labelling policies: WHO guideline' is publicly released after the 2026-12-28 embargo and covered by ≥2 international or Brazilian health/nutrition outlets; (b) ≥1 Brazilian public-health, nutrition, or national media piece compares the U.S. HHS/USDA draft UPF definition or school-meal proposal with Brazil's Guia Alimentar/NOVA framework (dated 2026-12-22 or later); (c) neither U.S. proposed rule is finalized into binding law by 2027-01-20 (still in/just exiting comment review). All three = HIT; two = PARTIAL; one or none = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://www.hhs.gov/press-room/wtas-hhs-usda-advance-maha-school-lunch-reforms.html",
+     "https://jamanetwork.com/collections/5788/nutrition",
+     "https://www.hklaw.com/en/insights/publications/2026/12/ultra-processed-food-for-thought-hhs-and-usda",
+     "https://iris.who.int/items/fc66e293-29ba-4b32-8317-c86b58ec1091"
+    ],
+    "key_accounts": [
+     "@HHSGov",
+     "@USDA"
+    ],
+    "why_flagged": "Sweep 12-18 item 4 (WHO labelling embargo 28/12) + JAMA 18/12 & HHS.gov verification 2026-12-21: major international UPF/labelling policy inflection point.",
+    "ProfileA_relevance": 15,
+    "ProfileB_relevance": 15,
+    "merged_from": [
+     "Sweep 12-15 / JAMA 18/12 (HHS/USDA school meals & draft UPF definition)",
+     "Sweep 12-18 item 4 (WHO nutrition labelling guideline embargo 28/12)"
+    ],
+    "scan_notes": "HHS press release (09/12) fetched directly 2026-12-21; WHO IRIS page timed out today but record & 28/12 embargo confirmed in sweep 12-18 and webSearch snippet. Related, not rewritten: NT-2026-12-07-05 (Brazilian Senate CAS UPF school-canteen bill).",
+    "first_detected_date": "2026-12-15",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-21-10",
+    "topic": "Convergência global de políticas sobre ultraprocessados e rotulagem — HHS e USDA abriram consultas públicas de 30 dias (anunciadas em dez/2026; nota HHS 09/12; JAMA News 18/12) sobre duas iniciativas federais nos EUA: (1) proposta de reforma da merenda escolar (“real food”, mais proteína, retorno do leite integral, alinhada às Dietary Guidelines 2025–2030) e (2) primeira definição federal preliminar de pesquisa para alimentos ultraprocessados (UPFs). Em paralelo, a diretriz global “Nutrition labelling policies: WHO guideline” da OMS está enfileirada no IRIS sob embargo até 28/12/2026 17:59 GMT-5 — preparando uma onda internacional de fim de dezembro/janeiro em contraste direto com o projeto brasileiro baseado na NOVA para cantinas escolares (NT-2026-12-07-05)",
+    "canonical_topic_name": "Definição federal preliminar de UPF e reforma da merenda nos EUA (HHS/USDA) + diretriz global de rotulagem da OMS (embargo 28/12): como as regras internacionais se comparam ao Guia Alimentar e à rotulagem frontal da Anvisa",
+    "source_market": "EUA / política global de saúde pública (HHS, USDA, OMS)",
+    "origin_community": "HHS, USDA, JAMA, OMS IRIS; imprensa internacional de políticas de nutrição e direito sanitário",
+    "origin_type": "Consulta pública regulatória federal + diretriz embargada da OMS",
+    "source_layer": "Discovery",
+    "stage": "Migration Candidate",
+    "velocity": "X EN ((\"USDA\" OR \"HHS\" OR \"RFK\") (\"school lunch\" OR \"school meals\" OR \"whole milk\") (\"real food\" OR \"ultra-processed\" OR \"ultraprocessed\")) -is:retweet, leitura ao vivo 2026-12-21 ~08:55 SP (dias UTC 14/12*–21/12*): 5;1;0;0;1;0;1;0 (8/7d). Consulta da diretriz de rotulagem da OMS: 0/7d (sob embargo até 28/12).",
+    "reach": "Médio-Alto na imprensa médica/política dos EUA (HHS.gov, JAMA News 18/12, Holland & Knight, Fox News; @HighWireTalk ~28k imp segundo varredura de 15/12); diretriz da OMS ainda embargada",
+    "novelty": "Alta — primeira definição federal preliminar de UPF nos EUA somada a uma grande diretriz global de rotulagem nutricional da OMS prevista para 28/12",
+    "persistence_estimate": "Alta — janela de 30 dias de consulta pública nos EUA avança por jan/2027 e o fim do embargo da OMS em 28/12 tende a gerar cobertura internacional em saúde pública",
+    "brazil_presence": "Mínima (veículos brasileiros ainda não conectaram a definição preliminar de UPF do HHS/USDA nem a diretriz embargada da OMS ao debate local)",
+    "brazil_momentum": "Pré-migração; tendência de aparecer nos feeds brasileiros de saúde pública e nutrição após a queda do embargo da OMS em 28/12",
+    "primary_niches": [
+     "saúde pública / política alimentar",
+     "ultraprocessados",
+     "rotulagem nutricional"
+    ],
+    "evidence_temperature": "Forte para as propostas oficiais e registro no IRIS da OMS (nota do HHS.gov verificada; listagem do JAMA 18/12 verificada; embargo da OMS em 28/12 confirmado na varredura 18/12); regras finais nos EUA e recomendações exatas da OMS seguem desconhecidas até o fim da consulta/embargo",
+    "misinformation_risk": "Médio — confundir regras americanas de leite/proteína na merenda com política brasileira, ou afirmar que “os EUA adotaram a classificação NOVA” antes da definição federal final",
+    "audience_question_signal": "Esperado — Os EUA estão definindo o que é ultraprocessado igual ao Brasil? O que muda com a nova diretriz de rotulagem da OMS? Leite integral volta a ser recomendado?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-20): (a) a diretriz “Nutrition labelling policies: WHO guideline” da OMS é publicada após o embargo de 2026-12-28 e coberta por ≥2 veículos internacionais ou brasileiros de saúde/nutrição; (b) ≥1 matéria ou análise brasileira de saúde pública, nutrição ou imprensa nacional compara a definição preliminar de UPF ou a reforma da merenda do HHS/USDA ao Guia Alimentar/NOVA brasileiro (a partir de 2026-12-22); (c) nenhuma das propostas regulatórias dos EUA é convertida em regra definitiva vinculante até 2027-01-20. Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "prediction_timeframe": "+7 2026-12-28 · +14 2027-01-04 · +30 2027-01-20",
+    "prediction_confidence": "45%",
+    "key_sources": [
+     "https://www.hhs.gov/press-room/wtas-hhs-usda-advance-maha-school-lunch-reforms.html",
+     "https://jamanetwork.com/collections/5788/nutrition",
+     "https://www.hklaw.com/en/insights/publications/2026/12/ultra-processed-food-for-thought-hhs-and-usda",
+     "https://iris.who.int/items/fc66e293-29ba-4b32-8317-c86b58ec1091"
+    ],
+    "key_accounts": [
+     "@HHSGov",
+     "@USDA"
+    ],
+    "why_flagged": "Varredura 18/12 item 4 (embargo de rotulagem da OMS em 28/12) + verificação HHS.gov e JAMA 18/12 em 2026-12-21: ponto de inflexão internacional em políticas de UPF e rotulagem.",
+    "ProfileA_relevance": 15,
+    "ProfileB_relevance": 15,
+    "merged_from": [
+     "Varredura 15/12 / JAMA 18/12 (HHS/USDA merenda escolar e definição preliminar de UPF)",
+     "Varredura 18/12 item 4 (diretriz de rotulagem nutricional da OMS sob embargo até 28/12)"
+    ],
+    "scan_notes": "Comunicado do HHS (09/12) lido diretamente em 2026-12-21; página do IRIS da OMS deu timeout hoje, mas registro e embargo de 28/12 foram confirmados na varredura de 18/12 e no snippet de busca. Relacionada, não reescrita: NT-2026-12-07-05 (PL no Senado brasileiro sobre UPF em cantinas escolares).",
+    "first_detected_date": "2026-12-15",
+    "latest_observation_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-21",
+    "next_review_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_014"
+   },
+   "translation": {
+    "translated_at": "2026-12-21T09:00:00-03:00",
+    "source_file": "trends/NT-2026-12-21-10.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-21-10",
+    "topic": "Global food-policy convergence on ultra-processed foods & labelling — HHS and USDA opened 30-day public comment periods (announced Dec 2026; HHS release 09/12; JAMA News 18/12) on two federal initiatives: (1) proposed U.S. school-meal reforms ('real food', higher protein, return of whole milk, aligning with 2025–2030 Dietary Guidelines) and (2) the first U.S. draft federal research definition of ultra-processed foods (UPFs). In parallel, the WHO's 'Nutrition labelling policies: WHO guideline' is queued in IRIS under embargo until 28/12/2026 17:59 GMT-5 — setting up a late-December / early-January international policy wave directly contrasting with Brazil's NOVA-based school-canteen UPF bill (NT-2026-12-07-05)",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-12-21",
+    "review_dates": {
+     "plus_7": "2026-12-28",
+     "plus_14": "2027-01-04",
+     "plus_30": "2027-01-20"
+    },
+    "next_review_date": "2026-12-28",
+    "prediction_status": "frozen",
+    "results": {},
+    "last_result": null,
+    "last_review_date": null,
+    "cohort_id": "cohort_014"
+   },
+   "cohort_id": "cohort_014",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2026-12-28",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-20",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2026-12-28"
   }
  ],
  "general_observations": [
@@ -48889,7 +50639,7 @@
   }
  ],
  "counts": {
-  "trends": 119,
+  "trends": 129,
   "reviews": 327,
   "observations": 383
  },
