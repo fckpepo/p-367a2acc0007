@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T08:32:04-03:00",
+ "generated_at": "2026-12-28T09:01:00-03:00",
  "generated_tz": "America/Sao_Paulo",
  "build_date": "2026-12-28",
  "store": {
@@ -15,9 +15,9 @@
    "HIT": 32,
    "PARTIAL": 66,
    "MISS": 9,
-   "ANALYZING": 22
+   "ANALYZING": 26
   },
-  "total": 129,
+  "total": 133,
   "hit_rate": 0.7805,
   "hit_rate_hits": 32,
   "hit_rate_denominator": 41
@@ -625,6 +625,42 @@
     "NT-2026-12-21-08",
     "NT-2026-12-21-09",
     "NT-2026-12-21-10"
+   ],
+   "final": false
+  },
+  {
+   "cohort_id": "cohort_015",
+   "cohort_date": "2026-12-28",
+   "Radar_version": "Radar v0.1",
+   "Score_version": "NutriTrend Score v0.1",
+   "review_cadence_days": [
+    7,
+    14,
+    30
+   ],
+   "_source_file": "reviews/schedule_cohort_015.json",
+   "frozen_date": "2026-12-28",
+   "next_review_date": "2027-01-04",
+   "overdue": 0,
+   "reviews_count": 0,
+   "summary": {
+    "counts": {
+     "HIT": 0,
+     "PARTIAL": 0,
+     "MISS": 0,
+     "ANALYZING": 4
+    },
+    "total": 4,
+    "hit_rate": null,
+    "hit_rate_hits": 0,
+    "hit_rate_denominator": 0
+   },
+   "latest_checkpoint": null,
+   "trend_ids": [
+    "NT-2026-12-28-01",
+    "NT-2026-12-28-02",
+    "NT-2026-12-28-03",
+    "NT-2026-12-28-04"
    ],
    "final": false
   }
@@ -52486,6 +52522,682 @@
     }
    ],
    "next_checkpoint": "2027-01-04"
+  },
+  {
+   "id": "NT-2026-12-28-01",
+   "frozen": {
+    "trend_id": "NT-2026-12-28-01",
+    "topic": "Tirzepatide (Mounjaro) × oral contraceptives and unexpected pregnancy — Fantástico (TV Globo, 27/12/2026) aired cases of women who became pregnant while using tirzepatide plus the pill; the manufacturer's note to the programme reinforced the label (possible reduced efficacy of oral contraceptives: use a non-oral method or add a barrier method at the start of treatment and at each dose change). Anvisa is monitoring 6 pregnancy notifications (all from São Paulo; first Oct/2024, latest 07/10/2026; 4 tirzepatide, 2 semaglutide; notifications are a signal, not proof of causality) (g1 23/12). g1 23/12 reports the European product documentation: after a single 5 mg tirzepatide dose, total exposure to the hormones of a combined oral contraceptive fell 20–23% and peak levels 55–66%; these are pharmacokinetic figures, not pregnancy rates. France ANSM (17/12), Spain AEMPS (Nov/2026) and UK MHRA (Jun/2025) advise switching to a non-oral method or adding a condom; g1 reports Febrasgo distinguishes tirzepatide (oral method not recommended) from semaglutide (pill may be kept)",
+    "canonical_topic_name": "Mounjaro × the pill: after Fantástico (27/12), what Brazilian nutritionists should know about tirzepatide and oral contraceptives — label guidance, the 6 Anvisa notifications, and why contraception questions belong with the prescriber/gynecologist",
+    "source_market": "BR (native media event) + EU regulators (ANSM, AEMPS, MHRA)",
+    "origin_community": "Fantástico/g1, CNN Brasil, Anvisa pharmacovigilance panel; gynecologists (Febrasgo)",
+    "origin_type": "Prime-time TV report + pharmacovigilance signal",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "PT X ((mounjaro OR ozempic OR caneta OR tirzepatida) (gravidez OR grávida OR anticoncepcional OR pílula)) lang:pt -is:retweet, live read 2026-12-28 ~08:57 SP (connectors/x get_posts_counts_recent, 12:00Z buckets 21/12→28/12, last partial): 1;4;3;2;4;0;4;13 (31 total). Daily Alert read 28/12 ~08:30 SP with narrower query: 1;3;2;1;4;0;3;11. Fantástico link post ~27.9k impressions (x_propagation_2026-12-28).",
+    "reach": "High on TV (Fantástico 27/12, prime time) and national web (g1 23/12 and 27/12, CNN Brasil); low absolute X volume",
+    "novelty": "Medium-high — interaction is in the label since launch, but the combination of Anvisa notifications + prime-time cases + French alert makes it a new public conversation in Brazil",
+    "persistence_estimate": "Medium — likely a short wave driven by TV; may recur with new notifications or regulator statements",
+    "brazil_presence": "Present/Native",
+    "brazil_momentum": "Re-accelerating on 27–28/12 after cooling on 22–26/12",
+    "primary_niches": [
+     "GLP-1 / obesity care",
+     "women's health",
+     "clinical nutrition"
+    ],
+    "evidence_temperature": "Moderate — label-level pharmacokinetic interaction documented (g1 23/12 citing European documentation); notifications do not establish causality; pregnancy reports include implant users, so not all relate to pill absorption",
+    "misinformation_risk": "Medium-high — 'Mounjaro corta o efeito de qualquer anticoncepcional' (label concerns oral contraceptives), 'Ozempic faz o mesmo' (Febrasgo differentiates semaglutide), 'as 6 notificações provam'",
+    "audience_question_signal": "Present — X: 'já tem algum estudo sobre mounjaro e uso de anticoncepcional ou fertilidade né possivel q n tenha relação' (https://x.com/pricasoares/status/2137389663383904450). Expected: Mounjaro corta o anticoncepcional? Ozempic também? O que fazer se engravidar usando a caneta?",
+    "content_opportunity": "Medium",
+    "predicted_trajectory": "By +30 (2027-01-27): (a) ≥2 additional Brazilian news/health outlets or professional bodies (Febrasgo, CFM, SBEM, Anvisa) publish new pieces or statements on tirzepatide/GLP-1 × oral contraceptives dated 2026-12-29 or later; (b) PT X volume (query above) is ≥30 posts/7d at least one checkpoint (+7, +14 or +30); (c) no Brazilian regulator (Anvisa) issues a new label change or formal restriction tied to this signal. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "key_sources": [
+     "https://g1.globo.com/fantastico/noticia/2026/12/27/mulheres-engravidam-enquanto-usavam-mounjaro-e-anticoncepcional-ficamos-sem-reacao.ghtml",
+     "https://g1.globo.com/saude/noticia/2026/12/23/anvisa-monitora-gravidez-de-seis-mulheres-que-usavam-canetas-emagrecedoras-saiba-o-que-fazer-se-voce-usa.ghtml",
+     "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/18/mounjaro-e-anticoncepcional-franca-reforca-alerta-e-recomenda-camisinha.htm",
+     "https://www.aemps.gob.es/informa/la-aemps-informa-sobre-la-actualizacion-de-las-recomendaciones-anticonceptivas-durante-el-tratamiento-con-tirzepatida/",
+     "https://doutorheliosato.com.br/blog/tirzepatida-e-anticoncepcional/"
+    ],
+    "key_accounts": [
+     "@dcm_noticias",
+     "@thenotjournal"
+    ],
+    "why_flagged": "Daily Alert 28/12 (observations/2026-12-28.jsonl line 1): prime-time TV reignited a topic carried as cohort candidate since sweep 22/12.",
+    "ProfileA_relevance": 10,
+    "ProfileB_relevance": 15,
+    "merged_from": [
+     "Radar sweeps 22/12, 23/12, 24/12, 25/12 candidate 1",
+     "Daily Alert 28/12",
+     "Live X counts 2026-12-28"
+    ],
+    "scan_notes": "Dedupe vs 129 existing trends: no trend mentions contraception/anticoncepcional (grep 'contracept'/'anticoncepc' = 0). Related GLP-1 safety signals, not rewritten: NT-2026-10-19-09 (GLP-1 barriers in women), NT-2026-10-19-10 (NAION). UOL 18/12 and Febrasgo blog not opened in full; details taken from g1 23/12 and the Daily Alert. Checked 2026-12-28.",
+    "first_detected_date": "2026-12-22",
+    "prediction_freeze_date": "2026-12-28",
+    "latest_observation_date": "2026-12-28",
+    "next_review_date": "2027-01-04",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "prediction_timeframe": "+7 2027-01-04 · +14 2027-01-11 · +30 2027-01-27",
+    "prediction_confidence": "50%",
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_015"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-28-01",
+    "topic": "Tirzepatida (Mounjaro) × anticoncepcionais orais e gravidez inesperada — o Fantástico (TV Globo, 27/12/2026) exibiu casos de mulheres que engravidaram usando tirzepatida junto com a pílula; a nota do fabricante ao programa reforçou a bula (possível redução da eficácia de anticoncepcionais orais: usar método não oral ou associar método de barreira no início do tratamento e a cada mudança de dose). A Anvisa monitora 6 notificações de gravidez (todas de São Paulo; a primeira em out/2024, a mais recente em 07/10/2026; 4 com tirzepatida, 2 com semaglutida; notificações são um sinal, não prova de causalidade) (g1 23/12). O g1 23/12 relata a documentação europeia do produto: após dose única de 5 mg de tirzepatida, a exposição total aos hormônios de um anticoncepcional oral combinado caiu 20–23% e os níveis máximos 55–66%; são dados farmacocinéticos, não taxas de gravidez. França ANSM (17/12), Espanha AEMPS (nov/2026) e Reino Unido MHRA (jun/2025) orientam trocar por método não oral ou associar camisinha; o g1 relata que a Febrasgo diferencia tirzepatida (método oral não recomendado) de semaglutida (pílula pode ser mantida)",
+    "canonical_topic_name": "Mounjaro × pílula anticoncepcional: depois do Fantástico (27/12), o que o nutricionista brasileiro precisa saber sobre tirzepatida e anticoncepcionais orais — orientação da bula, as 6 notificações da Anvisa e por que dúvidas de contracepção são do prescritor/ginecologista",
+    "source_market": "BR (evento midiático nativo) + reguladores europeus (ANSM, AEMPS, MHRA)",
+    "origin_community": "Fantástico/g1, CNN Brasil, painel de farmacovigilância da Anvisa; ginecologistas (Febrasgo)",
+    "origin_type": "Reportagem de TV em horário nobre + sinal de farmacovigilância",
+    "source_layer": "Discovery",
+    "stage": "Brazil Emerging",
+    "velocity": "X PT ((mounjaro OR ozempic OR caneta OR tirzepatida) (gravidez OR grávida OR anticoncepcional OR pílula)) lang:pt -is:retweet, leitura ao vivo 2026-12-28 ~08:57 SP (connectors/x get_posts_counts_recent, buckets de 12:00Z 21/12→28/12, último parcial): 1;4;3;2;4;0;4;13 (31 no total). Leitura do Daily Alert de 28/12 ~08:30 SP com consulta mais restrita: 1;3;2;1;4;0;3;11. Post com link do Fantástico ~27,9k impressões (x_propagation_2026-12-28).",
+    "reach": "Alto na TV (Fantástico 27/12, horário nobre) e na web nacional (g1 23/12 e 27/12, CNN Brasil); volume absoluto baixo no X",
+    "novelty": "Média-alta — a interação está na bula desde o lançamento, mas a combinação de notificações da Anvisa + casos em horário nobre + alerta francês torna o tema uma nova conversa pública no Brasil",
+    "persistence_estimate": "Média — provável onda curta puxada pela TV; pode voltar com novas notificações ou manifestações de reguladores",
+    "brazil_presence": "Presente/Nativo",
+    "brazil_momentum": "Reacelerando em 27–28/12 após esfriar em 22–26/12",
+    "primary_niches": [
+     "GLP-1 / cuidado da obesidade",
+     "saúde da mulher",
+     "nutrição clínica"
+    ],
+    "evidence_temperature": "Moderada — interação farmacocinética em nível de bula documentada (g1 23/12 citando documentação europeia); notificações não estabelecem causalidade; os relatos de gravidez incluem usuárias de implante, portanto nem todos se relacionam à absorção da pílula",
+    "misinformation_risk": "Médio-alto — “Mounjaro corta o efeito de qualquer anticoncepcional” (a bula trata de anticoncepcionais orais), “Ozempic faz o mesmo” (a Febrasgo diferencia a semaglutida), “as 6 notificações provam”",
+    "audience_question_signal": "Presente — X: 'já tem algum estudo sobre mounjaro e uso de anticoncepcional ou fertilidade né possivel q n tenha relação' (https://x.com/pricasoares/status/2137389663383904450). Esperado: Mounjaro corta o anticoncepcional? Ozempic também? O que fazer se engravidar usando a caneta?",
+    "content_opportunity": "Média",
+    "predicted_trajectory": "Até +30 (2027-01-27): (a) ≥2 outros veículos brasileiros de notícias/saúde ou entidades profissionais (Febrasgo, CFM, SBEM, Anvisa) publicam novas matérias ou notas sobre tirzepatida/GLP-1 × anticoncepcionais orais com data a partir de 2026-12-29; (b) o volume no X PT (consulta acima) é ≥30 posts/7d em pelo menos um checkpoint (+7, +14 ou +30); (c) nenhum regulador brasileiro (Anvisa) emite nova mudança de bula ou restrição formal ligada a esse sinal. Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "key_sources": [
+     "https://g1.globo.com/fantastico/noticia/2026/12/27/mulheres-engravidam-enquanto-usavam-mounjaro-e-anticoncepcional-ficamos-sem-reacao.ghtml",
+     "https://g1.globo.com/saude/noticia/2026/12/23/anvisa-monitora-gravidez-de-seis-mulheres-que-usavam-canetas-emagrecedoras-saiba-o-que-fazer-se-voce-usa.ghtml",
+     "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/18/mounjaro-e-anticoncepcional-franca-reforca-alerta-e-recomenda-camisinha.htm",
+     "https://www.aemps.gob.es/informa/la-aemps-informa-sobre-la-actualizacion-de-las-recomendaciones-anticonceptivas-durante-el-tratamiento-con-tirzepatida/",
+     "https://doutorheliosato.com.br/blog/tirzepatida-e-anticoncepcional/"
+    ],
+    "key_accounts": [
+     "@dcm_noticias",
+     "@thenotjournal"
+    ],
+    "why_flagged": "Daily Alert de 28/12 (observations/2026-12-28.jsonl linha 1): TV em horário nobre reacendeu tema carregado como candidato a coorte desde a varredura de 22/12.",
+    "ProfileA_relevance": 10,
+    "ProfileB_relevance": 15,
+    "merged_from": [
+     "Varreduras 22/12, 23/12, 24/12, 25/12 candidato 1",
+     "Daily Alert 28/12",
+     "Contagens ao vivo no X 2026-12-28"
+    ],
+    "scan_notes": "Deduplicação contra 129 tendências existentes: nenhuma tendência menciona contracepção/anticoncepcional (grep 'contracept'/'anticoncepc' = 0). Sinais de segurança de GLP-1 relacionados, não reescritos: NT-2026-10-19-09 (barreiras ao GLP-1 em mulheres), NT-2026-10-19-10 (NAION). UOL 18/12 e blog da Febrasgo não abertos na íntegra; detalhes tirados do g1 23/12 e do Daily Alert. Checado em 2026-12-28.",
+    "first_detected_date": "2026-12-22",
+    "prediction_freeze_date": "2026-12-28",
+    "latest_observation_date": "2026-12-28",
+    "next_review_date": "2027-01-04",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "prediction_timeframe": "+7 2027-01-04 · +14 2027-01-11 · +30 2027-01-27",
+    "prediction_confidence": "50%",
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_015"
+   },
+   "translation": {
+    "translated_at": "2026-12-28T09:30:00-03:00",
+    "source_file": "trends/NT-2026-12-28-01.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-28-01",
+    "topic": "Tirzepatide (Mounjaro) × oral contraceptives and unexpected pregnancy — Fantástico (TV Globo, 27/12/2026) aired cases of women who became pregnant while using tirzepatide plus the pill; the manufacturer's note to the programme reinforced the label (possible reduced efficacy of oral contraceptives: use a non-oral method or add a barrier method at the start of treatment and at each dose change). Anvisa is monitoring 6 pregnancy notifications (all from São Paulo; first Oct/2024, latest 07/10/2026; 4 tirzepatide, 2 semaglutide; notifications are a signal, not proof of causality) (g1 23/12). g1 23/12 reports the European product documentation: after a single 5 mg tirzepatide dose, total exposure to the hormones of a combined oral contraceptive fell 20–23% and peak levels 55–66%; these are pharmacokinetic figures, not pregnancy rates. France ANSM (17/12), Spain AEMPS (Nov/2026) and UK MHRA (Jun/2025) advise switching to a non-oral method or adding a condom; g1 reports Febrasgo distinguishes tirzepatide (oral method not recommended) from semaglutide (pill may be kept)",
+    "stage_at_freeze": "Brazil Emerging",
+    "prediction_freeze_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "next_review_date": "2027-01-04",
+    "prediction_status": "frozen",
+    "results": {},
+    "cohort_id": "cohort_015"
+   },
+   "cohort_id": "cohort_015",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-11",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-27",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2027-01-04"
+  },
+  {
+   "id": "NT-2026-12-28-02",
+   "frozen": {
+    "trend_id": "NT-2026-12-28-02",
+    "topic": "Ashwagandha and exercise performance — three-level meta-analysis in J Int Soc Sports Nutr (epub 24/12/2026; PMID 43241276): 17 RCTs, 860 participants, 99 effect sizes; overall Hedges' g = 0.58 (95% CI 0.37–0.79), aerobic endurance g = 0.65 and strength g = 0.67 significant, muscular endurance and power not significant; 95% prediction interval −0.37 to 1.53 crosses zero; overall certainty low (GRADE). In Brazil, ashwagandha is not on Anvisa's list of authorised supplement ingredients (trend NT-2026-11-02-07)",
+    "canonical_topic_name": "Ashwagandha meta-analysis (JISSN, 24/12): performance claims with low-certainty evidence vs Brazil's prohibition of ashwagandha in supplements — how Profile B reads 'may improve' headlines",
+    "source_market": "INTL (research)",
+    "origin_community": "JISSN / sports-supplement research",
+    "origin_type": "Systematic review and meta-analysis",
+    "source_layer": "Discovery (research)",
+    "stage": "Emerging",
+    "velocity": "X ashwagandha -is:retweet, live read 2026-12-28 ~08:57 SP (connectors/x, 12:00Z buckets 21/12→28/12, last partial): lang:pt 1;1;0;0;0;2;1;0 (5 total); lang:en 74;99;94;73;98;102;74;29 (643 total). EN 'ashwagandha (meta-analysis OR performance OR strength)': 6;6;4;5;3;8;4;1 (37 total). No spike attributable to the meta-analysis.",
+    "reach": "Low — no Brazilian media coverage of this meta-analysis found on 2026-12-28",
+    "novelty": "Medium — new synthesis, but a similar three-level meta-analysis was published in Nutrients in June 2026 (PubMed 42356302)",
+    "persistence_estimate": "Low-medium — evergreen supplement marketing topic",
+    "brazil_presence": "Absent (no BR coverage found); regulatory context is Brazilian (not authorised)",
+    "brazil_momentum": "None observed",
+    "primary_niches": [
+     "supplements",
+     "sports nutrition",
+     "regulatory / consumer safety"
+    ],
+    "evidence_temperature": "Low certainty per authors (GRADE low; prediction interval crosses zero)",
+    "misinformation_risk": "Medium — 'ashwagandha aumenta força e resistência' stated without the low-certainty caveat; 'é liberada no Brasil'",
+    "audience_question_signal": "Expected — Ashwagandha melhora o desempenho? Pode ser vendida no Brasil?",
+    "content_opportunity": "Medium (Profile B)",
+    "predicted_trajectory": "By +30 (2027-01-27): (a) ≥1 Brazilian outlet or Brazilian nutrition professional publishes on this JISSN meta-analysis (PMID 43241276) dated 2026-12-25 or later; (b) PT X 'ashwagandha' volume stays < 20 posts/7d at each checkpoint; (c) ashwagandha remains outside Anvisa's authorised supplement constituents (no new IN authorising it found). All three = HIT; two = PARTIAL; one or none = MISS.",
+    "key_sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/43241276/",
+     "https://pubmed.ncbi.nlm.nih.gov/42356302/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "PubMed journal scan 2026-12-28: new JISSN meta-analysis relevant to Profile B, with a Brazil-specific regulatory contrast.",
+    "ProfileA_relevance": 45,
+    "ProfileB_relevance": 80,
+    "merged_from": [
+     "PubMed scan 2026-12-28 (JISSN epub 21–28/12)",
+     "Live X counts 2026-12-28"
+    ],
+    "scan_notes": "Dedupe: NT-2026-11-02-07 covers ashwagandha as 'TikTok supplement' not authorised in Brazil (prohibition, marketing, liver-injury flags). This record tracks a different angle: the Dec/2026 performance meta-analysis and evidence certainty. NT-2026-11-02-07 frozen and untouched. Abstract read via PubMed efetch 2026-12-28; full text not read.",
+    "first_detected_date": "2026-12-24",
+    "prediction_freeze_date": "2026-12-28",
+    "latest_observation_date": "2026-12-28",
+    "next_review_date": "2027-01-04",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "prediction_timeframe": "+7 2027-01-04 · +14 2027-01-11 · +30 2027-01-27",
+    "prediction_confidence": "35%",
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_015"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-28-02",
+    "topic": "Ashwagandha e desempenho no exercício — meta-análise de três níveis no J Int Soc Sports Nutr (epub 24/12/2026; PMID 43241276): 17 ECRs, 860 participantes, 99 tamanhos de efeito; Hedges' g geral = 0,58 (IC 95% 0,37–0,79), resistência aeróbica g = 0,65 e força g = 0,67 significativos, resistência muscular e potência não significativos; intervalo de predição de 95% −0,37 a 1,53 cruza o zero; certeza geral baixa (GRADE). No Brasil, a ashwagandha não está na lista de constituintes autorizados para suplementos da Anvisa (tendência NT-2026-11-02-07)",
+    "canonical_topic_name": "Meta-análise de ashwagandha (JISSN, 24/12): alegações de desempenho com evidência de baixa certeza vs proibição da ashwagandha em suplementos no Brasil — como o Perfil B lê manchetes de “pode melhorar”",
+    "source_market": "INTL (pesquisa)",
+    "origin_community": "JISSN / pesquisa em suplementos esportivos",
+    "origin_type": "Revisão sistemática e meta-análise",
+    "source_layer": "Discovery (pesquisa)",
+    "stage": "Emerging",
+    "velocity": "X ashwagandha -is:retweet, leitura ao vivo 2026-12-28 ~08:57 SP (connectors/x, buckets de 12:00Z 21/12→28/12, último parcial): lang:pt 1;1;0;0;0;2;1;0 (5 no total); lang:en 74;99;94;73;98;102;74;29 (643 no total). EN 'ashwagandha (meta-analysis OR performance OR strength)': 6;6;4;5;3;8;4;1 (37 no total). Nenhum pico atribuível à meta-análise.",
+    "reach": "Baixo — nenhuma cobertura brasileira desta meta-análise encontrada em 2026-12-28",
+    "novelty": "Média — nova síntese, mas meta-análise de três níveis semelhante foi publicada na Nutrients em junho de 2026 (PubMed 42356302)",
+    "persistence_estimate": "Baixa-média — tema perene de marketing de suplementos",
+    "brazil_presence": "Ausente (nenhuma cobertura BR encontrada); o contexto regulatório é brasileiro (não autorizada)",
+    "brazil_momentum": "Nenhum observado",
+    "primary_niches": [
+     "suplementos",
+     "nutrição esportiva",
+     "regulação / segurança do consumidor"
+    ],
+    "evidence_temperature": "Baixa certeza segundo os autores (GRADE baixa; intervalo de predição cruza o zero)",
+    "misinformation_risk": "Médio — “ashwagandha aumenta força e resistência” dito sem a ressalva de baixa certeza; “é liberada no Brasil”",
+    "audience_question_signal": "Esperado — Ashwagandha melhora o desempenho? Pode ser vendida no Brasil?",
+    "content_opportunity": "Média (Perfil B)",
+    "predicted_trajectory": "Até +30 (2027-01-27): (a) ≥1 veículo brasileiro ou profissional de nutrição brasileiro publica sobre esta meta-análise do JISSN (PMID 43241276) com data a partir de 2026-12-25; (b) o volume de 'ashwagandha' no X PT permanece < 20 posts/7d em cada checkpoint; (c) a ashwagandha continua fora dos constituintes autorizados para suplementos pela Anvisa (nenhuma nova IN autorizando-a encontrada). Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "key_sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/43241276/",
+     "https://pubmed.ncbi.nlm.nih.gov/42356302/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Varredura de periódicos no PubMed 2026-12-28: nova meta-análise do JISSN relevante para o Perfil B, com contraste regulatório específico do Brasil.",
+    "ProfileA_relevance": 45,
+    "ProfileB_relevance": 80,
+    "merged_from": [
+     "Varredura PubMed 2026-12-28 (JISSN epub 21–28/12)",
+     "Contagens ao vivo no X 2026-12-28"
+    ],
+    "scan_notes": "Deduplicação: NT-2026-11-02-07 trata a ashwagandha como “suplemento do TikTok” não autorizado no Brasil (proibição, marketing, alertas de lesão hepática). Este registro acompanha outro ângulo: a meta-análise de desempenho de dez/2026 e a certeza da evidência. NT-2026-11-02-07 congelada e intocada. Resumo lido via PubMed efetch 2026-12-28; texto completo não lido.",
+    "first_detected_date": "2026-12-24",
+    "prediction_freeze_date": "2026-12-28",
+    "latest_observation_date": "2026-12-28",
+    "next_review_date": "2027-01-04",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "prediction_timeframe": "+7 2027-01-04 · +14 2027-01-11 · +30 2027-01-27",
+    "prediction_confidence": "35%",
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_015"
+   },
+   "translation": {
+    "translated_at": "2026-12-28T09:30:00-03:00",
+    "source_file": "trends/NT-2026-12-28-02.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-28-02",
+    "topic": "Ashwagandha and exercise performance — three-level meta-analysis in J Int Soc Sports Nutr (epub 24/12/2026; PMID 43241276): 17 RCTs, 860 participants, 99 effect sizes; overall Hedges' g = 0.58 (95% CI 0.37–0.79), aerobic endurance g = 0.65 and strength g = 0.67 significant, muscular endurance and power not significant; 95% prediction interval −0.37 to 1.53 crosses zero; overall certainty low (GRADE). In Brazil, ashwagandha is not on Anvisa's list of authorised supplement ingredients (trend NT-2026-11-02-07)",
+    "stage_at_freeze": "Emerging",
+    "prediction_freeze_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "next_review_date": "2027-01-04",
+    "prediction_status": "frozen",
+    "results": {},
+    "cohort_id": "cohort_015"
+   },
+   "cohort_id": "cohort_015",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-11",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-27",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2027-01-04"
+  },
+  {
+   "id": "NT-2026-12-28-03",
+   "frozen": {
+    "trend_id": "NT-2026-12-28-03",
+    "topic": "Common questions and misconceptions about female training and nutrition — evidence-informed narrative review in J Int Soc Sports Nutr (epub 21/12/2026; PMID 43222652; Schwarz et al., 22 authors incl. Candow, Smith-Ryan, Trexler, Antonio). Addresses 17 questions, including: do women need a different training approach than men; is aerobic exercise best for women to lose fat; do women need less protein than men to build/maintain muscle; prolonged fasting in women; low energy availability/REDs; do women respond less to creatine than men; female-specific micronutrient/supplement strategies; cycle syncing; hormonal contraception and strength/hypertrophy; perimenopause/menopause and MHT; postpartum return to exercise",
+    "canonical_topic_name": "JISSN review (21/12) answers 17 common questions about women's training and nutrition — protein, creatine, cycle syncing, fasting, REDs, menopause — a myth-check reference for Profile A",
+    "source_market": "INTL (research)",
+    "origin_community": "JISSN / sports nutrition researchers",
+    "origin_type": "Narrative review (expert Q&A)",
+    "source_layer": "Discovery (research)",
+    "stage": "Emerging",
+    "velocity": "X live read 2026-12-28 ~08:58 SP (connectors/x, 12:00Z buckets 21/12→28/12, last partial): EN ('cycle syncing' OR 'women need less protein' OR 'female training') -is:retweet 1;4;7;2;4;4;4;1 (27 total); PT (mulheres OR mulher) (proteína OR creatina OR musculação OR treino) ('ciclo menstrual' OR menopausa OR 'sincronização do ciclo') 0;1;0;0;0;1;0;0 (2 total); PT (mulheres OR mulher) (creatina OR proteína OR musculação) (mito OR mitos OR ciclo) 1 total.",
+    "reach": "Low — no Brazilian coverage of this review found on 2026-12-28",
+    "novelty": "Medium — consolidates existing evidence into a practitioner Q&A; individual answers not read (abstract lists questions only)",
+    "persistence_estimate": "Medium — evergreen women's sports-nutrition questions",
+    "brazil_presence": "Absent (no BR coverage found)",
+    "brazil_momentum": "None observed",
+    "primary_niches": [
+     "sports nutrition / hypertrophy",
+     "women's health",
+     "supplements"
+    ],
+    "evidence_temperature": "Unknown per question — narrative review; answers not verified individually",
+    "misinformation_risk": "Medium — 'mulher precisa de menos proteína', 'sincronizar treino com o ciclo', 'creatina não funciona em mulher'",
+    "audience_question_signal": "Expected — Mulher precisa de menos proteína? Creatina funciona igual em mulher? Devo treinar conforme o ciclo menstrual?",
+    "content_opportunity": "Medium (Profile A)",
+    "predicted_trajectory": "By +30 (2027-01-27): (a) ≥1 Brazilian outlet or Brazilian nutrition/fitness professional cites or summarises this JISSN review (PMID 43222652) dated 2026-12-22 or later; (b) EN X volume for the query above stays < 60 posts/7d at each checkpoint; (c) no correction/retraction of the review. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "key_sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/43222652/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "PubMed journal scan 2026-12-28: practitioner-oriented review on women's sports nutrition, relevant to Profile A.",
+    "ProfileA_relevance": 80,
+    "ProfileB_relevance": 55,
+    "merged_from": [
+     "PubMed scan 2026-12-28 (JISSN epub 21–28/12)",
+     "Live X counts 2026-12-28"
+    ],
+    "scan_notes": "Dedupe: NT-2026-11-29-03 covers creatine for women/perimenopause marketing; NT-2026-12-14-08 covers prolonged fasting. This record is a broader myth-check review; related IDs frozen and untouched. Only the abstract was read (2026-12-28).",
+    "first_detected_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-28",
+    "latest_observation_date": "2026-12-28",
+    "next_review_date": "2027-01-04",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "prediction_timeframe": "+7 2027-01-04 · +14 2027-01-11 · +30 2027-01-27",
+    "prediction_confidence": "35%",
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_015"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-28-03",
+    "topic": "Dúvidas comuns e mitos sobre treino e nutrição de mulheres — revisão narrativa baseada em evidências no J Int Soc Sports Nutr (epub 21/12/2026; PMID 43222652; Schwarz et al., 22 autores incl. Candow, Smith-Ryan, Trexler, Antonio). Aborda 17 perguntas, entre elas: mulheres precisam de uma abordagem de treino diferente da dos homens; exercício aeróbico é o melhor para mulheres perderem gordura; mulheres precisam de menos proteína que homens para ganhar/manter músculo; jejum prolongado em mulheres; baixa disponibilidade de energia/REDs; mulheres respondem menos à creatina que homens; estratégias de micronutrientes/suplementos específicas para mulheres; sincronização com o ciclo menstrual; contracepção hormonal e força/hipertrofia; perimenopausa/menopausa e terapia hormonal da menopausa (MHT); retorno ao exercício no pós-parto",
+    "canonical_topic_name": "Revisão JISSN (21/12) responde 17 dúvidas comuns sobre treino e nutrição de mulheres — proteína, creatina, sincronização com o ciclo, jejum, REDs, menopausa — referência de checagem de mitos para o Perfil A",
+    "source_market": "INTL (pesquisa)",
+    "origin_community": "JISSN / pesquisadores de nutrição esportiva",
+    "origin_type": "Revisão narrativa (perguntas e respostas de especialistas)",
+    "source_layer": "Discovery (pesquisa)",
+    "stage": "Emerging",
+    "velocity": "X leitura ao vivo 2026-12-28 ~08:58 SP (connectors/x, buckets de 12:00Z 21/12→28/12, último parcial): EN ('cycle syncing' OR 'women need less protein' OR 'female training') -is:retweet 1;4;7;2;4;4;4;1 (27 no total); PT (mulheres OR mulher) (proteína OR creatina OR musculação OR treino) ('ciclo menstrual' OR menopausa OR 'sincronização do ciclo') 0;1;0;0;0;1;0;0 (2 no total); PT (mulheres OR mulher) (creatina OR proteína OR musculação) (mito OR mitos OR ciclo) 1 no total.",
+    "reach": "Baixo — nenhuma cobertura brasileira desta revisão encontrada em 2026-12-28",
+    "novelty": "Média — consolida evidências existentes em perguntas e respostas para profissionais; respostas individuais não lidas (o resumo só lista as perguntas)",
+    "persistence_estimate": "Média — dúvidas perenes de nutrição esportiva feminina",
+    "brazil_presence": "Ausente (nenhuma cobertura BR encontrada)",
+    "brazil_momentum": "Nenhum observado",
+    "primary_niches": [
+     "nutrição esportiva / hipertrofia",
+     "saúde da mulher",
+     "suplementos"
+    ],
+    "evidence_temperature": "Desconhecida por pergunta — revisão narrativa; respostas não verificadas individualmente",
+    "misinformation_risk": "Médio — “mulher precisa de menos proteína”, “sincronizar treino com o ciclo”, “creatina não funciona em mulher”",
+    "audience_question_signal": "Esperado — Mulher precisa de menos proteína? Creatina funciona igual em mulher? Devo treinar conforme o ciclo menstrual?",
+    "content_opportunity": "Média (Perfil A)",
+    "predicted_trajectory": "Até +30 (2027-01-27): (a) ≥1 veículo brasileiro ou profissional brasileiro de nutrição/fitness cita ou resume esta revisão do JISSN (PMID 43222652) com data a partir de 2026-12-22; (b) o volume no X EN para a consulta acima permanece < 60 posts/7d em cada checkpoint; (c) nenhuma correção/retratação da revisão. Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "key_sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/43222652/"
+    ],
+    "key_accounts": [],
+    "why_flagged": "Varredura de periódicos no PubMed 2026-12-28: revisão voltada a profissionais sobre nutrição esportiva feminina, relevante para o Perfil A.",
+    "ProfileA_relevance": 80,
+    "ProfileB_relevance": 55,
+    "merged_from": [
+     "Varredura PubMed 2026-12-28 (JISSN epub 21–28/12)",
+     "Contagens ao vivo no X 2026-12-28"
+    ],
+    "scan_notes": "Deduplicação: NT-2026-11-29-03 trata do marketing de creatina para mulheres/perimenopausa; NT-2026-12-14-08 trata de jejum prolongado. Este registro é uma revisão mais ampla de checagem de mitos; IDs relacionados congelados e intocados. Só o resumo foi lido (2026-12-28).",
+    "first_detected_date": "2026-12-21",
+    "prediction_freeze_date": "2026-12-28",
+    "latest_observation_date": "2026-12-28",
+    "next_review_date": "2027-01-04",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "prediction_timeframe": "+7 2027-01-04 · +14 2027-01-11 · +30 2027-01-27",
+    "prediction_confidence": "35%",
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_015"
+   },
+   "translation": {
+    "translated_at": "2026-12-28T09:30:00-03:00",
+    "source_file": "trends/NT-2026-12-28-03.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-28-03",
+    "topic": "Common questions and misconceptions about female training and nutrition — evidence-informed narrative review in J Int Soc Sports Nutr (epub 21/12/2026; PMID 43222652; Schwarz et al., 22 authors incl. Candow, Smith-Ryan, Trexler, Antonio). Addresses 17 questions, including: do women need a different training approach than men; is aerobic exercise best for women to lose fat; do women need less protein than men to build/maintain muscle; prolonged fasting in women; low energy availability/REDs; do women respond less to creatine than men; female-specific micronutrient/supplement strategies; cycle syncing; hormonal contraception and strength/hypertrophy; perimenopause/menopause and MHT; postpartum return to exercise",
+    "stage_at_freeze": "Emerging",
+    "prediction_freeze_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "next_review_date": "2027-01-04",
+    "prediction_status": "frozen",
+    "results": {},
+    "cohort_id": "cohort_015"
+   },
+   "cohort_id": "cohort_015",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-11",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-27",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2027-01-04"
+  },
+  {
+   "id": "NT-2026-12-28-04",
+   "frozen": {
+    "trend_id": "NT-2026-12-28-04",
+    "topic": "Modest protein increase above an already adequate intake — Naddafha et al., J Int Soc Sports Nutr (epub 04/11/2026; PMID 42981301): 56 exercise-trained men and women enrolled (mean ~22 y, baseline ~1.93 g/kg/day per ScienceAlert), asked to raise protein ~20% for 4 weeks; 35 completed. Protein 146 → 164 g/day (~12% increase, p = 0.053); lean body mass +0.67 kg (p = 0.005) and total body water +0.49 L (p = 0.005) by multi-frequency BIA; fat mass unchanged; no control group. ScienceAlert covered it on 24/12/2026 in the context of 'proteinmaxxing'",
+    "canonical_topic_name": "'Already eating plenty of protein — does more help?' Naddafha et al. (JISSN): +0.67 kg lean mass with ~12% more protein, but water rose too and there was no control group — reading 'proteinmaxxing' claims critically",
+    "source_market": "INTL (research + EN consumer science media)",
+    "origin_community": "JISSN; ScienceAlert",
+    "origin_type": "Single-arm dietary intervention + media coverage",
+    "source_layer": "Discovery (research)",
+    "stage": "Migration Candidate",
+    "velocity": "X live read 2026-12-28 ~08:57 SP (connectors/x, 12:00Z buckets 21/12→28/12, last partial): EN ('more protein' OR proteinmaxxing OR 'extra protein') (lean OR muscle) -is:retweet 19;14;16;14;14;18;12;11 (118 total); PT ('mais proteína' OR proteinmaxxing OR 'proteína demais') (massa OR músculo OR magra) 0;0;1;0;0;0;2;0 (3 total). ScienceAlert share by @OwenGregorian 25/12 ~5.5k impressions.",
+    "reach": "Low-medium in EN science media; low in PT",
+    "novelty": "Low-medium — study published 04/11/2026; December signal is the media framing",
+    "persistence_estimate": "Medium — protein-maximisation discourse is ongoing",
+    "brazil_presence": "Absent (no BR coverage found)",
+    "brazil_momentum": "None observed",
+    "primary_niches": [
+     "sports nutrition / hypertrophy",
+     "protein"
+    ],
+    "evidence_temperature": "Weak — single arm, no control group, self-reported intake, BIA; lean mass includes water",
+    "misinformation_risk": "Medium — 'comer mais proteína sempre dá mais músculo'",
+    "audience_question_signal": "Expected — Já como bastante proteína; vale comer ainda mais?",
+    "content_opportunity": "Medium (Profile A)",
+    "predicted_trajectory": "By +30 (2027-01-27): (a) ≥1 Brazilian outlet or Brazilian nutrition professional covers this study (PMID 42981301) dated 2026-12-25 or later; (b) PT X volume for the PT query above stays < 20 posts/7d at each checkpoint; (c) no correction of the JISSN paper. All three = HIT; two = PARTIAL; one or none = MISS.",
+    "key_sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/42981301/",
+     "https://www.sciencealert.com/already-getting-plenty-of-protein-scientists-tested-what-happens-when-you-eat-even-more"
+    ],
+    "key_accounts": [
+     "@OwenGregorian"
+    ],
+    "why_flagged": "X EN search 2026-12-28 surfaced ScienceAlert 24/12 coverage; Profile A question on upper protein intakes.",
+    "ProfileA_relevance": 85,
+    "ProfileB_relevance": 50,
+    "merged_from": [
+     "X search EN 2026-12-28",
+     "PubMed abstract 42981301",
+     "ScienceAlert 24/12/2026"
+    ],
+    "scan_notes": "Dedupe: NT-2026-12-07-02 (daily protein targets) and NT-2026-12-21-06 (protein sources and MPS) are related but address different questions; frozen and untouched. 'proteinmaxxing' appears only as a mention in NT-2026-10-12-10 (fibermaxxing). Checked 2026-12-28.",
+    "first_detected_date": "2026-12-24",
+    "prediction_freeze_date": "2026-12-28",
+    "latest_observation_date": "2026-12-28",
+    "next_review_date": "2027-01-04",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "prediction_timeframe": "+7 2027-01-04 · +14 2027-01-11 · +30 2027-01-27",
+    "prediction_confidence": "30%",
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_015"
+   },
+   "frozen_pt": {
+    "trend_id": "NT-2026-12-28-04",
+    "topic": "Aumento modesto de proteína acima de uma ingestão já adequada — Naddafha et al., J Int Soc Sports Nutr (epub 04/11/2026; PMID 42981301): 56 homens e mulheres treinados inscritos (média ~22 anos, linha de base ~1,93 g/kg/dia segundo a ScienceAlert), orientados a aumentar a proteína em ~20% por 4 semanas; 35 concluíram. Proteína 146 → 164 g/dia (aumento de ~12%, p = 0,053); massa corporal magra +0,67 kg (p = 0,005) e água corporal total +0,49 L (p = 0,005) por bioimpedância multifrequencial; massa gorda inalterada; sem grupo controle. A ScienceAlert cobriu o estudo em 24/12/2026 no contexto do “proteinmaxxing”",
+    "canonical_topic_name": "“Já como bastante proteína — comer mais ajuda?” Naddafha et al. (JISSN): +0,67 kg de massa magra com ~12% mais proteína, mas a água corporal também subiu e não havia grupo controle — leitura crítica do “proteinmaxxing”",
+    "source_market": "INTL (pesquisa + mídia científica de consumo em inglês)",
+    "origin_community": "JISSN; ScienceAlert",
+    "origin_type": "Intervenção dietética de braço único + cobertura de mídia",
+    "source_layer": "Discovery (pesquisa)",
+    "stage": "Migration Candidate",
+    "velocity": "X leitura ao vivo 2026-12-28 ~08:57 SP (connectors/x, buckets de 12:00Z 21/12→28/12, último parcial): EN ('more protein' OR proteinmaxxing OR 'extra protein') (lean OR muscle) -is:retweet 19;14;16;14;14;18;12;11 (118 no total); PT ('mais proteína' OR proteinmaxxing OR 'proteína demais') (massa OR músculo OR magra) 0;0;1;0;0;0;2;0 (3 no total). Compartilhamento da ScienceAlert por @OwenGregorian 25/12 ~5,5k impressões.",
+    "reach": "Baixo-médio na mídia científica em inglês; baixo em PT",
+    "novelty": "Baixa-média — estudo publicado em 04/11/2026; o sinal de dezembro é o enquadramento da mídia",
+    "persistence_estimate": "Média — o discurso de maximização de proteína continua",
+    "brazil_presence": "Ausente (nenhuma cobertura BR encontrada)",
+    "brazil_momentum": "Nenhum observado",
+    "primary_niches": [
+     "nutrição esportiva / hipertrofia",
+     "proteína"
+    ],
+    "evidence_temperature": "Fraca — braço único, sem grupo controle, ingestão autorrelatada, bioimpedância; massa magra inclui água",
+    "misinformation_risk": "Médio — “comer mais proteína sempre dá mais músculo”",
+    "audience_question_signal": "Esperado — Já como bastante proteína; vale comer ainda mais?",
+    "content_opportunity": "Média (Perfil A)",
+    "predicted_trajectory": "Até +30 (2027-01-27): (a) ≥1 veículo brasileiro ou profissional de nutrição brasileiro cobre este estudo (PMID 42981301) com data a partir de 2026-12-25; (b) o volume no X PT para a consulta PT acima permanece < 20 posts/7d em cada checkpoint; (c) nenhuma correção do artigo do JISSN. Todos os três = HIT; dois = PARTIAL; um ou nenhum = MISS.",
+    "key_sources": [
+     "https://pubmed.ncbi.nlm.nih.gov/42981301/",
+     "https://www.sciencealert.com/already-getting-plenty-of-protein-scientists-tested-what-happens-when-you-eat-even-more"
+    ],
+    "key_accounts": [
+     "@OwenGregorian"
+    ],
+    "why_flagged": "Busca EN no X 2026-12-28 trouxe a cobertura da ScienceAlert de 24/12; dúvida do Perfil A sobre ingestões altas de proteína.",
+    "ProfileA_relevance": 85,
+    "ProfileB_relevance": 50,
+    "merged_from": [
+     "Busca EN no X 2026-12-28",
+     "Resumo PubMed 42981301",
+     "ScienceAlert 24/12/2026"
+    ],
+    "scan_notes": "Deduplicação: NT-2026-12-07-02 (metas diárias de proteína) e NT-2026-12-21-06 (fontes proteicas e MPS) são relacionadas, mas tratam de outras perguntas; congeladas e intocadas. “proteinmaxxing” aparece só como menção em NT-2026-10-12-10 (fibermaxxing). Checado em 2026-12-28.",
+    "first_detected_date": "2026-12-24",
+    "prediction_freeze_date": "2026-12-28",
+    "latest_observation_date": "2026-12-28",
+    "next_review_date": "2027-01-04",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "prediction_timeframe": "+7 2027-01-04 · +14 2027-01-11 · +30 2027-01-27",
+    "prediction_confidence": "30%",
+    "Radar_version": "Radar v0.1",
+    "Score_version": "NutriTrend Score v0.1",
+    "prediction_status": "frozen",
+    "cohort_id": "cohort_015"
+   },
+   "translation": {
+    "translated_at": "2026-12-28T09:30:00-03:00",
+    "source_file": "trends/NT-2026-12-28-04.json"
+   },
+   "reviews": [],
+   "observations": [],
+   "mentions": [],
+   "embedded_observation_log": [],
+   "schedule": {
+    "trend_id": "NT-2026-12-28-04",
+    "topic": "Modest protein increase above an already adequate intake — Naddafha et al., J Int Soc Sports Nutr (epub 04/11/2026; PMID 42981301): 56 exercise-trained men and women enrolled (mean ~22 y, baseline ~1.93 g/kg/day per ScienceAlert), asked to raise protein ~20% for 4 weeks; 35 completed. Protein 146 → 164 g/day (~12% increase, p = 0.053); lean body mass +0.67 kg (p = 0.005) and total body water +0.49 L (p = 0.005) by multi-frequency BIA; fat mass unchanged; no control group. ScienceAlert covered it on 24/12/2026 in the context of 'proteinmaxxing'",
+    "stage_at_freeze": "Migration Candidate",
+    "prediction_freeze_date": "2026-12-28",
+    "review_dates": {
+     "plus_7": "2027-01-04",
+     "plus_14": "2027-01-11",
+     "plus_30": "2027-01-27"
+    },
+    "next_review_date": "2027-01-04",
+    "prediction_status": "frozen",
+    "results": {},
+    "cohort_id": "cohort_015"
+   },
+   "cohort_id": "cohort_015",
+   "latest_result": null,
+   "latest_review_date": null,
+   "status": "ANALYZING",
+   "timeline": [
+    {
+     "horizon": "plus_7",
+     "due": "2027-01-04",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_14",
+     "due": "2027-01-11",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    },
+    {
+     "horizon": "plus_30",
+     "due": "2027-01-27",
+     "state": "pending",
+     "result": null,
+     "review_date": null,
+     "review_id": null
+    }
+   ],
+   "next_checkpoint": "2027-01-04"
   }
  ],
  "general_observations": [
@@ -52705,7 +53417,7 @@
   }
  ],
  "counts": {
-  "trends": 129,
+  "trends": 133,
   "reviews": 346,
   "observations": 403
  },
