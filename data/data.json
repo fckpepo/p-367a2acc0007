@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T10:00:40-03:00",
+ "generated_at": "2026-12-28T08:32:04-03:00",
  "generated_tz": "America/Sao_Paulo",
- "build_date": "2026-12-27",
+ "build_date": "2026-12-28",
  "store": {
   "path": "/workspace/nutritrend"
  },
@@ -52655,12 +52655,59 @@
     "notes": "Tema novo (GLP-1 oral não consta em nenhum cohort congelado). Alerta baseado em certeza regulatória, novidade marcante e implicação direta no horário das refeições para o aconselhamento nutricional, não na velocidade no X (mesma base do alerta PeptiStrong de 09/10/2026). Query q55 do X adicionada. Candidato ao cohort 009 de segunda-feira.",
     "recommended_action": "Prepare-se agora para as perguntas dos pacientes: (1) explique a regra de uso (jejum, no máximo um pequeno gole de água, 30 minutos antes de qualquer alimento, café, outras bebidas, medicamentos ou suplementos) e que ainda não está à venda (previsão 1º semestre de 2027, preço desconhecido); (2) planeje uma primeira refeição com foco em proteína após a janela de 30 minutos e evite o padrão de pular o café da manhã com o apetite reduzido; (3) para quem treina de manhã, organize comprimido -> 30 min -> refeição pré-treino; (4) tire os suplementos da manhã (creatina, multivitamínicos, ferro, cálcio) da janela de 30 minutos; (5) mantenha o monitoramento de massa magra e micronutrientes usado para usuários da versão injetável; comprimido ou caneta é decisão do prescritor, com resultados comparáveis, não mais fortes nem mais fracos. Ângulo de conteúdo: 'Wegovy em comprimido: o que muda no seu café da manhã'."
    }
+  },
+  {
+   "observation_date": "2026-12-28",
+   "trend_id": null,
+   "cohort_id": null,
+   "observation_type": "daily_radar_alert",
+   "topic": "Tirzepatide (Mounjaro) × oral contraceptive: Fantástico (TV Globo, 27/12) aired cases of women who got pregnant while on Mounjaro + the pill; Anvisa is monitoring 6 pregnancy notifications",
+   "stage_now": "Brazil Accelerating (national prime-time TV + g1/CNN Brasil; social count spiking overnight)",
+   "alert_level": "Daily Alert",
+   "evidence_notes": "Fantástico 27/12 report (g1 article 'Comecei o ano tomando tirzepatida, terminei com uma bebê', dated 27-28/12) with the manufacturer's note reinforcing the label: possible reduced efficacy of oral contraceptives. Guidance seen in sources (not the Brazilian label itself): Febrasgo (via Dr. Hélio Sato blog, 24/11) and MHRA (via Tua Saúde) recommend adding a barrier method for 4 weeks after starting and 4 weeks after each dose increase, or switching to a non-oral method; AEMPS (19/11) and France (UOL 18/12) issued similar updates. Anvisa 6 notifications (SP, suspected, no causality established) were already noted in sweeps of 23-25/12 as a cohort candidate (cooling then: X PT ~8 posts/7d). X live count (lang:pt, no RTs; (mounjaro OR ozempic OR caneta) × (gravidez OR grávida OR anticoncepcional)) per UTC day 21→28/12: 1;3;2;1;4;0;3;11 (28/12 partial, to ~11:30Z = 08:30 SP, mostly overnight). Top post: Fantástico/Globo link post ~27.9k imp (https://x.com/i/status/2137354064417501319); celebrity-gossip angle ('Tainara grávida… mounjaro') ~690 imp (https://x.com/i/status/2137419238428336558). Absolute X volume still low; the acceleration driver is TV reach, which X undercounts.",
+   "sources_found": [
+    "https://g1.globo.com/fantastico/noticia/2026/12/27/mulheres-engravidam-enquanto-usavam-mounjaro-e-anticoncepcional-ficamos-sem-reacao.ghtml",
+    "https://www.cnnbrasil.com.br/saude/tomei-mounjaro-e-engravidei-entenda-relacao-da-tirzepatida-com-os-anticoncepcionais/",
+    "https://g1.globo.com/saude/noticia/2026/12/23/anvisa-monitora-gravidez-de-seis-mulheres-que-usavam-canetas-emagrecedoras-saiba-o-que-fazer-se-voce-usa.ghtml",
+    "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/18/mounjaro-e-anticoncepcional-franca-reforca-alerta-e-recomenda-camisinha.htm",
+    "https://www.aemps.gob.es/informa/la-aemps-informa-sobre-la-actualizacion-de-las-recomendaciones-anticonceptivas-durante-el-tratamiento-con-tirzepatida/",
+    "https://doutorheliosato.com.br/blog/tirzepatida-e-anticoncepcional/",
+    "https://x.com/i/status/2137354064417501319",
+    "https://x.com/i/status/2137360954404794650"
+   ],
+   "notes": "Seen via web search excerpts on 2026-12-28 ~08:40 SP; g1/CNN articles not opened in full. The '20% lower absorption' figure circulating on X (https://x.com/i/status/2137360954404794650) was NOT verified. Live reads via connectors/x: get_posts_counts_recent ×7, search_posts_all ×1, trends BR ×1 (nutrition absent from BR trends). No existing trend record; candidate for cohort 28/12 (dedupe there).",
+   "recommended_action": "Expect the question in GLP-1 follow-ups this week. Nutritionists don't prescribe or advise on contraception: know that the label/Febrasgo mention reduced oral-pill efficacy (barrier method 4 weeks after start and after each dose increase, or a non-oral method) and refer to the prescriber/gynecologist. Watch the dose-escalation window and GI-symptom (vomiting/diarrhea) questions.",
+   "Radar_version": "Radar v0.1",
+   "Score_version": "NutriTrend Score v0.1",
+   "x_counts": {
+    "daily": [
+     1,
+     3,
+     2,
+     1,
+     4,
+     0,
+     3,
+     11
+    ],
+    "window": "UTC days 2026-12-21..2026-12-28 (last partial to ~11:30Z)",
+    "query": "(mounjaro OR ozempic OR caneta) (gravidez OR grávida OR anticoncepcional) -is:retweet lang:pt"
+   },
+   "_source_file": "observations/2026-12-28.jsonl",
+   "_line": 1,
+   "_pt": {
+    "topic": "Tirzepatida (Mounjaro) × anticoncepcional oral: o Fantástico (TV Globo, 27/12) exibiu casos de mulheres que engravidaram usando Mounjaro + pílula; a Anvisa monitora 6 notificações de gravidez",
+    "stage_now": "Aceleração no Brasil (TV aberta em horário nobre + g1/CNN Brasil; contagem social disparou durante a madrugada)",
+    "evidence_notes": "Reportagem do Fantástico de 27/12 (matéria do g1 'Comecei o ano tomando tirzepatida, terminei com uma bebê', datada de 27-28/12) com nota do fabricante reforçando a bula: possível redução da eficácia de anticoncepcionais orais. Orientação vista nas fontes (não na bula brasileira em si): Febrasgo (via blog Dr. Hélio Sato, 24/11) e MHRA (via Tua Saúde) recomendam associar método de barreira por 4 semanas após o início e 4 semanas após cada aumento de dose, ou trocar por método não oral; AEMPS (19/11) e França (UOL 18/12) publicaram atualizações semelhantes. As 6 notificações da Anvisa (SP, suspeitas, sem causalidade estabelecida) já constavam nas varreduras de 23-25/12 como candidato a cohort (esfriando então: X PT ~8 posts/7d). Contagem ao vivo no X (lang:pt, sem RTs; (mounjaro OR ozempic OR caneta) × (gravidez OR grávida OR anticoncepcional)) por dia UTC 21→28/12: 1;3;2;1;4;0;3;11 (28/12 parcial, até ~11:30Z = 08:30 SP, quase só madrugada). Post principal: link do Fantástico/Globo ~27,9k imp (https://x.com/i/status/2137354064417501319); ângulo de fofoca ('Tainara grávida… mounjaro') ~690 imp (https://x.com/i/status/2137419238428336558). Volume absoluto no X ainda baixo; o motor da aceleração é o alcance da TV, que o X subconta.",
+    "notes": "Visto por trechos de busca na web em 2026-12-28 ~08:40 SP; matérias do g1/CNN não abertas na íntegra. O número de '20% menos absorção' que circula no X (https://x.com/i/status/2137360954404794650) NÃO foi verificado. Leituras ao vivo via connectors/x: get_posts_counts_recent ×7, search_posts_all ×1, trends BR ×1 (nutrição ausente dos trends BR). Sem registro de tendência existente; candidato ao cohort de 28/12 (deduplicar lá).",
+    "recommended_action": "Esperar a pergunta nos acompanhamentos de GLP-1 nesta semana. Nutricionista não prescreve nem orienta contracepção: saber que a bula/Febrasgo citam redução da eficácia da pílula (método de barreira por 4 semanas após o início e após cada aumento de dose, ou método não oral) e encaminhar ao prescritor/ginecologista. Atenção à janela de escalonamento de dose e a perguntas sobre sintomas GI (vômito/diarreia)."
+   }
   }
  ],
  "counts": {
   "trends": 129,
   "reviews": 346,
-  "observations": 402
+  "observations": 403
  },
  "warnings": [],
  "translations": {
